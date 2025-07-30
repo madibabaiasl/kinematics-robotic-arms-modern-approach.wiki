@@ -16,7 +16,7 @@ What you need:
 
 Steps to install Ubuntu 22.04
 
-- First, check if your hardware is Ubuntu Certified (I used Dell Precision 5570 with Core i9 and 32 GB of RAM):
+- First, check if your hardware is Ubuntu Certified (I used Dell Precision 7780 with Core i9 and 64 GB of RAM):
 
 https://ubuntu.com/certified?q=&limit=20&category=Desktop&category=Laptop
 
