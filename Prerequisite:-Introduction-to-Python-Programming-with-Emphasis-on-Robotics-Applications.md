@@ -13,6 +13,8 @@ Python is one of the most popular programming languages because it is easy to us
 </p>
 </figure>
 
+You can use the code editor that you installed on your comupyer or use google collab for this. 
+
 ## Variables and data types in Python
 
 A variable is like a container that stores data. It can be a number, a text, or more complex data types. In most programming languages like C++, you need to declare a variable before using it but in Python, you just give it a name and assign a value to it. Different data types that can be stored in variables are:
