@@ -44,12 +44,6 @@ If you happen to mess up with Ubuntu and want to uninstall it to re-install it, 
 
 https://youtu.be/oLksdgBj2fI
 
-## Guidelines for Lab 1 report:
-
-- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. 
-- A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done showcasing your results (50 points), 2. Answers to all questions within the lab manual (40 points), 3. Challenges faced and how you solved them (10 points). Include photos/diagrams. 
-- Reports are due one week after the class that they are completed. You can submit the report one week later than the due date for half credit.
-
 ## Possible Challenges 
 
 **Challenge:** Secure Boot issue in some laptops/desktops. For Dell laptops/desktops and some other brands we encountered an issue of difficulty installing Ubuntu and in some cases difficulty in restarting and shutting down the system.
@@ -60,8 +54,6 @@ https://www.dell.com/support/kbdoc/en-us/000131655/how-to-install-ubuntu-linux-o
 
 For the problem of difficulty in installing Ubuntu, we reinstalled it using the "Safe Graphics" option, and that solved the issue. 
 
-**Challenge:** The wrong time and date on the computer prevented the Ubuntu from updating and upgrading!
+**Challenge:** The wrong time and date on the computer prevented Ubuntu from updating and upgrading!
 
-**Solution:** This was a weird problem and the solution as you may guess is to correct the system's time and date.
-
-Pat yourself on the back for completing Lab 1! You've done a fantastic job. 
+**Solution:** This was a weird problem, and the solution, as you may guess, is to correct the system's time and date.
