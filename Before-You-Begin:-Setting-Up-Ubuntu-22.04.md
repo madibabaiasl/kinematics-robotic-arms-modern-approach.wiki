@@ -1,7 +1,7 @@
 ## Important Note Before You Begin
 
 * Make sure to back up any important files before proceeding.
-* It is your responsibility to understand the risks and follow the steps carefully.
+* It is **your responsibility** to understand the risks and follow the steps carefully.
 * If you're not comfortable doing this on your own, we strongly recommend asking someone with experience to help you (like SLU's ITS). Don’t attempt it unless you're confident in what you’re doing.
 
 ## Installing Ubuntu 22.04 
