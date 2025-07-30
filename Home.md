@@ -3,9 +3,7 @@
 Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click on the links from the menu to start learning! The Table of Contents below presents a chronological arrangement of materials covered throughout this course.
 
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Setting-Up-Ubuntu-22.04">Before You Begin: Setting Up Ubuntu 22.04</a>
-
-### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite: Introduction to Python Programming with Emphasis on Robotics Applications
-</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite: Introduction to Python Programming with Emphasis on Robotics Applications</a>
 
 
 
