@@ -618,7 +618,7 @@ A dictionary is a data structure that stores data in key-value pairs. We can cre
 
 You can access the values via their keys here. 
 
-<img width="361" alt="image" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/334d463c-a414-4281-b132-56a8b959b1b9">
+<img width="361" height="361" alt="key value pair" src="https://github.com/user-attachments/assets/f501e7c2-a6f4-4303-904c-43215b5930ea" />
 
 To create a dictionary in Python, we must enclose a sequence of elements inside curly brackets and separate them with commas. 
 
