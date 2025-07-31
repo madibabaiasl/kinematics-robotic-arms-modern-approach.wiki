@@ -1,3 +1,6 @@
+## Video Format
+https://youtu.be/hG2uOzL9Vc4?list=PLlqdnFs9xNwpcDDlVGtj2azsfAYZVU0jN
+
 ## Introduction
 
 This lesson will refresh your knowledge of Python programming, particularly as it relates to robotics applications. Due to the fact that we will use Python in this class for programming with ROS2, I thought it would be nice if you refreshed your memory about the topic from a robotics perspective. So, let’s get started. 
