@@ -1,10 +1,10 @@
 ## Introduction
 
-This lesson will refresh your knowledge of Python programming, particularly as it relates to robotics applications. Due to the fact that we will use Python to program our robot arm, I thought it would be nice if you refreshed your memory about the topic from a robotics perspective. So, let’s get started. 
+This lesson will refresh your knowledge of Python programming, particularly as it relates to robotics applications. Due to the fact that we will use Python in this class for programming with ROS2, I thought it would be nice if you refreshed your memory about the topic from a robotics perspective. So, let’s get started. 
 
 Python is one of the most popular programming languages because it is easy to use and beginner-friendly. Python's core functionality can be extended with packages that can be downloaded, installed, and imported. Therefore, it is highly extensible through packages, giving the user instant gratification. 
 
-[PyPI](https://pypi.org/) is a Python package index which is the main repository for 3rd party Python software. It has over 300k packages that can be simply installed using the pip command. 
+[PyPI](https://pypi.org/) is a Python package index that is the main repository for 3rd party Python software. It has over 300k packages that can be simply installed using the pip command. 
 
 <figure>
 <p align="center">
