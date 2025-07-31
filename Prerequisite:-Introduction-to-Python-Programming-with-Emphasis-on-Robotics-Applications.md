@@ -16,7 +16,7 @@ Python is one of the most popular programming languages because it is easy to us
 </p>
 </figure>
 
-You can use the code editor that you installed on your comupyer or use google collab for this. 
+To follow this pre-requisite, you can use the code editor installed on your computer or work directly in **Google Colab**.
 
 ## Variables and data types in Python
 
