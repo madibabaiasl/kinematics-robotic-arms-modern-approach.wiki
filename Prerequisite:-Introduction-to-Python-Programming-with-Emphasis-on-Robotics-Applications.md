@@ -1,5 +1,5 @@
 ## Video Format
-https://youtu.be/hG2uOzL9Vc4?list=PLlqdnFs9xNwpcDDlVGtj2azsfAYZVU0jN
+https://youtu.be/hG2uOzL9Vc4
 
 ## Introduction
 
