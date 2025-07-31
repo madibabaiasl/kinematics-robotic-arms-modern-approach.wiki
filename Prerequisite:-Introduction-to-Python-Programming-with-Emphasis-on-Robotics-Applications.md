@@ -1248,8 +1248,7 @@ Third-Party Modules:
 
 Python interpreter is a little environment that we can use to execute Python commands. To use the Python interpreter you should first open the command prompt that for Ubuntu it is Ctrl+Alt+T.  
 
-So first open the terminal, then type python3 to see the latest version of python3 and get into the python interpreter
-Now you can write quick Python code and quick test it. 
+So first open the terminal, then type python3 to see the latest version of python3 and get into the python interpreter. Now you can write quick Python code and quickly test it. 
 
 Example:
 
