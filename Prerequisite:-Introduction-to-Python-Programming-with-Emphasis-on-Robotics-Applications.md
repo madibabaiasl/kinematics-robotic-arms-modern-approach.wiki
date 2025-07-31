@@ -1315,13 +1315,9 @@ In order to install Numpy, first open up a terminal in Ubuntu: Ctrl + Alt + T.
 Enter the password and wait for the pip to be installed. 
 - check to see if pip is installed: `pip --version`
 - then install numpy by typing `pip3 install numpy`
-- now check numpy in the Python interpreter environment (type python3 to enter that environment) and create an array using the numpy library. 
+- now check numpy in the Python interpreter environment (type python3 to enter that environment) and create an array using the numpy library. **See the video version for instructions.** 
 
-**See the video version for instructions.**
-
-Now that it is installed, let's see how we can use it in our VS code IDE. 
-
-See the codes and videos for numpy example
+Now that it is installed, let's see how we can use it in our VS Code IDE. **You can see the implementation instructions in the video version.** 
 
 numpy-code.py
 
