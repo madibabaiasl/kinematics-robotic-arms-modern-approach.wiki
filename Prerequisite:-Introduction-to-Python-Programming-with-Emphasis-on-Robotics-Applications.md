@@ -57,7 +57,7 @@ We can find the remainder of the division using the modulus operator n mod m = n
 print(num_int % 3)
 ```
 
-There are different math functions (Collections of code that we run and can perform a basic operation for us. Functions can either modify our data or give us some information about the data) that we can use on our numbers:
+There are different math functions (collections of code that we run and can perform a basic operation for us. Functions can either modify our data or give us some information about the data) that we can use on our numbers:
 
 - max will give us the larger of the two numbers that we give to it
 ``` Python
