@@ -954,7 +954,7 @@ Let’s define a simplified robot arm class that has the attributes of name, len
 # the __init__ method serves as the constructor and initializes the robot arm's attributes when an object is created from the class
 # the move method takes an angle parameter and updates the robot arm's position by adding the angle to the current position
 # the display_info method prints the robot arm's name, length, weight, color, and current position
-# here suppost that our robot arm only has one link and one joint --> 1 degree of freedom
+# here suppose that our robot arm only has one link and one joint --> 1 degree of freedom
 class RobotArm:
     def __init__(self, name, length, weight, color):
         self.name = name
