@@ -24,7 +24,7 @@ Steps to install VS code and Python in Ubuntu 22.04:
 
 **Note:** A virtual environment is like the Construct in the movie Matrix where Morpheus trained Neo and the reason to use them is that some packages that you may have developed for different projects have conflicting dependencies (for instance if you want to work on a ML project using Python3 and the web development project on Python2, this is not possible since the system can have only one default Python. In this case, you will need to install a virtual environment). Learn more about virtual environments and how to set them at the link below:
 
-https://youtu.be/3YTGdJApYho
+https://youtu.be/EJStaG326NU
 
 - You can also install a C/C++ extension if you need to program in those languages as well or if you want to use ROS packages that use C++.
 - Write your very first program and test your IDE:
