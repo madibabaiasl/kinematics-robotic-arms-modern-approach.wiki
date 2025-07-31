@@ -1312,7 +1312,7 @@ In order to install Numpy, first open up a terminal in Ubuntu: Ctrl + Alt + T.
 - then install pip if it is not already installed. Remember that pip is for installing packages in Python.
 `sudo apt install python3-pip`
 
-enter the password and wait for the pip to be installed. 
+Enter the password and wait for the pip to be installed. 
 - check to see if pip is installed: `pip --version`
 - then install numpy by typing `pip3 install numpy`
 - now check numpy in the Python interpreter environment (type python3 to enter that environment) and create an array using the numpy library 
