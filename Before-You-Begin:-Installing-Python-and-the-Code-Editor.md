@@ -1,6 +1,6 @@
 ## Installing Python and the Code Editor
 
-Since we will be using Ubuntu 22.04 to run our ROS2 and to code, then first we make sure that we have Ubuntu on our computer (you should have installed it by now if not refer to [the first lab](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit)). 
+By now, you should have [installed Ubuntu 22.04](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Setting-Up-Ubuntu-22.04) on your computers.
 
 Then we need a code editor to write our Python programs. In the past, people were using just text editors to write their programs but thanks to the current code editors, we can get the most of their debugging properties. These code editors are called IDEs or integrated development environments. 
 
