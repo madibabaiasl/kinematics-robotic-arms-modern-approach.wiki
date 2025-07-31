@@ -1242,7 +1242,7 @@ Third-Party Modules:
 
 - In addition to the standard library, Python has a rich ecosystem of third-party modules available for various purposes.
 - These modules are created by the Python community and can be installed using package managers like pip.
-- Popular third-party modules include NumPy for numerical computations, Pandas for data analysis, and Django for web development.
+- **Popular third-party modules include NumPy for numerical computations, Pandas for data analysis, and Django for web development**.
 
 ## Python Interpreter and getting input from users
 
