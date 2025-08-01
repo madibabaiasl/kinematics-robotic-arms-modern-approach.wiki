@@ -1362,7 +1362,7 @@ print(v2.T.shape) # see that it is a 1 by 6 matrix
 # @ also means matrix multiplication 
 print(v1.T @ v2) # which is a 1 by 1 vector or just a number
 
-# if we want to write a for example 2 by 6 matrix:
+# a 3-Dimensional array: 
 
 x = np.array([[[1], [2], [3], [4], [5], [6]],[[7], [8], [9], [10], [11], [12]]])
 print(x.shape)
