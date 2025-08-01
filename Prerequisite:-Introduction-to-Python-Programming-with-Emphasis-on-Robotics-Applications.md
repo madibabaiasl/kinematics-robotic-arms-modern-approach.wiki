@@ -1,4 +1,4 @@
-## Video Format
+## Video Version (complements the text)
 https://youtu.be/hG2uOzL9Vc4
 
 ## Introduction
