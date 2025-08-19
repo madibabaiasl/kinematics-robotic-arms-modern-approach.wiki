@@ -5,6 +5,8 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Setting-Up-Ubuntu-22.04">Before You Begin: Setting Up Ubuntu 22.04</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Installing-Python-and-the-Code-Editor">Before You Begin: Installing Python and the Code Editor</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite: Introduction to Python Programming with Emphasis on Robotics Applications</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Robot-Operating-System-ROS2">Prerequisite: Introduction to Robot Operating System ROS2</a>
+
 
 
 
