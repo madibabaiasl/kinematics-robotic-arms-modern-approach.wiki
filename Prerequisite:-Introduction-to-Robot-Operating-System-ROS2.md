@@ -12,14 +12,12 @@ https://www.youtube.com/watch?v=7TVWlADXwRw
 
 After watching this video, answer the following questions to gauge your understanding:
 
-1. What is Data Distribution Service (DDS) in the context of ROS 2, and how does it facilitate efficient communication and data sharing among different nodes in a robotic system?
-2. How is communication achieved between nodes in ROS 2? Explain the fundamental methods nodes use to exchange information effectively within the ROS 2 framework.
-3. How do publishers and subscribers interact through topics in ROS 2? Describe the role of messages in this communication process and how they enable the exchange of data between nodes.
-4. How do the publisher-subscriber communication model and its use of topics contribute to enhancing the scalability of robotic systems in ROS 2? 
-5. How do ROS 2 services facilitate a request-response communication pattern between nodes? Provide examples of scenarios where using services would be advantageous in a robotics application.
-6. How do ROS 2 actions differ from services in terms of communication and functionality? Provide examples of scenarios where using actions would be more appropriate than using services in robotics applications.
-7. How do ROS 2 bag files contribute to the analysis and development of robotic applications? Provide examples of situations where recording and replaying bag files would be advantageous for debugging, testing, and improving robotic systems.
-8. What are ROS 2 packages, and how do they contribute to the modular organization and reusability of code in robotics development? Provide examples of how package management enhances collaboration and simplifies the creation of complex robotic systems.
+1. What is ROS2, and why was it developed as a successor to ROS1?
+2. Explain the role of middleware in ROS2. How does DDS (Data Distribution Service) fit into the ROS2 architecture?
+3. Why is real-time communication a critical feature introduced in ROS2?
+4. Give an example of a real-world robotic system or scenario where ROS2’s distributed and scalable design would be especially beneficial. Why?
+5. What are nodes in ROS2, and how do they interact with topics, services, and actions within the framework?
+6. Considering the benefits and drawbacks highlighted, do you think ROS2 is ready for large-scale deployment in safety-critical robotics (e.g., autonomous vehicles, medical robots)? Justify your answer.
 
 ## ROS2 Simulation and Visualization Tools 
 
