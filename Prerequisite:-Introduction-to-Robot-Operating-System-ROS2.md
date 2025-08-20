@@ -37,7 +37,7 @@ The robots can be modeled by creating a URDF (Unified Robot Description Format) 
 </p>
 </figure>
 
-In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control, fostering collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we start our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
+In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control that fosters collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we start our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
 
 Take the following quiz to test your understanding of basic concepts of ROS2:
 https://docs.google.com/forms/d/e/1FAIpQLSfZ25tYswWyzPMrJm_bttLqoZEZPw-2AR1vVGKIstDnnJ0dvw/viewform?usp=sf_link
@@ -49,6 +49,3 @@ https://docs.google.com/forms/d/e/1FAIpQLSfZ25tYswWyzPMrJm_bttLqoZEZPw-2AR1vVGKI
 Here you can learn more about our robot arm's ROS2 interface, the packages, etc:
 - https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html
 - https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros2_packages.html
-
-If you like to know how you can be a ROS2 developer, this Udemy Course is a great resource to begin with (ignore the first couple of modules and do not use virtual machines because they can be quite a pain):
-- https://www.udemy.com/course/ros2-robotics-developer-course-using-ros2-in-python
