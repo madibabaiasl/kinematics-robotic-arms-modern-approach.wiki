@@ -1,5 +1,7 @@
 **IMPORTANT: All the materials are proprietary to Dr. Madi Babaiasl and Saint Louis University. You can use them for educational purposes with proper attribution to the main source.**
 
+**Note:** Robotics instructors, please reach out to me using your official school email to request access to exam questions, diagnostic tests, quizzes, and other learning resources.
+
 Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click on the links from the menu to start learning! The Table of Contents below presents a chronological arrangement of materials covered throughout this course.
 
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Setting-Up-Ubuntu-22.04">Before You Begin: Setting Up Ubuntu 22.04</a>
