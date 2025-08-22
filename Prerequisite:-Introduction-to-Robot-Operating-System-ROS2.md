@@ -8,7 +8,7 @@ In 2007, ROS originated with the intention of establishing a cooperative softwar
 
 The communication architecture of the ROS2 framework differs significantly from ROS1, and you can have a good concise overview of the architecture in the video below:
 
-
+https://youtu.be/LI4NexFDF4E
 
 After watching this video, answer the following questions to gauge your understanding:
 
@@ -38,6 +38,8 @@ The robots can be modeled by creating a URDF (Unified Robot Description Format) 
 </figure>
 
 In summary, the Robot Operating System (ROS) stands as a versatile software framework for robot control that fosters collaboration and innovation within a global open-source community. Through ROS, we tap into a powerful toolset of libraries and utilities, simplifying code creation and sharing across a spectrum of robotics applications. ROS not only serves as the backbone for diverse systems but also provides a platform for efficient and modular development. As we start our journey with ROS 2 Humble and the ROS-Python API, our goal isn't to delve into intricate ROS development but rather to leverage these tools for effective robot arm control. 
+
+Video version:
 
 ## More Resources
 - http://wiki.ros.org/
