@@ -44,6 +44,7 @@ Video version:
 ## More Resources
 - http://wiki.ros.org/
 - http://wiki.ros.org/ROS/Tutorials
+- https://docs.ros.org/en/humble/
 
 Here you can learn more about our robot arm's ROS2 interface, the packages, etc:
 - https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/overview.html
