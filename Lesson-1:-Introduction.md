@@ -84,7 +84,7 @@ In these course series, we will deep dive into the kinematics, dynamics, motion 
 <figure>
 <p align="center">
 <img width="698" alt="modern robotics i_classical screw theory" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/0e5bd643-1ba6-42dc-88de-00b5e5ddd460">
-<figcaption> <p align="center">Modern Robotics is about the fundamentals of robotics, and we will use a modern approach to robotics using the methods of classical screw theory. </figcaption> </p>
+<figcaption> <p align="center">This course is about the fundamentals of robotics, and we will use a modern approach to robotics using the methods of classical screw theory. </figcaption> </p>
 </p>
 </figure>
 
