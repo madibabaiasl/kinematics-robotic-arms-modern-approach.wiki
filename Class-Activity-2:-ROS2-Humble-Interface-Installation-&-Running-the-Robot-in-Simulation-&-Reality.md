@@ -62,7 +62,7 @@ ls /dev | grep ttyDXL
 
 This command searches for any device files in the /dev directory that **contain the string "ttyDXL"** in their names. These device files are associated with **communication ports for Dynamixel servos**. As we learned in class activity 1, Dynamixel is a brand of smart servos commonly used in robotics and mechatronics projects. The communication with these servos is typically done through **serial communication (UART)** using a **USB-to-serial adapter**. The device files with "ttyDXL" in their names are created when the **adapter is connected to the system** and represent the virtual serial ports associated with the adapter.
 
-2. Now check that the **ROS packages are installed** correctly. 
+- Now check that the **ROS packages are installed** correctly. 
 
 First, we should source the setup.bash file for the specified ROS distribution:
 
