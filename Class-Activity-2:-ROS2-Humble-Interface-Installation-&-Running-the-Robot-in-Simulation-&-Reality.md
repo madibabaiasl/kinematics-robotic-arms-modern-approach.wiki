@@ -1,20 +1,14 @@
-## Objectives of Lab 2:
+## Objectives
 - Installing ROS Interface 
 - Running the robot in both simulation and reality
 
-**Important Note:** Take lots of screenshots, photos, and videos of your implementation. They will be handy when completing the lab report. 
-
-Here are some implementations by students in the previous semesters in case you are interested:
-
-https://youtu.be/wGofLHCHWyw
-
 ## ROS2 Humble Interface Installation
 
-In this lab, our primary objective is to install both ROS and Python-ROS interfaces to be able to control our robot arm. As our intention is to utilize ROS2 humble, in the preceding lab session, we took the necessary steps to set up Ubuntu 22.04. It was essential to select this specific version of Ubuntu since ROS distributions are OS-specific, and ROS2 humble exclusively works with Ubuntu 22.04. Consequently, we will proceed with the installation of ROS2 Humble on our Ubuntu Linux 22.04 system.
+In this activity, our primary objective is to install both ROS and Python-ROS interfaces to be able to control our robot arm. As our intention is to use ROS2 Humble, we have already taken the necessary steps to set up Ubuntu 22.04. It was essential to select this specific version of Ubuntu since ROS distributions are OS-specific, and ROS2 Humble exclusively works with Ubuntu 22.04. Consequently, we will proceed with the installation of ROS2 Humble on our Ubuntu Linux 22.04 system.
 
-PincherX 100 robot arm comes with ROS2 interface package to make our lives easier. The `robot_model` argument in the launch files for this arm is **px100**, so this is the code name that we will use for this robot arm. px stands for PincherX and 100 is the length of both the forearm and upper-arm links in millimeters (you can verify this with your robot arm). 
+PincherX 100 robot arm comes with a ROS2 interface package to make our lives easier. The `robot_model` argument in the launch files for this arm is **px100**, so this is the code name that we will use for this robot arm. px stands for PincherX, and 100 is the length of both the forearm and upper-arm links in millimeters (you can verify this with your robot arm). 
 
-What you need:
+**What you need:**
 - PincherX 100 robot arm 
 - Computer running Ubuntu 22.04
 
