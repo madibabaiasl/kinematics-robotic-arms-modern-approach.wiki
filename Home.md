@@ -9,6 +9,7 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Python-Programming-with-Emphasis-on-Robotics-Applications">Prerequisite: Introduction to Python Programming with Emphasis on Robotics Applications</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Prerequisite:-Introduction-to-Robot-Operating-System-ROS2">Prerequisite: Introduction to Robot Operating System ROS2</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-1:-Introduction">Lesson 1: Introduction</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit">Class Activity 1: Introducing the PincherX 100 Robot Arm and Vision Kit</a>
 
 
 
