@@ -79,7 +79,7 @@ There are other classifications of robots based on their application that you ca
 
 https://www.mecharithm.com/news/robotics/based-on-application 
 
-In modern robotics, we will deep dive into the kinematics, dynamics, motion planning, and control of robots. You may ask why we call this modern robotics. The reason is that we are using a modern approach to robotics and that is using the techniques of classical screw theory in today's robotics problems that can largely simplify the complexity of these problems.  
+In these course series, we will deep dive into the kinematics, dynamics, motion planning, and control of robots. You may ask why we call this modern robotics. The reason is that we are using a modern approach to robotics and that is using the techniques of classical screw theory in today's robotics problems that can largely simplify the complexity of these problems.  
 
 <figure>
 <p align="center">
