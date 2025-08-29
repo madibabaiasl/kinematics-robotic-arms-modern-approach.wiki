@@ -53,7 +53,7 @@ https://youtu.be/U0v_0ZyX-SI
 
 <img width="217" alt="smart servo" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d008a8d0-25e1-45aa-89a0-59b289c3124e">
 
-These servos come with a small-size USB communication converter (it converts USB to TTL/RS-485) that enables to control and to operate the DYNAMIXEL with the computer. It has both 3Pin connectors for TTL communication and 4Pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). What is the communication used in the PincherX 100? 
+These servos come with a small-sized USB communication converter (it converts USB that the computer understands to serial communication TTL/RS-485 that servos understand) that enables controlling and operating the DYNAMIXEL with the computer. It has both 3-pin connectors for TTL communication and 4-pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). What is the communication used in the PincherX 100 (note that the type of communication is dependent on the servo model used but you can see that from the connected pins)? 
 
 ![u2d2_separate_ttl_485](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/384fba32-35bd-4ead-a94b-f47a76dbaa58)
 <figcaption> <p align="center">Photo credit: ROBOTIS</figcaption> </p>
