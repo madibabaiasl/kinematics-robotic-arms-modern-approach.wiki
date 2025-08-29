@@ -151,12 +151,4 @@ Step 4. Now that you feel comfortable working with the physical robot arm, hold 
 So by the end of this part, you should know:
 - how to interact with the **virtual robot** through interbotix_xsarm_descriptions package 
 - how to interact with the **real robot** through interbotix_xsarm_control package 
-- become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available. 
-
-## Guidelines for Lab 2 report
-
-- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. 
-- A good report for this lab that can get the whole points has these components: 1. A short summary of the activities done (90 points), 2. Challenges faced and how you solved them (10 points). Include photos/diagrams in the summary. Alternatively you can submit a short video that includes the short summary of activities done and explanation of the challenges faced and how you solved them.  
-- Reports are due **one week after the class** that they are completed. You can submit the report one week later than the due date for half credit.
-
-Pat yourself on the back for completing Lab 2! You've done a fantastic job.   
+- become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available.   
