@@ -111,7 +111,7 @@ Unlike the fast-paced problem-solving approach needed in dealing with industrial
 
 In these course series, we approach robotics from a research perspective. While many concepts we discuss apply to industrial robots, such as coordinate frames, rotation matrices, and forward kinematics, our goal is to leverage tools like Python and ROS to pave the way for future innovations.
 
-Although robotics is an ever-evolving and actively researched field, the fundamental principles of robot design, including modeling, perception, planning, and control, are well-established. In this course, we will explore these fundamentals in theory and practice, focusing on arm-type manipulators. Through hands-on experience, you will have the opportunity to work with a real robotic arm, controlled by the Robot Operating System (ROS), to gain practical insights into these topics.
+Although robotics is an ever-evolving and actively researched field, the fundamental principles of robot design, including modeling, perception, planning, and control, are well-established. In these courses, we will explore these fundamentals in theory and practice, focusing on arm-type manipulators. Through hands-on experience, you will have the opportunity to work with a real robotic arm, controlled by the Robot Operating System (ROS), to gain practical insights into these topics.
 
 
 ## Ethical Considerations
