@@ -76,9 +76,9 @@ The other sensor that we will use in this course is the camera and the vision ki
 
 ## Report Requirement for Class Activity 1
 After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
-- **Title, Name **
-- **Introduction**: Briefly explain the purpose of the activity.
-- **Materials and Setup**: Make sure to include photos of your setup 
-- **Answers to Embedded Questions**: Make sure to include photos/diagrams when needed. There are **6** embedded questions that need to be answered. 
-- **Reflection**: A short reflection on any interesting observations, surprises, or difficulties.  
-- **References**: Note that utilizing AI should be disclosed here. Also, 100% AI-generated content will get 0. 
+- **Title, Name** (5 points)
+- **Introduction**: Briefly explain the purpose of the activity (15 points).
+- **Materials and Setup**: Make sure to include photos of your setup (20 points).  
+- **Answers to Embedded Questions**: Make sure to include photos/diagrams when needed. There are **6** embedded questions that need to be answered (5 points each/30 points total). 
+- **Reflection**: A short reflection on any interesting observations, surprises, or difficulties (20 points).  
+- **References**: Note that utilizing AI should be disclosed here. Also, 100% AI-generated content will get 0 (10 points). 
