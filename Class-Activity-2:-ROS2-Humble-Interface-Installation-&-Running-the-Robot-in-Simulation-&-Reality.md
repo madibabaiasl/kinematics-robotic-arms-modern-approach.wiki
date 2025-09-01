@@ -158,6 +158,6 @@ After completing this activity, **each** student should write and submit a short
 - **Title, Name** (5 points)
 - **Introduction**: Briefly explain the aim of the activity (15 points). 
 - **Materials and Methods**: make sure to include photos (20 points). 
-- **Results** (30 points). 
+- **Results**: make sure to include photos/videos (30 points). 
 - **Reflection**: A short reflection on any interesting observations, surprises, or difficulties (20 points). 
 - **References**: Note that utilizing (or not utilizing) AI should be disclosed here. Also, 100% AI-generated content will get 0 (10 points). 
