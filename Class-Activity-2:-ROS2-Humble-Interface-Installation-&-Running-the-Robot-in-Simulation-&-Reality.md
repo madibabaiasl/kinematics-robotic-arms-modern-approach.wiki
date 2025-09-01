@@ -151,4 +151,13 @@ Step 4. Now that you feel comfortable working with the physical robot arm, hold 
 So by the end of this part, you should know:
 - how to interact with the **virtual robot** through interbotix_xsarm_descriptions package 
 - how to interact with the **real robot** through interbotix_xsarm_control package 
-- become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available.   
+- become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available. 
+
+## Report Requirement for Class Activity 2
+After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
+- **Title, Name** (5 points)
+- **Introduction**: Briefly explain the aim of the activity (15 points). 
+- **Materials and Methods**: make sure to include photos (20 points). 
+- **Results** (30 points). 
+- **Reflection**: A short reflection on any interesting observations, surprises, or difficulties (20 points). 
+- **References**: Note that utilizing (or not utilizing) AI should be disclosed here. Also, 100% AI-generated content will get 0 (10 points). 
