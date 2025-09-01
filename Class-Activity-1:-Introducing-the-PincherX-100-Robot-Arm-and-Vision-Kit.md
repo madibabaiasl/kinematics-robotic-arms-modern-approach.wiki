@@ -43,9 +43,9 @@ Our arm is now ready for ROS installation in the next class activity.
 
 ## PincherX 100's links, joints, actuators, and sensors
 
-**Question 1:** Based on what we have learned in lesson 1, in terms of the kinematics design, what kind of robot is the PincherX 100? 
+**Question 1:** Based on what we have learned in lesson 1, in terms of the kinematics design, what kind of robot is the PincherX 100? Explain.  
 
-**Question 2:** Identify the robot's links and joints. 
+**Question 2:** Identify the robot's links and joints. Annotate the robot’s links/joints on the real robot (include the picture). 
 
 The links of the PincherX 100 robot arm are actuated using the Dynamixel X-Series smart servos by ROBOTIS, where each smart servo has a motor, a control board, a gearbox, and an encoder that can fine-tune smooth joint motions. Learn more about smart servos at the link below:
 
@@ -55,7 +55,7 @@ https://youtu.be/U0v_0ZyX-SI
 
 These servos come with a small-sized USB communication converter (it converts USB that the computer understands to serial communication TTL/RS-485 that servos understand) that enables controlling and operating the DYNAMIXEL with the computer. It has both 3-pin connectors for TTL communication and 4-pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). 
 
-**Question 3:** What is the communication used in the PincherX 100 and why (note that the type of communication is dependent on the servo model used but you can see that from the connected pins)? 
+**Question 3:** What is the communication used in the PincherX 100 and why (note that the type of communication is dependent on the servo model used, but you can see that from the connected pins)? 
 
 ![u2d2_separate_ttl_485](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/384fba32-35bd-4ead-a94b-f47a76dbaa58)
 <figcaption> <p align="center">Photo credit: ROBOTIS</figcaption> </p>
@@ -72,13 +72,12 @@ The other sensor that we will use in this course is the camera and the vision ki
 
 **Question 5:** According to lesson 1, what kind of sensor is this camera? 
 
-**Question 6:** According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Tip: use the datasheet below to answer this question:
-
-[Intel-RealSense-D400-Series-Datasheet-March-2023.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12423369/Intel-RealSense-D400-Series-Datasheet-March-2023.pdf)
+**Question 6:** According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Show with a simple diagram. 
 
 ## Report Requirement for Class Activity 1
 After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
 - Title, Name 
 - Introduction: Briefly explain the purpose of the activity.
 - Materials and Setup: Make sure to include photos of your setup 
-- Answers to Embedded Questions: Make sure to include photos/diagrams when needed
+- Answers to Embedded Questions: Make sure to include photos/diagrams when needed. There are 6 embedded questions that need to be answered. 
+- 
