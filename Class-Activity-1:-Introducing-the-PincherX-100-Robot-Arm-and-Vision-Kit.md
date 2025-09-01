@@ -53,7 +53,9 @@ https://youtu.be/U0v_0ZyX-SI
 
 <img width="217" alt="smart servo" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d008a8d0-25e1-45aa-89a0-59b289c3124e">
 
-These servos come with a small-sized USB communication converter (it converts USB that the computer understands to serial communication TTL/RS-485 that servos understand) that enables controlling and operating the DYNAMIXEL with the computer. It has both 3-pin connectors for TTL communication and 4-pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). What is the communication used in the PincherX 100 (note that the type of communication is dependent on the servo model used but you can see that from the connected pins)? 
+These servos come with a small-sized USB communication converter (it converts USB that the computer understands to serial communication TTL/RS-485 that servos understand) that enables controlling and operating the DYNAMIXEL with the computer. It has both 3-pin connectors for TTL communication and 4-pin connectors for RS-485 communication (two different methods used for data transmission in electronic systems). 
+
+**Question 3:** What is the communication used in the PincherX 100 (note that the type of communication is dependent on the servo model used but you can see that from the connected pins)? 
 
 ![u2d2_separate_ttl_485](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/384fba32-35bd-4ead-a94b-f47a76dbaa58)
 <figcaption> <p align="center">Photo credit: ROBOTIS</figcaption> </p>
@@ -64,14 +66,19 @@ https://emanual.robotis.com/docs/en/parts/interface/u2d2/
 
 Now let's talk about the sensors. As mentioned earlier, the smart servos have embedded encoders that provide feedback on the position, velocity, and torque of the motor. This feedback is used to control the motor and to ensure that it operates within its safe operating limits. 
 
-**Question 3:** According to lesson 1, what kind of sensor is this encoder? 
+**Question 4:** According to lesson 1, what kind of sensor is this encoder? 
 
 The other sensor that we will use in this course is the camera and the vision kit that comes with it. This sensor will allow us to add a computer vision component to our robot setup to perform different tasks that need that extra eye. The camera that we will use is the Intel D415 RealSense Depth Camera, which features 1920x1080 resolution at 30fps with a 65° × 40° field of view and an ideal range of 0.5m to 3m.
 
-**Question 4:** According to lesson 1, what kind of sensor is this camera? 
+**Question 5:** According to lesson 1, what kind of sensor is this camera? 
 
-**Question 5:** According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Tip: use the datasheet below to answer this question:
+**Question 6:** According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Tip: use the datasheet below to answer this question:
 
 [Intel-RealSense-D400-Series-Datasheet-March-2023.pdf](https://github.com/madibabaiasl/modern-robotics-I-course/files/12423369/Intel-RealSense-D400-Series-Datasheet-March-2023.pdf)
 
 ## Report Requirement for Class Activity 1
+After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
+- Title, Name 
+- Introduction: Briefly explain the purpose of the activity.
+- Materials and Setup: Make sure to include photos of your setup 
+- Answers to Embedded Questions: Make sure to include photos/diagrams when needed
