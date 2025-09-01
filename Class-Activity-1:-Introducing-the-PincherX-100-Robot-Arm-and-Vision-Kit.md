@@ -64,7 +64,7 @@ https://emanual.robotis.com/docs/en/parts/interface/u2d2/
 
 Now let's talk about the sensors. As mentioned earlier, the smart servos have embedded encoders that provide feedback on the position, velocity, and torque of the motor. This feedback is used to control the motor and to ensure that it operates within its safe operating limits. 
 
-Question 3: According to lesson 1, what kind of sensor this encoder is? 
+**Question 3:** According to lesson 1, what kind of sensor this encoder is? 
 
 The other sensor that we will use in this course is the camera and the vision kit that comes with it. This sensor will allow us to add a computer vision component to our robot setup to perform different tasks that need that extra eye. The camera that we will use is the Intel D415 RealSense Depth Camera which features 1920x1080 resolution at 30fps with a 65° × 40° field of view and an ideal range of 0.5m to 3m.
 
