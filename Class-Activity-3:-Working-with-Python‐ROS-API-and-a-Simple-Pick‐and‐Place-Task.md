@@ -19,7 +19,9 @@ Now let's see the functionality of the Python API with a couple of examples.
 **Step 1:** Open up a terminal by pressing `Ctrl + Alt + T`  
 **Step 2:** Run the command below to launch the robot arm in simulation (the reason we do it first in simulation is that if we impose a certain pose on the real robot that is beyond its limit, **we can damage our robot arm**. So, **make sure that everything works fine in the simulation before trying it on the robot**):
 
-`ros2 launch interbotix_xsarm_control xsarm_control.launch.py robot_model:=px100 use_sim:=true`
+``` ubuntu
+ros2 launch interbotix_xsarm_control xsarm_control.launch.py robot_model:=px100 use_sim:=true
+```
 
 **Explanation of this command:** Here, we launched the ROS2 launch file named [xsarm_control.launch.py](https://github.com/Interbotix/interbotix_ros_manipulators/blob/rolling/interbotix_ros_xsarms/interbotix_xsarm_control/launch/xsarm_control.launch.py) from the [interbotix_xsarm_control](https://github.com/Interbotix/interbotix_ros_manipulators/tree/rolling/interbotix_ros_xsarms/interbotix_xsarm_control) package. It configures the launch to use the "px100" robot model and enables simulation mode (use_sim:=true). Note that a launch file in ROS2 is used to start and configure various nodes.   
  
