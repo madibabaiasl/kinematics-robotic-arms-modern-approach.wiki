@@ -49,9 +49,6 @@ def main():
     bot.arm.go_to_home_pose()
     bot.arm.go_to_sleep_pose()
 
-    bot.shutdown()
-
-
 if __name__ == '__main__':
     main()
 ```
