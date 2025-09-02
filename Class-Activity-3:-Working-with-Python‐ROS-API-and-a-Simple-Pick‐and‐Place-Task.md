@@ -1,4 +1,4 @@
-## Objectives of Lab 3:
+## Objectives:
 - Working with Python-ROS interface 
 - Doing a simple pick-and-place task
 
