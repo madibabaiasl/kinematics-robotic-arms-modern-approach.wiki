@@ -55,7 +55,7 @@ if __name__ == '__main__':
 
 This Python code uses the **InterbotixManipulatorXS** class from the [interbotix_xs_modules.xs_robot.arm](https://github.com/Interbotix/interbotix_ros_toolboxes/blob/rolling/interbotix_xs_toolbox/interbotix_xs_modules/interbotix_xs_modules/xs_robot/arm.py) module to control our robot arm. Locate **InterbotixManipulatorXS** class within **arm.py** and see what functionalities it can give to our robot arm. 
 
-In the code snippet above, the InterbotixManipulatorXS **class** from the interbotix_xs_modules.xs_robot.arm **module** is employed to control our robotic arm. Could you elaborate on how this code demonstrates the principles of **classes and objects** in Python?
+**Question 1.** In the code snippet above, the InterbotixManipulatorXS **class** from the interbotix_xs_modules.xs_robot.arm **module** is employed to control our robotic arm. Could you elaborate on how this code demonstrates the principles of **classes and objects** in Python?
 
 In particular:
 
