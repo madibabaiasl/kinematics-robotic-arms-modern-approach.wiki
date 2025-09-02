@@ -74,7 +74,7 @@ The other sensor that we will use in this course is the camera and the vision ki
 
 **Question 6:** According to lesson 1, what is the main limitation of a single camera and how do you think this camera solves it? Show with a simple diagram. 
 
-## Report Requirement for Class Activity 1
+## Report Requirements for Class Activity 1
 After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
 - **Title, Name** (5 points)
 - **Introduction**: Briefly explain the purpose of the activity (15 points).
