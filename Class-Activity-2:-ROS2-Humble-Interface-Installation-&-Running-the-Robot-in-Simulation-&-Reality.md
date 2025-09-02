@@ -153,7 +153,7 @@ So by the end of this part, you should know:
 - how to interact with the **real robot** through interbotix_xsarm_control package 
 - become familiar with some of concepts of the the arm's ROS2 packages like different **topics and services** that you have available. 
 
-## Report Requirement for Class Activity 2
+## Report Requirements for Class Activity 2
 After completing this activity, **each** student should write and submit a short report in PDF format to this activity via Canvas. You can use the text editor of your choice to write the report (Word, Google Docs, LateX), but all reports should have the following titles and sections:
 - **Title, Name** (5 points)
 - **Introduction**: Briefly explain the aim of the activity (15 points). 
