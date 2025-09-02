@@ -27,7 +27,7 @@ ros2 launch interbotix_xsarm_control xsarm_control.launch.py robot_model:=px100 
  
 By running this code, you will have the robot in the RViz environment. 
 
-**Step 3:** Using the following code, you can control the joint positions (they are in **radians**). The joint positions in this code are **intentionally** missing. First, go to the [lab 1](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit) and look at the table containing the **joint limits**. After that, fill in the blanks with proper joint angles in radians. Make a .py file in the **Visual Studio Code** and put your code there and then save it as **joint_control_px100.py** in the **current** directory.  
+**Step 3:** Using the following code, you can control the joint positions (they are in **radians**). The joint positions in this code are **intentionally** missing. First, go to the [Class Activity 1](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit) and look at the table containing the **joint limits**. After that, fill in the blanks with proper joint angles in radians. Make a .py file in the **Visual Studio Code** and put your code there and then save it as **joint_control_px100.py** in the **current** directory.  
 
 ``` Python
 # Copyright 2022 Trossen Robotics
