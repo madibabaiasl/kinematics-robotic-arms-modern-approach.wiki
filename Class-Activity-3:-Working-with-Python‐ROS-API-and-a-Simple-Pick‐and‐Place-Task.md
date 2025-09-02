@@ -61,7 +61,6 @@ In particular:
 
 - How does the code create an instance of the InterbotixManipulatorXS class to represent the robotic arm?
 - How are the object methods such as go_to_home_pose(), set_joint_positions(), and go_to_sleep_pose() utilized to interact with the robotic arm?
-- How is the lifecycle of the arm object managed, and why is calling bot.shutdown() important?
 
 **Step 4:** In the command line type: `python3 joint_control_px100.py` or **alternatively** you can run the code right from the VS code. 
 
