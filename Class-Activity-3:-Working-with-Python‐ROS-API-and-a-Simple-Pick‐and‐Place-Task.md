@@ -25,7 +25,7 @@ ros2 launch interbotix_xsarm_control xsarm_control.launch.py robot_model:=px100 
 
 **Explanation of this command:** Here, we launched the ROS2 launch file named [xsarm_control.launch.py](https://github.com/Interbotix/interbotix_ros_manipulators/blob/rolling/interbotix_ros_xsarms/interbotix_xsarm_control/launch/xsarm_control.launch.py) from the [interbotix_xsarm_control](https://github.com/Interbotix/interbotix_ros_manipulators/tree/rolling/interbotix_ros_xsarms/interbotix_xsarm_control) package. It configures the launch to use the "px100" robot model and enables simulation mode (use_sim:=true). Note that a launch file in ROS2 is used to start and configure various nodes.   
  
-By running this code, you will have the robot in the RviZ environment. 
+By running this code, you will have the robot in the RViz environment. 
 
 **Step 3:** Using the following code, you can control the joint positions (they are in **radians**). The joint positions in this code are **intentionally** missing. First, go to the [lab 1](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lab-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit) and look at the table containing the **joint limits**. After that, fill in the blanks with proper joint angles in radians. Make a .py file in the **Visual Studio Code** and put your code there and then save it as **joint_control_px100.py** in the **current** directory.  
 
