@@ -11,6 +11,7 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-1:-Introduction">Lesson 1: Introduction</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-1:-Introducing-the-PincherX-100-Robot-Arm-and-Vision-Kit">Class Activity 1: Introducing the PincherX 100 Robot Arm and Vision Kit</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-2:-ROS2-Humble-Interface-Installation-&-Running-the-Robot-in-Simulation-&-Reality">Class Activity 2: ROS2 Humble Interface Installation & Running the Robot in Simulation & Reality</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-3:-Working-with-Python%E2%80%90ROS-API-and-a-Simple-Pick%E2%80%90and%E2%80%90Place-Task">Class Activity 3: Working with Python‐ROS API and a Simple Pick‐and‐Place Task</a>
 
 
 
