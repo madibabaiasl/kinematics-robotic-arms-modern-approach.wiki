@@ -22,6 +22,14 @@ The configuration of something answers the question, where is that thing? For ex
 
 As another example, to know the configuration of a point on a plane, we need to know the x and y coordinates of that point.
 
+<figure>
+<p align="center">
+<img width="264" height="241" alt="config_on_plane" src="https://github.com/user-attachments/assets/29f0d3ee-0f13-4ecc-a688-b21176272551" />
+<figcaption> <p align="center">The configuration of a point on a plane.</figcaption> </p>
+</p>
+</figure>
+
+
 Just as knowing the angle of a door's hinge or the x and y coordinates of a point on a plane defines their positions, the configuration of a robot is the specific arrangement of its movable parts, which includes the positions and orientations of its joints and links. It defines the robot's exact location and orientation in space at a given moment. On the other hand, the degrees of freedom (DOF) of a robot represent the number of independent ways the robot can move. Each DOF corresponds to a distinct motion that the robot can perform. These motions can involve translations (linear movements) and rotations (angular movements) along specific axes. 
 
 We will come back to the concept of configuration when we study position and orientation for robots but here it is essential to understand its connection to the concept of DOFs. The configuration of a robot defines its position and orientation using various joint variables, while the degrees of freedom specify the number of independent motions it can perform. These concepts are deeply intertwined, forming the foundation for understanding a robot's mobility, kinematics, and design considerations.
