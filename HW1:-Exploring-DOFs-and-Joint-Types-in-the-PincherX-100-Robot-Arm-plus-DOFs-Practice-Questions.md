@@ -18,7 +18,7 @@ https://youtu.be/RYROSBkbkp8
 
 **Step 2.** Using Grübler’s formula that we learned in lesson 2, calculate the total DOFs of the PincherX 100 Robot Arm (do not take into account the opening and closing of the end-effector). Note that a joint connects two links and traditionally ground is considered a link (because the first joint connects the ground to the first link of the robot) (20 points). 
 
-**Step 3.** Using the joint control code in Lab 3, experimentally show that the robot actually has that number of DOFs. Write the code and first show it in simulation and then try it on the robot arm. Submit a video for this part (20 points).  
+**Step 3.** Using the joint control code we had in one of the class activities, experimentally show that the robot actually has that number of DOFs. Write the code and first show it in simulation and then try it on the robot arm. Submit a video for this part (20 points).  
 
 ## Practice Exercises
 
