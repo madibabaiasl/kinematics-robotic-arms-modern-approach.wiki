@@ -5,7 +5,7 @@ In robotics, degrees of freedom (DOFs) refer to the number of independent variab
 In this lesson, you will become familiar with:
 - the concept of DOF for robots
 - different joints in robots and how they put constraints on the motion of the links
-- a general formula that you can find the DOFs of any mechanism and not just the robot arms
+- a general formula that you can use to find the DOFs of any mechanism, and not just the robot arms
 
 What does it mean when we say that DOFs are the number of independent variables or parameters required to uniquely specify the configuration of a robot? What is the configuration of something? 
 
