@@ -42,7 +42,7 @@ For your attention, I have shown joints and links in one leg as follows:
 
 The same can be applied to other legs:
 - Use Grubler's formula to find the degrees of freedom of the Spot robot (points). 
-- Diagram of the Spot's arm (Courtesy of Boston Dynamics) is shown in the photo below. Find the degrees of freedom of the arm (points):
+- Diagram of the Spot's arm (Courtesy of Boston Dynamics) is shown in the photo below. Find the degrees of freedom of the arm using Grubler's formula (points):
 
 
 <figure>
