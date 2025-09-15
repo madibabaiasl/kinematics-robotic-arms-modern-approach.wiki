@@ -1,4 +1,4 @@
-## Objectives of lab 4
+## Objectives of HW1
 
 - Understanding the concept of DOFs and different joint types using the PincherX 100 Robot Arm
 - Being able to calculate the DOFs for different types of robots and mechanisms
