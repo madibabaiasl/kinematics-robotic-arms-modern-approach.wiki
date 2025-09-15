@@ -173,7 +173,7 @@ Rewriting the formula in terms of the DOFs of the joints we can get this formula
 
 $$\text{dof} = m (N - 1 - J) + \sum_{i=1}^{J} f_i$$
 
-This is called Grübler’s formula which can be used to find the degrees of freedom of any mechanism. **Remember that all constraints are independent.** Also, not that each joint connects two links. For example for the planar robot below, the first joint connects the ground link to the first link of the robot.
+This is called Grübler’s formula which can be used to find the degrees of freedom of any mechanism. **Remember that all constraints are independent.** Also, note that each joint connects two links. For example for the planar robot below, the first joint connects the ground link to the first link of the robot.
 
 Now let’s see some examples.
 
