@@ -22,6 +22,20 @@ https://youtu.be/RYROSBkbkp8
 
 ## Practice Exercises
 
+1. Spot is an agile mobile robot designed by Boston Dynamics to help automate tasks that are either dangerous or tedious for humans to do. It is mostly intended to be used in construction sites, contaminated environments, power plants, and other areas. It consists of a main body with four legs, and can also have a robot arm to increase its versatility. The robot arm enables Spot to navigate harsh environments and interact with the world in various ways, such as opening doors, flipping breakers, and carrying small loads. Spot, together with its arm, can be seen in the following figures:
+
+<figure>
+<p align="center">
+<img width="876" height="288" alt="spot_boston_dyn" src="https://github.com/user-attachments/assets/df8260cb-45e3-412f-a9bd-5ef1cc0aa514" />
+<figcaption> <p align="center">Spot quadruped robot with arm from Boston Dynamics. </figcaption></p>
+</p>
+</figure>
+
+
+
+
+
+
 1. Three identical SRS open-chain arms are grasping a common object, as shown in the figure below:
 
 <figure>
