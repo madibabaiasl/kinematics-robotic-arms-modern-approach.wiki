@@ -31,7 +31,7 @@ https://youtu.be/RYROSBkbkp8
 </p>
 </figure>
 
-For your attention, I have shown joints and links in one leg shown as follows:
+For your attention, I have shown joints and links in one leg as follows:
 
 <figure>
 <p align="center">
@@ -40,9 +40,17 @@ For your attention, I have shown joints and links in one leg shown as follows:
 </p>
 </figure>
 
+The same can be applied to other legs:
+- Use Grubler's formula to find the degrees of freedom of the Spot robot (points). 
+- Diagram of the Spot's arm (Courtesy of Boston Dynamics) is shown in the photo below. Find the degrees of freedom of the arm (points):
 
 
-
+<figure>
+<p align="center">
+<img width="775" height="279" alt="spot_arm" src="https://github.com/user-attachments/assets/7c465fe0-bd50-42b9-a5d3-8a874879db44" />
+<figcaption> <p align="center">Spot's arm (Courtesy of Boston Dynamics). </figcaption></p>
+</p>
+</figure>
 
 
 1. Three identical SRS open-chain arms are grasping a common object, as shown in the figure below:
