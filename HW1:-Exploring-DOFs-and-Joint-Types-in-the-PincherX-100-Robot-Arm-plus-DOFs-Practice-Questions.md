@@ -26,7 +26,7 @@ https://youtu.be/RYROSBkbkp8
 
 <figure>
 <p align="center">
-<img width="584" height="288" alt="spot_boston_dyn" src="https://github.com/user-attachments/assets/df8260cb-45e3-412f-a9bd-5ef1cc0aa514" />
+<img width="584" height="192" alt="spot_boston_dyn" src="https://github.com/user-attachments/assets/df8260cb-45e3-412f-a9bd-5ef1cc0aa514" />
 <figcaption> <p align="center">Spot quadruped robot with arm from Boston Dynamics. </figcaption></p>
 </p>
 </figure>
