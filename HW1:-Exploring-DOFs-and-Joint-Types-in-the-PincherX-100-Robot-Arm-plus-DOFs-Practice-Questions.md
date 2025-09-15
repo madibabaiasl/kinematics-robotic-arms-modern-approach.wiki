@@ -31,6 +31,15 @@ https://youtu.be/RYROSBkbkp8
 </p>
 </figure>
 
+For your attention, I have shown joints and links in one leg shown as follows:
+
+<figure>
+<p align="center">
+<img width="423" height="441" alt="spot_robot" src="https://github.com/user-attachments/assets/e7369d54-872f-4c4a-bc9a-8666cc166acb" />
+<figcaption> <p align="center">Joints and links of one leg of spot. </figcaption></p>
+</p>
+</figure>
+
 
 
 
