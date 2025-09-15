@@ -1,9 +1,9 @@
 ## Objectives of HW1
 
-- Understanding the concept of DOFs and different joint types using the PincherX 100 Robot Arm
+- Deepening understanding of the concept of DOFs and different joint types using the PincherX 100 Robot Arm
 - Being able to calculate the DOFs for different types of robots and mechanisms
 
-Here are some implementations by students in the previous semesters in case you are interested:
+Here are some implementations by students in the previous semesters, in case you are interested:
 
 https://youtu.be/RYROSBkbkp8
 
@@ -43,7 +43,6 @@ For your attention, I have shown joints and links in one leg as follows:
 The same can be applied to other legs. Use Grubler's formula to find the degrees of freedom of the Spot robot (**20 points**). 
 
 A diagram of the Spot's arm (Courtesy of Boston Dynamics) is shown in the photo below. Find the degrees of freedom of the arm using Grubler's formula (**20 points**):
-
 
 <figure>
 <p align="center">
