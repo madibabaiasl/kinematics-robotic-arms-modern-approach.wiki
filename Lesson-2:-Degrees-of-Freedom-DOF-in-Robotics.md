@@ -39,7 +39,7 @@ Just as knowing the angle of a door's hinge or the x and y coordinates of a poin
 </p>
 </figure>
 
-We will come back to the concept of configuration when we study position and orientation for robots but here it is essential to understand its connection to the concept of DOFs. The configuration of a robot defines its position and orientation using various joint variables, while the degrees of freedom specify the number of independent motions it can perform. These concepts are deeply intertwined, forming the foundation for understanding a robot's mobility, kinematics, and design considerations.
+We will come back to the concept of configuration when we study position and orientation for robots but here it is essential to understand its connection to the concept of DOFs. The configuration of a robot defines its position and orientation using **various joint variables**, while the degrees of freedom specify **the number of independent motions it can perform**. These concepts are deeply intertwined, forming the foundation for understanding a robot's mobility, kinematics, and design considerations.
 
 Now that we understand how the configuration and DOFs relate to each other, let's first discuss the DOFs of a rigid body in space. 
 
