@@ -378,6 +378,35 @@ Proof. $`||y||^2 = y^T y = x^T R^T R x = x^T x = ||x||^2`$
 
 Where $`||.||`$ is the norm of the vector.
 
+---
+### Test Yourself
+
+**Question 1. Which of the following properties is always true for the set of rotation matrices in SO(n)?**
+
+A) Closure and Associativity
+
+B) Closure and Commutativity
+
+C) Associativity and Commutativity
+
+D) None of the above
+
+**Question 2. In general, rotation matrices in SO(3) are:**
+
+A) Commutative but not associative
+
+B) Associative but not commutative
+
+C) Both commutative and associative
+
+D) Neither commutative nor associative
+
+Question 3. What is the inverse of a rotation matrix $`R \in So(3)`$
+
+
+
+---
+
 ## Uses of Rotation Matrices
 
 A rotation matrix can be used for three different purposes that we will discuss in the coming paragraphs.
