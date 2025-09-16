@@ -33,6 +33,8 @@ A vector can also represent a point p in the physical space. If we choose to giv
 </p>
 </figure>
 
+### Test yourself
+
 ## Frames in Robotics
 
 In Robotics, frames are important. We use **frames** to represent the robot’s **configurations**, **velocities**, and **forces** causing the motion. Frames in robotics:
