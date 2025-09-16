@@ -37,12 +37,15 @@ A vector can also represent a point p in the physical space. If we choose to giv
 
 **Question 1.** What is the key difference between a free vector and a vector in robotics?
 
-A)
-B)
+A) A free vector has magnitude only, while a vector has direction only.
 
-C)
+B) A free vector is coordinate-free, while a vector depends on the choice of coordinate frame and length scale.
 
-D)
+C) A free vector represents a point in space, while a vector cannot represent a point.
+
+D) A free vector exists only in 2D, while a vector exists only in 3D.
+
+
 
 ## Frames in Robotics
 
