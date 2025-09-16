@@ -573,6 +573,17 @@ $`p_{b} = \begin{pmatrix}
 
 Note that the **subscript cancellation** rule works here too.
 
+---
+### Test Yourself - Continuation from the previous Test Yourself
+
+If a point has coordinates $`p_b = \begin{pmatrix}
+2\\
+-1\\
+3
+\end{pmatrix}`$ in the body frame, find its coordinates $`p_s`$ in the space frame.
+
+---
+
 ### Rotating a Vector or a Frame (Rotation matrix is an operator)
 
 Another application (and the final one) of a rotation matrix is to rotate a vector or a frame. Here again, a rotation matrix is an operator that acts on a vector or a frame to rotate it.
