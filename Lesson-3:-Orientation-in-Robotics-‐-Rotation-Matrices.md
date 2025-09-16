@@ -682,7 +682,7 @@ $`Rot(\hat{x},\theta) = \begin{pmatrix}
 0 & sin\theta & cos\theta
 \end{pmatrix}`$
 
-With the same approach rotation operators representing the rotations about the y-axis and the z-axis can be found as:
+With the same approach, rotation operators representing the rotations about the y-axis and the z-axis can be found as (**draw them and show that the equations are correct**):
 
 $`Rot(\hat{y},\theta) = \begin{pmatrix}
 cos\theta & 0 & sin\theta\\
