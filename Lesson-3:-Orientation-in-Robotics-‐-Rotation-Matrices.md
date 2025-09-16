@@ -401,7 +401,7 @@ C) Both commutative and associative
 
 D) Neither commutative nor associative
 
-Question 3. What is the inverse of a rotation matrix $`R \in So(3)`$
+**Question 3. What is the inverse of a rotation matrix $`R \in SO(3)`$?**
 
 
 
