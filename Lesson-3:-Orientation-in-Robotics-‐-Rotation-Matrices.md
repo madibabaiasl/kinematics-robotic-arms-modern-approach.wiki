@@ -496,6 +496,16 @@ $`p_s = \begin{pmatrix}
 -1
 \end{pmatrix}`$
 
+---
+
+### Test Yourself
+
+A space frame {s} and a body frame {b} are related as follows:
+- The $`\hat{x_b}`$ axis points in the same direction as the $`\hat{y_s}`$ axis
+- 
+
+---
+
 ### Changing the Reference Frame of a Vector or a Frame (Rotation Matrix is an Operator)
 
 One of the applications of a rotation matrix is to **change the reference frame** of a vector or a frame. Here, a rotation matrix is an operator that acts on a vector or a frame to change its reference frame. For example, to show the change of frame of reference for a coordinate frame, suppose that we have the rotation matrix representing the orientation of the {c} frame relative to the {b} frame as (frames are defined above):
