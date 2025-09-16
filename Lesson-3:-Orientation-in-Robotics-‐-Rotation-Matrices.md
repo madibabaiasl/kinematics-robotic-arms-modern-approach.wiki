@@ -299,6 +299,22 @@ r_{21} & r_{22}
 
 The columns of this matrix are the coordinate axes of the {b} frame expressed in the coordinate axes of the {s} frame. And since both the base frame axes and the body frame axes are unit vectors, their dot product is the cosine of the angle between the vectors. Note that $`\alpha \in [0,2\pi)`$. 
 
+---
+
+### Test Yourself
+
+**Question 1. What does the group of rotation matrices SO(3) represent, and what conditions must a 3×3 matrix satisfy to belong to SO(3)?**
+
+A) All 3×3 matrices with determinant = 0
+
+B) All 3×3 matrices with $`R^T R = I`$ and $`det(R)=I`$
+
+C) All 2×2 matrices with determinant = ±1
+
+D) All diagonal matrices with determinant = 1
+
+---
+
 ## Properties of Rotation Matrices
 
 Sets of rotation matrices SO(2) and SO(3) are groups and thus have **properties of a mathematical group**. In general, the SO(n) groups are called **Lie groups**. A **mathematical group** has a **set of elements** and **an operation on two elements** (this operation is **matrix multiplication** for SO(n)) such that for all $`R_1`$ and $`R_2`$ in the group SO(n):
