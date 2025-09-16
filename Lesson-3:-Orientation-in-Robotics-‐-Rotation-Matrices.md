@@ -35,7 +35,7 @@ A vector can also represent a point p in the physical space. If we choose to giv
 
 ### Test Yourself
 
-**Question 1.** What is the key difference between a free vector and a vector in robotics?
+**Question 1.** **What is the key difference between a free vector and a vector in robotics?**
 
 A) A free vector has magnitude only, while a vector has direction only.
 
@@ -45,7 +45,7 @@ C) A free vector represents a point in space, while a vector cannot represent a 
 
 D) A free vector exists only in 2D, while a vector exists only in 3D.
 
-**Question 2.** If we represent the same physical point p in two different coordinate frames with different length scales, what happens?
+**Question 2.** **If we represent the same physical point p in two different coordinate frames with different length scales, what happens?**
 
 A) The physical point changes its location in space.
 
