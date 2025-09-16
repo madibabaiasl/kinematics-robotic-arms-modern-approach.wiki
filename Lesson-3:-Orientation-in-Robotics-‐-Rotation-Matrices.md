@@ -648,9 +648,9 @@ A) Multiplying $`p_s`$ by $`R_{sb}`$ gives the same vector expressed in frame {b
 
 B) Multiplying $`p_s`$ by $`R_{sb}`$ rotates the vector but keeps it expressed in frame {s}.
 
-C) Multiplying $`p_s`$ $`{R_{sb}}^T`$
+C) Multiplying $`p_s`$ by $`{R_{sb}}^T`$ rotates the vector in frame {s}.
 
-D)
+D) Multiplying $`p_s`$ by $`{R_{sb}}^T`$ rotates the vector in frame {b}.
 
 ---
 
