@@ -180,7 +180,8 @@ $`\hat{x}_b.\hat{y}_b = \hat{x}_b.\hat{z}_b = \hat{y}_b.\hat{z}_b = 0 \rightarro
 
 We can write these six constraints in a **compact form** as $`R^T R = I`$. Where $`R^T`$ is the **transpose** of R and I is the **identity** matrix. See the proof here if you are interested:
 
-https://github.com/user-attachments/assets/b013c1fd-4093-4ea9-851c-950276172c16
+
+https://github.com/user-attachments/assets/aa4a8310-33b3-4574-951a-d38623f6abc6
 
 As we discussed in the preliminaries, all frames in robotics are taken to be **right-handed** meaning that the cross product of the x and y axes is the z-axis (and so on). But the six constraints that we just discussed do not account for this since:
 
