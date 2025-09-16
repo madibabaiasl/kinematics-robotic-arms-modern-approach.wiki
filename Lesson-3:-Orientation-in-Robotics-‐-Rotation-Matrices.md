@@ -355,7 +355,7 @@ Thus with an **easy calculation**, we can see that RM = MR, and thus for the spe
 
 - There exists an identity element in SO(n) such that RI = IR = R.
 
-Note that the identity matrix I can be viewed as a trivial example of a rotation matrix. Imagine this by visualizing the first frame aligned with the reference frame.
+**Note that the identity matrix I can be viewed as a trivial example of a rotation matrix. Imagine this by visualizing the first frame aligned with the reference frame.**
 
 - There exists an inverse element $`R^{-1}`$ in SO(n) such that $`R R^{-1} = R^{-1} R = I`$.
 
