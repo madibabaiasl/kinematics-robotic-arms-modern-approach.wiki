@@ -33,7 +33,17 @@ A vector can also represent a point p in the physical space. If we choose to giv
 </p>
 </figure>
 
-### Test yourself
+### Test Yourself
+
+**Question 1.** What is the key difference between a free vector and a vector in robotics?
+
+A)
+
+B)
+
+C)
+
+D)
 
 ## Frames in Robotics
 
