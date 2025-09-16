@@ -93,6 +93,28 @@ As we saw at the beginning of this lesson, in order to know the configuration of
 
 From the DOF lesson, we learned that a rigid body in space has 3 rotational DOFs. Therefore, we need **three parameters** to **explicitly** represent a rigid body’s orientation (rotations about the x, y, and z axes). One **implicit** way to represent the orientation of a rigid body is using 3×3 rotation matrices (note that this is one of the applications of the rotation matrix) to express the orientation of the body frame relative to the base frame. With the **9-dimensional space** of the 3×3 rotation matrices subject to **6 constraints**, we can implicitly represent the 3-dimensional space of orientations. In other words, of these 9 parameters, only 3 can be chosen independently. The reason that we opt for implicit representation is to take advantage of the **algebraic calculations** on matrices. 
 
+### Test Yourself
+
+**Question 1. Why do we need only 3 parameters to represent the orientation of a rigid body in space?**
+
+A) Because a rigid body in space has 3 translational DOFs.
+
+B) Because rotation matrices are always 3×3.
+
+C) Because a rigid body in space has 3 rotational DOFs (rotations about the x, y, and z axes).
+
+D) Because any orientation can be ignored beyond 3 axes.
+
+**Question 2. What is the main advantage of using rotation matrices as an implicit representation of orientation?**
+
+A) They reduce the dimensionality of the problem from 9 to 3.
+
+B) They allow algebraic calculations on matrices, which simplifies the manipulation of orientations.
+
+C) They remove the need to measure orientation physically.
+
+D) They make orientation independent of coordinate frames.
+
 Suppose a robot in space as shown in the figure at the **beginning of this lesson** where {b} is the stationary body frame instantaneously attached to the moving body and {s} is the space or reference frame. We want a representation of the orientation of the robot in space.
 
 The rotation matrix R can be defined as a representation of the **body frame unit axes** expressed in the **base frame** as:
