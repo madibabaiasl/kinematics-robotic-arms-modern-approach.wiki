@@ -642,15 +642,16 @@ The **multiplication** of $`\hat{\omega}`$ and $`\theta`$ is a **3-vector repres
 ---
 ### Test Yourself 
 
-A vector $`p`$ os expressed in the space frame {s} as $`p_s`$. We also have another frame {b} related to {s} by a rotation matrix $`R_{sb}`$. Which statement is correct?
+A vector $`p`$ is expressed in the space frame {s} as $`p_s`$. We also have another frame {b} related to {s} by a rotation matrix $`R_{sb}`$. Which statement is correct?
 
-A) Multiplying $`p_s`$ by $`R_{sb}`$ gives the same vector expressed in frame {b}
+A) Multiplying $`p_s`$ by $`R_{sb}`$ gives the same vector expressed in frame {b}.
 
-B)
+B) Multiplying $`p_s`$ by $`R_{sb}`$ rotates the vector but keeps it expressed in frame {s}.
 
-C)
+C) Multiplying $`p_s`$ $`{R_{sb}}^T`$
 
 D)
+
 ---
 
 **Rotation Operators about the x, y, and z Axes**
