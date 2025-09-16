@@ -14,6 +14,7 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-3:-Working-with-Python%E2%80%90ROS-API-and-a-Simple-Pick%E2%80%90and%E2%80%90Place-Task">Class Activity 3: Working with Python‐ROS API and a Simple Pick‐and‐Place Task</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-2:-Degrees-of-Freedom-DOF-in-Robotics">Lesson 2: Degrees of Freedom DOF in Robotics</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/HW1:-Exploring-DOFs-and-Joint-Types-in-the-PincherX-100-Robot-Arm-plus-DOFs-Practice-Questions">HW1: Exploring DOFs and Joint Types in the PincherX 100 Robot Arm plus DOFs Practice Questions</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices">Lesson 3: Orientation in Robotics ‐ Rotation Matrices</a>
 
 
 
