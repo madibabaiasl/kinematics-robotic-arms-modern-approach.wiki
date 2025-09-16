@@ -45,7 +45,15 @@ C) A free vector represents a point in space, while a vector cannot represent a 
 
 D) A free vector exists only in 2D, while a vector exists only in 3D.
 
+**Question 2.** If we represent the same physical point p in two different coordinate frames with different length scales, what happens?
 
+A) The physical point changes its location in space.
+
+B) The free vector representing p disappears, since it is coordinate-free.
+
+C) The coordinates of p change, but the underlying point remains the same.
+
+D) Both the point and its coordinates remain unchanged.
 
 ## Frames in Robotics
 
