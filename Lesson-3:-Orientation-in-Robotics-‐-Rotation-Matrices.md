@@ -411,6 +411,15 @@ C) $`R^{-1} = I`$
 
 D) $`R^{-1} = R^2`$
 
+**Question 4. When a rotation matrix R is applied to a vector x, what happens to the length (norm) of the vector?**
+
+A) It increases by a factor of 2
+
+B) It decreases by a factor of 2
+
+C) It remains unchanged
+
+D) It becomes zero
 
 ---
 
