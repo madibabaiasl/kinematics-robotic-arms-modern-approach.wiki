@@ -303,7 +303,7 @@ The columns of this matrix are the coordinate axes of the {b} frame expressed in
 
 ### Test Yourself
 
-**Question 1. What does the group of rotation matrices SO(3) represent, and what conditions must a 3×3 matrix satisfy to belong to SO(3)?**
+**What does the group of rotation matrices SO(3) represent, and what conditions must a 3×3 matrix satisfy to belong to SO(3)?**
 
 A) All 3×3 matrices with determinant = 0
 
