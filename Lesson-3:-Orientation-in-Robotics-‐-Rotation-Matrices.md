@@ -403,6 +403,13 @@ D) Neither commutative nor associative
 
 **Question 3. What is the inverse of a rotation matrix $`R \in SO(3)`$?**
 
+A) $`R^{-1} = -R`$
+
+B) $`R^{-1} = R^T`$
+
+C) $`R^{-1} = I`$
+
+D) $`R^{-1} = R^2`$
 
 
 ---
