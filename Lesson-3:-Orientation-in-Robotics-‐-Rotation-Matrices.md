@@ -209,6 +209,61 @@ The determinant of A can be found by the following formula: $`det A = x^T(y \tim
 
 So, we can conclude that for a right-handed frame, $`det R = 1`$, whereas the 6 constraints do not account for this, and thus we need to have another constraint that the **determinant of R is equal to 1** because our frames are right-handed. This constraint obviously **does not** reduce the degrees of freedom, and the number of independent constraints is still six. This rotation matrix can represent **spatial orientations**. 
 
+---
+### Test Yourself
+
+**Question 1. What do the entries of the 3×3 rotation matrix R represent in the context of robotics?**
+
+A) The cross product of the body frame axes.
+
+B) The dot product between the body frame unit vectors and the base frame unit vectors.
+
+C) The determinant of the coordinate system.
+
+D) The length of each axis vector.
+
+**Question 2. Why do the nine entries of the rotation matrix reduce to only three independent parameters?**
+
+A) Because of six constraints: three unit norm constraints and three orthogonality constraints.
+
+B) Because only the diagonal entries matter.
+
+C) Because all axes have the same length.
+
+D) Because the determinant is always zero.
+
+**Question 3. What is the additional constraint needed for rotation matrices in robotics when using a right-handed coordinate frame?**
+
+A) The determinant of R must equal zero.
+
+B) The determinant of R must equal one.
+
+C) The determinant of R must equal negative one.
+
+D) The determinant of R must be undefined.
+
+**Question 4. How many total constraints are applied to a 3×3 rotation matrix to reduce its 9 entries down to 3 independent parameters?**
+
+A) 3
+
+B) 6
+
+C) 9 
+
+D) 1
+
+**Question 5. What does it mean when we say a rotation matrix is right-handed?**
+
+A) The axes can point in any arbitrary direction.
+
+B) The determinant of the matrix equals zero.
+
+C) It has more than 3 degrees of freedom.
+
+D) The cross product of two axes gives the third axis, following the right-hand rule.
+
+---
+
 ## Special Orthogonal Group SO(3)
 
 By definition, the **group of rotation matrices** is called the **special orthogonal group SO(3)**, which is a set of all **3×3** real matrices R that satisfy $`R^T R = I`$ and $`det R = 1`$. Elements of SO(3) are called **spatial orientations**. More generally, the space of rotation matrices in $`R^{n \times n}`$ can be defined as:
