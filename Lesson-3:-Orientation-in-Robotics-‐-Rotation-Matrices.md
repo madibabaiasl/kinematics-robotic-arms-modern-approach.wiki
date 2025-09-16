@@ -505,6 +505,7 @@ A space frame {s} and a body frame {b} are related as follows:
 - The $`\hat{y_b}`$ axis points in the negative direction of the $`\hat{x_s}`$ axis
 
 a) Construct the rotation matrix $`R_{sb}`$ representing the orientation of frame {b} relative to frame {s}.
+
 b) Verify that $`R_{sb}`$ is a rotation matrix. 
 
 ---
