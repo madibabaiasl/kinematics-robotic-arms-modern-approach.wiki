@@ -639,6 +639,20 @@ So, for the rotation operator $`R = Rot(\hat{\omega}, \theta)`$, $`\hat{\omega}`
 
 The **multiplication** of $`\hat{\omega}`$ and $`\theta`$ is a **3-vector representation** of the **orientation** that is called **exponential coordinates** of orientation that is an **explicit representation** and will be discussed in the coming lessons.
 
+---
+### Test Yourself 
+
+A vector $`p`$ os expressed in the space frame {s} as $`p_s`$. We also have another frame {b} related to {s} by a rotation matrix $`R_{sb}`$. Which statement is correct?
+
+A) Multiplying $`p_s`$ by $`R_{sb}`$ gives the same vector expressed in frame {b}
+
+B)
+
+C)
+
+D)
+---
+
 **Rotation Operators about the x, y, and z Axes**
 
 Now let’s find general forms of **rotation operators** representing the rotations about the x, y, and z axes by $`\theta`$ degrees. 
