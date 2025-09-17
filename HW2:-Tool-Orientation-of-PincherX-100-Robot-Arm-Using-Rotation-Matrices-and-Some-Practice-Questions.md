@@ -97,7 +97,7 @@ plt.show()
 
 **Step 7.** Verify Orientation with thet pix100's joint position control
 
-- Use the joint position control that we learned from previous labs
+- Use the joint position control that we learned from the previous class activity
 - Input the above given joint angles
 - Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
 - Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison (**points**). Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization. 
