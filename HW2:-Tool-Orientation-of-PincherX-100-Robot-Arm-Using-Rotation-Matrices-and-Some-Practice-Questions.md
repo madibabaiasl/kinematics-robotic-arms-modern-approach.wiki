@@ -17,16 +17,16 @@ Note: The home pose is where all servos are centered, and the joint angles are s
 
 ![pix100 in home pose](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/af2d6ff2-800b-4d33-a313-b99abe6e55c6)
 
-**Step 2.** Draw a Diagram of Coordinate Frames (10 points)
+**Step 2.** Draw a Diagram of Coordinate Frames (**points**)
 
 - Based on the above figure, draw a diagram illustrating the coordinate frames, including the base frame and end-effector frame, along with all the frames in between.
 - Note that the first coordinate frame coincides with the {s} frame (the world frame of the pix100 is on the robot's base).
 
-**Step 3.** Identify Rotation Axes and Joint Angles (10 points):
+**Step 3.** Identify Rotation Axes and Joint Angles (**points**):
 
 - Identify the **rotation axes** of each joint and define the **rotation angles** $`\theta_1`$ to $`\theta_4`$ based on RHR.
 
-**Step 4.** Calculate Rotation Matrices (15 points) 
+**Step 4.** Calculate Rotation Matrices (**points**) 
 
 - Begin from the base frame and work your way up to find the rotation matrix representing the orientation of one frame with respect to the previous frame. For example, $`R_{01} = IRot(\hat{z},\theta_1)`$.
 - Use the subscript cancellation rule to express all the rotation matrices w.r.t the base frame. For instance, $`R_{02} = R_{01}R_{12} = IRot(\hat{z},\theta_1)Rot(\hat{y},\theta_2)`$. Do this until you get the $`R_{05}`$ which represents the orientation of the tool frame w.r.t the base frame. **Note: Do not do the matrix multiplication by hand**. 
@@ -60,10 +60,10 @@ rot_0_5 =
 # print the final rotation matrix
 
 ```
-- Calculate the rotation matrix representing the orientation of the tool frame w.r.t the base frame when $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$. Note that if you are seeing the result in scientific notation, and want to make it more readable, add `np.set_printoptions(suppress=True)` to the above code after importing numpy (10 points). 
-- Draw the calculated orientation by hand on a piece of paper (10 points).
+- Calculate the rotation matrix representing the orientation of the tool frame w.r.t the base frame when $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$. Note that if you are seeing the result in scientific notation, and want to make it more readable, add `np.set_printoptions(suppress=True)` to the above code after importing numpy (**points**). 
+- Draw the calculated orientation by hand on a piece of paper (**points**).
 
-**Step 6.** Visualize the final rotation matrix using matplotlib (10 points)
+**Step 6.** Visualize the final rotation matrix using matplotlib (**points**)
 - Open a command line and install matplotlib if it is not already installed: `pip install matplotlib`
 - Create a 3D visualization of the calculated matrix in Step 5. Complete the following code and combine it with the code from the previous step:
 ``` Python
@@ -92,14 +92,14 @@ ax.legend()
 
 plt.show()
 ```
-- Verify that the visualization is the same as what you have drawn by hand. Show a side-by-side comparison (10 points). 
+- Verify that the visualization is the same as what you have drawn by hand. Show a side-by-side comparison (**points**). 
 
 **Step 7.** Verify Orientation with thet pix100's joint position control
 
 - Use the joint position control that we learned from previous labs
 - Input the above given joint angles
 - Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
-- Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison (15 points). Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization. 
+- Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison (**points**). Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization. 
 
 ## Guidelines for Lab 5 report
 
@@ -119,27 +119,27 @@ Note: Most of these questions are adapted from the Modern Robotics textbook by K
 
 In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fixed space frame {s}, the frame {a} has its $`\hat{x}_a`$ axis pointing in the direction (0,0,1) and its $`\hat{y}_a`$ axis pointing in the direction (-1,0,0), and the frame {b} has its $`\hat{x}_b`$ axis pointing in the direction (1,0,0) and its $`\hat{y}_b`$ axis pointing in the direction (0,0,-1) (**feel free to use your coordinate frames to determine the missing axis**).
 
-(a) Draw by hand the three frames, at different locations so that they are easy to see (9 points).
+(a) Draw by hand the three frames, at different locations so that they are easy to see (**points**).
 
-(b) Write down the rotation matrices $`R_{sa}`$ and $`R_{sb}`$ (9 points).
+(b) Write down the rotation matrices $`R_{sa}`$ and $`R_{sb}`$ (**points**).
 
-(c) Given $`R_{sb}`$, how do you calculate $`{R^{-1}_{sb}}`$ without using a matrix inverse? Write down $`{R^{-1}_{sb}}`$ and verify its correctness using your drawing (9 points).
+(c) Given $`R_{sb}`$, how do you calculate $`{R^{-1}_{sb}}`$ without using a matrix inverse? Write down $`{R^{-1}_{sb}}`$ and verify its correctness using your drawing (**points**).
 
-(d) Given $`R_{sa}`$ and $`R_{sb}`$, how do you calculate $`R_{ab}`$ (again without using matrix inverses)? Compute the answer and verify its correctness using your drawing (9 points).
+(d) Given $`R_{sa}`$ and $`R_{sb}`$, how do you calculate $`R_{ab}`$ (again without using matrix inverses)? Compute the answer and verify its correctness using your drawing (**points**).
 
-(e) Let $`R = R_{sb}`$ be considered as a transformation operator consisting of a rotation about $`\hat{x}`$ by $`-90^{o}`$. Calculate $`R_1 = R_{sa}R`$, and think of $`R_{sa}`$ as a representation of an orientation, $`R`$ as a rotation of $`R_{sa}`$, and $`R_1`$ as the new orientation after the rotation has been performed. Does the new orientation $`R_1`$ correspond to a rotation of $`R_{sa}`$ by $`-90^{o}`$ about the world-fixed $`\hat{x}_s`$-axis or about the body-fixed $`\hat{x}_a`$-axis? Now calculate $`R_2 = RR_{sa}`$. Does the new orientation $`R_2`$ correspond to a rotation of $`R_{sa}`$ by $`-90^{o}`$ about the world-fixed $`\hat{x}_s`$-axis or about the body-fixed $`\hat{x}_a`$-axis? Draw all the coordinate frames and show the rotation using your 3D coordinate frames (9 points). 
+(e) Let $`R = R_{sb}`$ be considered as a transformation operator consisting of a rotation about $`\hat{x}`$ by $`-90^{o}`$. Calculate $`R_1 = R_{sa}R`$, and think of $`R_{sa}`$ as a representation of an orientation, $`R`$ as a rotation of $`R_{sa}`$, and $`R_1`$ as the new orientation after the rotation has been performed. Does the new orientation $`R_1`$ correspond to a rotation of $`R_{sa}`$ by $`-90^{o}`$ about the world-fixed $`\hat{x}_s`$-axis or about the body-fixed $`\hat{x}_a`$-axis? Now calculate $`R_2 = RR_{sa}`$. Does the new orientation $`R_2`$ correspond to a rotation of $`R_{sa}`$ by $`-90^{o}`$ about the world-fixed $`\hat{x}_s`$-axis or about the body-fixed $`\hat{x}_a`$-axis? Draw all the coordinate frames and show the rotation using your 3D coordinate frames (**points**). 
 
-(f) Use $`R_{sb}`$ to change the representation of the point $`p_b = (1,2,3)`$ (which is in {b} coordinates) to {s} coordinates. Does this move the position of point p in the physical space? (9 points)
+(f) Use $`R_{sb}`$ to change the representation of the point $`p_b = (1,2,3)`$ (which is in {b} coordinates) to {s} coordinates. Does this move the position of point p in the physical space? (**points**)
 
-(g) Choose a point p represented by $`p_s = (1,2,3)`$ in {s} coordinates. Calculate $`p' = R_{sb}p_s`$ and $`p" = R^{T}_{sb}p_s`$. For each operation, should the result be interpreted as changing coordinates (from the {s} frame to {b}) without moving the point p or as moving the location of the point without changing the reference frame of the representation?(9 points)
+(g) Choose a point p represented by $`p_s = (1,2,3)`$ in {s} coordinates. Calculate $`p' = R_{sb}p_s`$ and $`p" = R^{T}_{sb}p_s`$. For each operation, should the result be interpreted as changing coordinates (from the {s} frame to {b}) without moving the point p or as moving the location of the point without changing the reference frame of the representation?(**points**)
 
 **Question 2:** 
 
-Let p be a point whose coordinates are $`p = (\frac{1}{\sqrt{3}}, -\frac{1}{\sqrt{6}}, \frac{1}{\sqrt{2}})`$ with respect to the fixed frame $`\hat{x}-\hat{y}-\hat{z}`$. Suppose that p is rotated about the fixed-frame $`\hat{x}`$-axis by 30 degrees, then about the fixed-frame $`\hat{y}`$-axis by 135 degrees, and finally about the fixed-frame $`\hat{z}`$-axis by -120 degrees. Denote the coordinates of this newly rotated point by p'. Note: You can use MATLAB/Python to do the matrix multiplication. (9 points)
+Let p be a point whose coordinates are $`p = (\frac{1}{\sqrt{3}}, -\frac{1}{\sqrt{6}}, \frac{1}{\sqrt{2}})`$ with respect to the fixed frame $`\hat{x}-\hat{y}-\hat{z}`$. Suppose that p is rotated about the fixed-frame $`\hat{x}`$-axis by 30 degrees, then about the fixed-frame $`\hat{y}`$-axis by 135 degrees, and finally about the fixed-frame $`\hat{z}`$-axis by -120 degrees. Denote the coordinates of this newly rotated point by p'. Note: You can use MATLAB/Python to do the matrix multiplication. (**points**)
 
 **Question 3:**
 
-(a) Given a fixed frame {0} and a moving frame {1} initially aligned with {0}, perform the following sequence of rotations on {1}: (9 points)
+(a) Given a fixed frame {0} and a moving frame {1} initially aligned with {0}, perform the following sequence of rotations on {1}: (**points**)
 
 1. Rotate {1} about the {0} frame $`\hat{x}`$-axis by $`\alpha`$; call this new frame {2}.
 
@@ -149,9 +149,9 @@ Let p be a point whose coordinates are $`p = (\frac{1}{\sqrt{3}}, -\frac{1}{\sqr
 
 What is the final orientation $`R_{04}`$ (just write in terms of the matrices in and no need for matrix expansion or multiplication)?
 
-(b) Suppose that the third step above is replaced by the following: “Rotate {3} about the $`\hat{z}`$-axis of frame {3} by $`\gamma`$; call this new frame {4}.” What is the final orientation $`R_{04}`$ (same here)? (9 points)
+(b) Suppose that the third step above is replaced by the following: “Rotate {3} about the $`\hat{z}`$-axis of frame {3} by $`\gamma`$; call this new frame {4}.” What is the final orientation $`R_{04}`$ (same here)? (**points**)
 
-**Question 4 (Programming):** (10 points)
+**Question 4 (Programming):** (**points**)
 
 Write a function in Python that checks to see if a given $`3\times 3`$ matrix is a rotation matrix. This matrix should be close enough to be a member of SO(3). You can assign a tolerance (1e-5) so that for example 0.999999 is considered to be 1 or 0.000001 is considered to be 0. Show some output example as well.  
 
