@@ -120,25 +120,12 @@ In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fix
 
 (g) Choose a point p represented by $`p_s = (1,2,3)`$ in {s} coordinates. Calculate $`p' = R_{sb}p_s`$ and $`p" = R^{T}_{sb}p_s`$. For each operation, should the result be interpreted as changing coordinates (from the {s} frame to {b}) without moving the point p or as moving the location of the point without changing the reference frame of the representation?(**points**)
 
+## Report Requirements for Homework 2
 
+- Submit reports individually. 
+- Title, Name (5 points)
+- Meeting the requirements of each part or question above that has points in front of it. 
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
+- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to/included in the submission.  
 
-
-
-
-
-
-
-**Submission:**
-
-- Submit your answers via Canvas in a PDF format. 
-- For the coding section, give a link to your GitHub page or submit the code directly through the canvas. 
-
-Good luck!
-
-## Guidelines for Lab 5 report
-
-- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. It will be graded based on the above rubric. Please see above for points for each part. 
-- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to the submission.  
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
-
-Pat yourself on the back for completing Lab 5! You've done a fantastic job.
+Note: This activity is eligible for "best report" points in our reward system.
