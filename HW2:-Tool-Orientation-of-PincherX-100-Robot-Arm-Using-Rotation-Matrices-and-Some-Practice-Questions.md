@@ -61,7 +61,7 @@ rot_0_5 =
 
 ```
 - Calculate the rotation matrix representing the orientation of the tool frame w.r.t the base frame when $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$. Note that if you are seeing the result in scientific notation, and want to make it more readable, add `np.set_printoptions(suppress=True)` to the above code after importing numpy (**points**). 
-- Draw the calculated orientation by hand on a piece of paper (**points**).
+- Draw the calculated orientation by hand on a piece of paper (**points**). Note that the calculated orientations shows the orientation of the body frame with respect to the robot's base frame. 
 
 **Step 6.** Visualize the final rotation matrix using matplotlib (**points**)
 - Open a command line and install matplotlib if it is not already installed: `pip install matplotlib`
