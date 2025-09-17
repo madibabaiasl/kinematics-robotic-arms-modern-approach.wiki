@@ -70,6 +70,7 @@ rot_0_5 =
 import matplotlib.pyplot as plt
 
 # Create vectors for the coordinate frame
+# Do you remember that the columns of the rotation matrix are the coordinate axes of the {b} frame in {s} frame?
 origin = np.zeros(3)
 x_axis = 
 y_axis = 
