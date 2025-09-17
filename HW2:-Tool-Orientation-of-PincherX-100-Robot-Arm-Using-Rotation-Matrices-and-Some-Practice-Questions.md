@@ -102,13 +102,7 @@ plt.show()
 - Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
 - Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison (**points**). **Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization**. 
 
-## Practice Questions
-
-This homework assignment is designed to test your understanding of rotation matrices and especially their application to represent orientation in robotics. 
-
-Note: Most of these questions are adapted from the Modern Robotics textbook by Kevin Lynch and Frank Park with some modifications. 
-
-**Question 1:** 
+## Practice Question
 
 In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fixed space frame {s}, the frame {a} has its $`\hat{x}_a`$ axis pointing in the direction (0,0,1) and its $`\hat{y}_a`$ axis pointing in the direction (-1,0,0), and the frame {b} has its $`\hat{x}_b`$ axis pointing in the direction (1,0,0) and its $`\hat{y}_b`$ axis pointing in the direction (0,0,-1) (**feel free to use your coordinate frames to determine the missing axis**).
 
@@ -128,9 +122,11 @@ In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fix
 
 
 
-**Question 4 (Programming):** (**points**)
 
-Write a function in Python that checks to see if a given $`3\times 3`$ matrix is a rotation matrix. This matrix should be close enough to be a member of SO(3). You can assign a tolerance (1e-5) so that for example 0.999999 is considered to be 1 or 0.000001 is considered to be 0. Show some output example as well.  
+
+
+
+
 
 **Submission:**
 
