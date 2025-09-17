@@ -126,23 +126,7 @@ In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fix
 
 (g) Choose a point p represented by $`p_s = (1,2,3)`$ in {s} coordinates. Calculate $`p' = R_{sb}p_s`$ and $`p" = R^{T}_{sb}p_s`$. For each operation, should the result be interpreted as changing coordinates (from the {s} frame to {b}) without moving the point p or as moving the location of the point without changing the reference frame of the representation?(**points**)
 
-**Question 2:** 
 
-Let p be a point whose coordinates are $`p = (\frac{1}{\sqrt{3}}, -\frac{1}{\sqrt{6}}, \frac{1}{\sqrt{2}})`$ with respect to the fixed frame $`\hat{x}-\hat{y}-\hat{z}`$. Suppose that p is rotated about the fixed-frame $`\hat{x}`$-axis by 30 degrees, then about the fixed-frame $`\hat{y}`$-axis by 135 degrees, and finally about the fixed-frame $`\hat{z}`$-axis by -120 degrees. Denote the coordinates of this newly rotated point by p'. Note: You can use MATLAB/Python to do the matrix multiplication. (**points**)
-
-**Question 3:**
-
-(a) Given a fixed frame {0} and a moving frame {1} initially aligned with {0}, perform the following sequence of rotations on {1}: (**points**)
-
-1. Rotate {1} about the {0} frame $`\hat{x}`$-axis by $`\alpha`$; call this new frame {2}.
-
-2. Rotate {2} about the {0} frame $`\hat{y}`$-axis by  $`\beta`$; call this new frame {3}.
-
-3. Rotate {3} about the {0} frame $`\hat{z}`$-axis by $`\gamma`$; call this new frame {4}.
-
-What is the final orientation $`R_{04}`$ (just write in terms of the matrices in and no need for matrix expansion or multiplication)?
-
-(b) Suppose that the third step above is replaced by the following: “Rotate {3} about the $`\hat{z}`$-axis of frame {3} by $`\gamma`$; call this new frame {4}.” What is the final orientation $`R_{04}`$ (same here)? (**points**)
 
 **Question 4 (Programming):** (**points**)
 
