@@ -2,6 +2,8 @@
 
 - Calculate and visualize the orientation of the end effector of the PincherX100 robot arm with respect to its base frame using rotation matrices
 
+- Practice more on orientation in robotics (rotation matrices)
+
 ## Required hardware and software
 - Computer running Ubuntu 22.04
 - PincherX 100 robot arm along with its RViz simulation environment
