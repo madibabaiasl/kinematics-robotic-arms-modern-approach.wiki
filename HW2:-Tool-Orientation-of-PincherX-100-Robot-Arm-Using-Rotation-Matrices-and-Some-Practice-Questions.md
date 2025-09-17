@@ -93,7 +93,7 @@ ax.legend()
 
 plt.show()
 ```
-- Verify that the visualization is the same as what you have drawn by hand. Show a side-by-side comparison (**points**). 
+- Verify that the visualization is the same as what you have drawn by hand. Show a side-by-side comparison. Make sure to change the perspective if it is not already aligned with your drawing (**points**). 
 
 **Step 7.** Verify Orientation with thet pix100's joint position control
 
