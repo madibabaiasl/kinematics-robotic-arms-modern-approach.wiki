@@ -102,14 +102,6 @@ plt.show()
 - Record the orientation of the pix100's tool frame w.r.t the world frame (this frame is stationary and on the robot's base in the simulation). 
 - Verify that the orientation achieved by physically rotating the joints to those angles is the same as the orientation you draw by hand, and visualized using the matplotlib. Show a side-by-side comparison (**points**). **Note: If necessary, you can selectively hide frames in RViz from the left-hand side panel to focus on specific frames or components during visualization**. 
 
-## Guidelines for Lab 5 report
-
-- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. It will be graded based on the above rubric. Please see above for points for each part. 
-- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to the submission.  
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
-
-Pat yourself on the back for completing Lab 5! You've done a fantastic job.
-
 ## Practice Questions
 
 This homework assignment is designed to test your understanding of rotation matrices and especially their application to represent orientation in robotics. 
@@ -162,3 +154,11 @@ Write a function in Python that checks to see if a given $`3\times 3`$ matrix is
 - For the coding section, give a link to your GitHub page or submit the code directly through the canvas. 
 
 Good luck!
+
+## Guidelines for Lab 5 report
+
+- Submit one report per person (disclose all your collaborators including the AI ones) through Canvas. It will be graded based on the above rubric. Please see above for points for each part. 
+- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to the submission.  
+- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
+
+Pat yourself on the back for completing Lab 5! You've done a fantastic job.
