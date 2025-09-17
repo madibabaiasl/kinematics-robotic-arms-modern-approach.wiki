@@ -1,4 +1,4 @@
-## Objectives of lab 5
+## Objectives of HW 2
 
 - Calculate and visualize the orientation of the end effector of the PincherX100 robot arm with respect to its base frame using rotation matrices
 
