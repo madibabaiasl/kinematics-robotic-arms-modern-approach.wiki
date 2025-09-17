@@ -1,7 +1,6 @@
 ## Objectives of HW 2
 
 - Calculate and visualize the orientation of the end effector of the PincherX100 robot arm with respect to its base frame using rotation matrices
-
 - Practice more on orientation in robotics (rotation matrices)
 
 ## Required hardware and software
