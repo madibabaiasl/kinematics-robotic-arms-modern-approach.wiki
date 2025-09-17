@@ -33,7 +33,7 @@ Note: The home pose is where all servos are centered, and the joint angles are s
 
 **Note:** Here you can also visualize it as successive rotations from the base frame to the tool frame. Each rotation happens w.r.t the current frame and you can post-multiply the rotation operators starting from joint 1.  
 
-**Step 5.** Write a Python Code to Multiply Rotation Matrices (10 points)
+**Step 5.** Write a Python Code to Multiply Rotation Matrices (**points**)
 - Write a Python code to multiply the rotation matrices as calculated in Step 4. Complete the following code:
 ``` Python
 import numpy as np 
