@@ -766,7 +766,7 @@ $`R_{bc} = \begin{pmatrix}
 1 & 0 & 0\\
 0 & 1 & 0\\
 0 & 0 & 1
-\end{pmatrix}`$
+\end{pmatrix} = I`$
 
 To calculate the orientation of the gripper frame relative to the space frame $`R_{ab}`$, we can do so by changing the reference frame using consecutive rotation matrices:
 
