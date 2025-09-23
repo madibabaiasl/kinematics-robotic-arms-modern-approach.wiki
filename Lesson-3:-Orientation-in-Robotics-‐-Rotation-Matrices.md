@@ -744,7 +744,7 @@ $`R_{ad} = \begin{pmatrix}
 1 & 0 & 0\\
 0 & 1 & 0\\
 0 & 0 & 1
-\end{pmatrix}`$
+\end{pmatrix} = I`$
 
 This means that the two frames have the same orientation.
 
