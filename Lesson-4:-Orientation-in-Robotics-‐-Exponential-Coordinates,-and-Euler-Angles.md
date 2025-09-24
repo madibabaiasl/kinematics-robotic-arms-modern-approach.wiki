@@ -107,6 +107,15 @@ C) A rotation about the axis $`\hat{\omega}`$ by angle $`\theta`$
 
 D) A shear transformation
 
+**Question 2.** The set of all 3×3 real skew-symmetric matrices is called:
+
+A) SO(3)
+
+B) so(3)
+
+C) SE(3)
+
+D) so(n)
 
 ---
 
