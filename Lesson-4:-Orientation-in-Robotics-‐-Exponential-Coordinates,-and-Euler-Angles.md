@@ -298,6 +298,7 @@ $`R = \begin{bmatrix}
 
 use the matrix logarithm approach to compute the axis of rotation $`\hat{\omega}`$ and the angle $`\theta`$.
 
+**Question 6.** 
 
 ---
 
