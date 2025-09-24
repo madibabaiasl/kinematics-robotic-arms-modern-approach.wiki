@@ -278,6 +278,16 @@ C) It points along the z-axis only.
 
 D) It equals the exponential coordinates $`\hat{\omega}\theta`$.
 
+**Question 4.** If $`\theta = \pi`$, what relation holds for the rotation matrix?
+
+A) R = I
+
+B) R = -I
+
+C) $`R = I + 2[\hat{\omega}]^2`$
+
+D) $`R = e^{[\hat{\omega}]\pi}`$
+
 ---
 
 ## Euler Angles 
