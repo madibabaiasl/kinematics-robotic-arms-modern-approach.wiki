@@ -69,7 +69,7 @@ $`R_{desired} = \begin{pmatrix}
 0 & -1 & 0
 \end{pmatrix}`$.
 
-- For this, solve the final tool orientation symbolically from the multiplication of the exponential functions. You can complete the code below (**points**):
+To solve this, solve the final tool orientation symbolically from the multiplication of the exponential functions. You can complete the code below (**points**):
 
 ``` Python
 import sympy as sp
