@@ -125,7 +125,7 @@ B) The vector p is rotated about the $`{\hat{\omega}}_s`$ by angle $`\theta`$
 
 C) The frame is scaled relative to p.
 
-D) The vector p is reflected across $`\hat{\omega}`$. 
+D) The vector p is rotated about the $`{\hat{\omega}}_b`$ by angle $`\theta`$
 
 ---
 
