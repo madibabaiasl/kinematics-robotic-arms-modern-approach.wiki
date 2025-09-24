@@ -359,7 +359,7 @@ $`R = \begin{pmatrix}
 0 & 0 & 1
 \end{pmatrix}`$,
 
-find the corresponding Euler angles $`\alpha, \beta, \gamma`$ using the ZYX convention.
+find all the corresponding Euler angles $`\alpha, \beta, \gamma \in [0,2\pi)`$ using the ZYX convention. 
 
 ---
 
