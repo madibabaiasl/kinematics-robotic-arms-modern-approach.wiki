@@ -14,7 +14,7 @@
 
 Similar to what we did in the previous homework, we want to find the orientation of the tool frame w.r.t the base frame but this time using exponential coordinates of rotation. 
 
-**Step 1.** Using the diagram that you drew in HW 2, find the orientation of the tool frame w.r.t the base frame for the set of joint angles $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$ using exponential coordinates. Complete the following equation (**points**):
+**Step 1.** Using the diagram that you drew in HW 2, find the orientation of the tool frame w.r.t the base frame for the set of joint angles $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$ using exponential coordinates. Complete the following equation (**8 points**):
 
 $`R = Ie^{[\hat{z}]\theta_1}e^{[\hat{y}]\theta_2}--`$.
 
@@ -22,11 +22,11 @@ Note here that since all rotations starting from the first joint happen w.r.t th
 
 Now write a Python program that can calculate the rotation matrix R. Follow these steps: 
 
-- Calculate the skew-symmetric matrices $`[\hat{z}]`$, and $`[\hat{y}]`$ (**points**).
+- Calculate the skew-symmetric matrices $`[\hat{z}]`$, and $`[\hat{y}]`$ (**8 points**).
 
-- Use Rodrigue's formula to find each exponential function (**points**). 
+- Use Rodrigue's formula to find each exponential function (**8 points**). 
 
-- Find the final result by multiplying the successive rotations (**points**).
+- Find the final result by multiplying the successive rotations (**8 points**).
 
 You can start with the following code:
 
@@ -59,7 +59,7 @@ print(R)
 
 # Question: Is this familiar to you?
 ```
-**Is this rotation matrix familiar to you?** (**points**) 
+**Is this rotation matrix familiar to you?** (**8 points**) 
 
 **Step 2.** Can the tool of the Pincherx 100 robot arm reach the following orientation? In other words, what is the set of joint angles that can give the following orientation of the tool frame? 
 
@@ -71,7 +71,7 @@ $`R_{desired} = \begin{pmatrix}
 
 To solve this follow the steps below: 
 
-a) Solve the final tool orientation symbolically from the multiplication of the exponential functions. You can complete the code below (**points**):
+a) Solve the final tool orientation symbolically from the multiplication of the exponential functions. You can complete the code below (**8 points**):
 
 ``` Python
 import sympy as sp
@@ -104,7 +104,7 @@ simplified_result = sp.simplify(result)
 # Display the simplified result
 print(simplified_result)
 ```
-b) Now equate this orientation to the desired orientation given above. What do you see? Can the tool frame of the Pincherx 100 reach the given orientation? In other words, can you find $`\theta_1`$, $`\theta_2`$, $`\theta_3`$, and $`\theta_4`$ such that the desired orientation can be achieved (**points**)? 
+b) Now equate this orientation to the desired orientation given above. What do you see? Can the tool frame of the Pincherx 100 reach the given orientation? In other words, can you find $`\theta_1`$, $`\theta_2`$, $`\theta_3`$, and $`\theta_4`$ such that the desired orientation can be achieved (**8 points**)? 
 
 ## Part 2: Determining the ZYX Euler Angles for the Robotic Wrist's Desired Orientation
 
@@ -120,9 +120,9 @@ $`\begin{pmatrix}
 0 & 0 & 1 \\
 \end{pmatrix}`$
 
-- Draw the coordinate frame representing this orientation using the code that you wrote in HW 2 (**points**). 
-- Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist (**points**). 
-- Download and install the free version of [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles that you calculated. Do you get the same orientation as your drawn coordinate frame? Show this (**points**).  Also, check and show if the two sets of Euler angles that you calculated give the same orientation (**points**). 
+- Draw the coordinate frame representing this orientation using the code that you wrote in HW 2 (**8 points**). 
+- Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist (**8 points**). 
+- Download and install the free version of [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles that you calculated. Do you get the same orientation as your drawn coordinate frame? Show this (**9 points**).  Also, check and show if the two sets of Euler angles that you calculated give the same orientation (**9 points**). 
 
 ## Report Requirements for Homework 3
 
