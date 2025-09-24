@@ -124,10 +124,12 @@ $`\begin{pmatrix}
 - Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist (**points**). 
 - Download and install the free version of [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles that you calculated. Do you get the same orientation as your drawn coordinate frame? Show this (**points**).  Also, check and show if the two sets of Euler angles that you calculated give the same orientation (**points**). 
 
-## Guidelines for Lab 6 report
+## Report Requirements for Homework 3
 
-- Submit one report per person (disclose all your collaborators, including the AI ones) through Canvas. **It will be graded based on the above rubric. Please see above for points for each part.** 
-- The codes can be submitted through a GitHub repo (with a link provided) or alternatively be uploaded to the submission.  
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
+- Submit reports individually. 
+- Title, Name (5 points)
+- Meeting the requirements of each part or question above that has points in front of it. 
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
+- The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to/included in the submission.  
 
-Pat yourself on the back for completing Lab 6! You've done a fantastic job.
+Note: This activity is eligible for "best report" points in our reward system.
