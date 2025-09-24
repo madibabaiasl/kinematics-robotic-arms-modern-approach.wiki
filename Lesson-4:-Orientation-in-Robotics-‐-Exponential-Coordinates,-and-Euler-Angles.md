@@ -290,11 +290,11 @@ D) $`R = e^{[\hat{\omega}]\pi}`$
 
 **Question 5.** Given the rotation matrix 
 
-$`R = \begin{bmatrix}
+$`R = \begin{pmatrix}
 0 & -1 & 0 \\
 1 & 0 & 0 \\
 0 & 0 & 1
-\end{bmatrix}`$, 
+\end{pmatrix}`$, 
 
 use the matrix logarithm approach to compute the axis of rotation $`\hat{\omega}`$ and the angle $`\theta`$.
 
