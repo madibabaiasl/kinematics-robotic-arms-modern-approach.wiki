@@ -1,7 +1,7 @@
-## Objectives of lab 6
+## Objectives of HW 3
 
-- This lab will reiterate the concepts learned in Lab 5 regarding the orientation of the robot arm and will show you alternative methods for calculating the orientation of the PincherX100 robot arm's end effector.
-- You will also solve a problem to find the Euler angles that represent a robotic wrist's desired orientation
+- Reiterate the concepts learned regarding the orientation of the robot arm, and show you alternative methods for calculating the orientation of the PincherX 100 robot arm's end effector.
+- Practice more on orientation in robotics (Exponential Coordinates and Euler Angles)
 
 ## Required hardware and software
 
@@ -12,7 +12,7 @@
 
 ## Part 1: Tool Orientation of the Pincherx 100 Robot Arm Using Exponential Coordinates
 
-Similar to what we did in lab 5, we want to find the orientation of the tool frame w.r.t the base frame but this time using exponential coordinates of rotation. 
+Similar to what we did in the previous homework, we want to find the orientation of the tool frame w.r.t the base frame but this time using exponential coordinates of rotation. 
 
 **Step 1.** Using the diagram that you drew in lab 5, find the orientation of the tool frame w.r.t the base frame for the set of joint angles $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$ using exponential coordinates. Complete the following equation (10 points):
 
