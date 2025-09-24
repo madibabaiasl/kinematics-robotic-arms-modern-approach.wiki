@@ -69,6 +69,13 @@ In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega
 
 the term $`[\hat{\omega}]`$ represents:
 
+A) A diagonal matrix whose entries are the components of the axis vector $`\hat{\omega}`$.
+
+B) A symmetric matrix that ensures orthogonality of the rotation.
+
+C) A skew-symmetric matrix representation of $`\hat{\omega}`$. 
+
+D) A projection matrix that projects vectors onto the axis $`\hat{\omega}`$. 
 
 ---
 
