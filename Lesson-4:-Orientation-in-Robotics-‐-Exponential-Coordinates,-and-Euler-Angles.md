@@ -243,6 +243,25 @@ Here, note that when the angle of rotation is an odd integer multiple of $`\pi`$
 
 So, the orientation of the frame achieved by a rotation from the initial orientation about $`\hat{\omega}`$ calculated above by an angle 180 deg gives the same orientation as the frame if it was rotated first about the z-axis of the space frame by 180 deg followed by a rotation about the x-axis of the space frame by 90 deg.
 
+---
+
+### Test Yourself
+
+**Question 1.** The matrix logarithm of a rotation matrix $`R \in SO(3)`$ maps into which space?
+
+A) $`\mathbb{R}^3`$
+
+B) $`SO(3)`$
+
+C) $`so(3)`$
+
+D) $`\mathbb{R}^{3\times 3}`$
+
+
+
+
+---
+
 ## Euler Angles 
 
 In the lesson about the degrees of freedom of a robot, we learned that there are at least three independent parameters needed to express the orientation of a rigid body. At the start of this lesson, we learned about the exponential coordinate representation for the orientation which is a three-parameter representation for a rotation matrix R, and parameterizes the rotation matrix using a unit axis of rotation and the angle of rotation about this axis.
