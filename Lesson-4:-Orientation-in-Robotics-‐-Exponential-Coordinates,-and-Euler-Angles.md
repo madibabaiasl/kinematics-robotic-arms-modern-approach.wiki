@@ -268,6 +268,16 @@ C) when $`sin\theta \neq 0`$
 
 D) when $`||\hat{\omega}|| \neq 1`$
 
+**Question 3.** If $`\theta = 2k\pi`$ (k an even integer), what happens to the axis of rotation?
+
+A) It becomes arbitrary.
+
+B) It is undefined because R = I. 
+
+C) It points along the z-axis only.
+
+D) It equals the exponential coordinates $`\hat{\omega}\theta`$.
+
 ---
 
 ## Euler Angles 
