@@ -117,6 +117,16 @@ C) SE(3)
 
 D) so(n)
 
+**Question 3.** According to Rodrigues’s formula, what happens when we apply $`e^{[\hat{\omega}]\theta}`$ to the vector p?
+
+A) The vector p is translated along $`\hat{\omega}`$.
+
+B) The vector p is rotated about the $`{\hat{\omega}}_s`$ by angle $`\theta`$
+
+C)
+
+D)
+
 ---
 
 Now let's solve the reverse problem. What if we have a rotation matrix $`R \in SO(3)`$ and we want to find the unit axis and angle that can represent that? For any rotation matrix $`R \in SO(3)`$, we can always find a unit vector $`\hat{\omega}`$ and scalar $`\theta`$ such that $`R = e^{[\hat{\omega}]\theta}`$. This brings up a new discussion about the **matrix logarithm** of rotations. The **matrix logarithm** is the inverse of the **matrix exponentiation** discussed above:
