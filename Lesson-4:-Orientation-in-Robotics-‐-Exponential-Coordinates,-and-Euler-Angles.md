@@ -65,9 +65,7 @@ https://youtu.be/I2p1lCcmOsM?list=PLlqdnFs9xNwpD9zJr8BgAbfHH3AyixTqt
 
 ### Test Yourself
 
-In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$
-
-the term $`[\hat{\omega}]`$ represents:
+In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$, the term $`[\hat{\omega}]`$ represents:
 
 A) A diagonal matrix whose entries are the components of the axis vector $`\hat{\omega}`$.
 
