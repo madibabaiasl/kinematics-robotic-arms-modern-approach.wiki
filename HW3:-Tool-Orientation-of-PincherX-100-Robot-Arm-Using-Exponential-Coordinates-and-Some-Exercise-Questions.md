@@ -120,9 +120,9 @@ $`\begin{pmatrix}
 0 & 0 & 1 \\
 \end{pmatrix}`$
 
-- Draw the coordinate frame representing this orientation using the code that you wrote in the previous lab (**points**). 
+- Draw the coordinate frame representing this orientation using the code that you wrote in HW 2 (**points**). 
 - Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist (**points**). 
-- Download and install [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles. Do you get the same orientation as your drawn coordinate frame? Do the two sets of Euler angles that you computed give the same orientation (**points**)?
+- Download and install the free version of [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles that you calculated. Do you get the same orientation as your drawn coordinate frame? Show this (**points**).  Also, check and show if the two sets of Euler angles that you calculated give the same orientation (**points**). 
 
 ## Guidelines for Lab 6 report
 
