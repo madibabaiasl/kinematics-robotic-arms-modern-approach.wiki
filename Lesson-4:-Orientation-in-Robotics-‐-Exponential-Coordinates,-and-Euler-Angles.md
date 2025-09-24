@@ -93,6 +93,23 @@ We can also conclude that the matrix exponential from Rodrigue's formula can act
   - then $`R' = e^{[\hat{\omega}]\theta} R = Rot(\hat{\omega}, \theta) R`$ is the orientation achieved by rotating R by $`\theta`$ about the axis $`\hat{\omega}`$ in the **fixed** frame. 
   - and $`R'' = R e^{[\hat{\omega}]\theta} = R Rot(\hat{\omega}, \theta)`$ is the orientation achieved by rotating R by $`\theta`$ about the axis $`\hat{\omega}`$ in the **body** frame.  
 
+---
+
+### Test Yourself
+
+**Question 1.** What does the matrix exponential $`e^{[\hat{\omega}]\theta}`$ represent in Rodrigues’s formula?
+
+A) A translation matrix
+
+B) A scaling transformation
+
+C) A rotation about the axis $`\hat{\omega}`$ by angle $`\theta`$
+
+D) A shear transformation
+
+
+---
+
 Now let's solve the reverse problem. What if we have a rotation matrix $`R \in SO(3)`$ and we want to find the unit axis and angle that can represent that? For any rotation matrix $`R \in SO(3)`$, we can always find a unit vector $`\hat{\omega}`$ and scalar $`\theta`$ such that $`R = e^{[\hat{\omega}]\theta}`$. This brings up a new discussion about the **matrix logarithm** of rotations. The **matrix logarithm** is the inverse of the **matrix exponentiation** discussed above:
 
 $`\begin{cases}
