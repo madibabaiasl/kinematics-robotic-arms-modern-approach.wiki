@@ -18,7 +18,9 @@ Here, note that if a frame initially coincident with the space frame {s} were ro
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7bc95113-63b9-40ee-b63a-16ce54e83fa0
 
 If we combine these two parameters, we get the exponential coordinate representation of orientation as: $`\hat{\omega}\theta \in  \mathbb{R}^3`$. If we write $`\hat{\omega}`$ and $`\theta`$ individually, we get the axis-angle representation of rotation.
+
 ---
+
 ### Test Yourself
 
 In the exponential coordinate (axis-angle) representation of orientation, a rotation matrix R is described by two parameters: a unit vector $`\hat{\omega}`$ and angle $`\theta`$. What does this representation fundamentally capture?
