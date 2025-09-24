@@ -347,6 +347,24 @@ r_{31} & r_{32} & r_{33} \\
 
 does there exist $`(\alpha,\beta,\gamma)`$ that satisfies $`R(\alpha,\beta,\gamma)`$ found by rotation operators above? Solving this equation is a fundamental step in addressing the inverse kinematics problem. 
 
+---
+
+### Test Yourself
+
+Given the rotation matrix
+
+$`\[
+R = \begin{bmatrix}
+0 & -1 & 0 \\
+1 & 0 & 0 \\
+0 & 0 & 1
+\end{bmatrix},
+\]`$
+
+
+
+---
+
 Since we are dealing with cosines and sines here, Euler angles like any other 3-parameter representation of orientation suffer from singularities. When cosines or sines approach zero or values close to zero, it can lead to singularities in the Euler angle representations, resulting in situations where multiple sets of Euler angles can represent the same orientation or where certain orientations cannot be effectively represented. This is problematic in practical applications where the robot’s controller will be confused at those configurations and can generate solutions that can cause problems.
 
 There are also other ways to represent orientation like **unit quaternions** and the **Cayley-Rodrigues** parameters that you can refer to the videos below if you are interested in learning them (they are not required in our class):
