@@ -131,11 +131,11 @@ D) The vector p is rotated about the $`{\hat{\omega}}_b`$ by angle $`\theta`$
 
 A) $`R' = e^{[\hat{\omega}]\theta} R`$ corresponds to rotation in the fixed frame, and $`R'' = R e^{[\hat{\omega}]\theta}`$ corresponds to rotation in the body frame.
 
-B)
+B) $`R' = e^{[\hat{\omega}]\theta} R`$ corresponds to rotation in the body frame, and $`R'' = R e^{[\hat{\omega}]\theta}`$ corresponds to rotation in the fixed frame.
 
-C)
+C) Both correspond to scaling in different frames.
 
-D) 
+D) Both correspond to reflections in different frames.
 
 ---
 
