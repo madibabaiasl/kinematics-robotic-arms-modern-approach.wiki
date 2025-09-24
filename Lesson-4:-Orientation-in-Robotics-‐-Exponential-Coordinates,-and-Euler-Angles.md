@@ -258,7 +258,15 @@ C) $`so(3)`$
 D) $`\mathbb{R}^{3\times 3}`$
 
 
+**Question 2.** When is the skew-symmetric matrix $`[\hat{\omega}]`$ not well-defined?
 
+A) when $`\theta = 0`$ only
+
+B) when $`\theta`$ is an integer multiple of $`\pi`$ 
+
+C) when $`sin\theta \neq 0`$
+
+D) when $`||\hat{\omega}|| \neq 1`$
 
 ---
 
