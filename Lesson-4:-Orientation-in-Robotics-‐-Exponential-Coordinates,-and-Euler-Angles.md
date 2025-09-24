@@ -61,6 +61,17 @@ If you want to know the physics and mathematics behind Rodrigue's formula and wh
 
 https://youtu.be/I2p1lCcmOsM?list=PLlqdnFs9xNwpD9zJr8BgAbfHH3AyixTqt
 
+---
+
+### Test Yourself
+
+In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$
+
+the term $`\hat{\omega}`$ represents:
+
+
+---
+
 Rodrigue's formula uses the **matrix exponential** to construct a rotation matrix from a rotation axis $`\hat{\omega}`$ and an angle $`\theta`$. Formally, we can define this as:
 
 Given a vector $`\hat{\omega} \theta \in  \mathbb{R}^3`$ in which $`\theta`$ is any scalar and $`\hat{\omega} \in  \mathbb{R}^3`$ is a unit vector, then the matrix exponential of $`[\hat{\omega}]\theta = [\hat{\omega}\theta] \in so(3)`$ is $`R = Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$. In short, according to Rodrigue's formula, the matrix exponential takes the skew-symmetric representation of exponential coordinates $`\hat{\omega}\theta`$ and calculates the corresponding rotation matrix that is achieved by rotating about $`\hat{\omega}`$ by $`\theta`$ from an initial orientation I:
