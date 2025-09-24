@@ -1,3 +1,7 @@
+## Video version
+
+https://youtu.be/nLcbdBVqKpA
+
 ## Objectives
 - Installing ROS Interface 
 - Running the robot in both simulation and reality
