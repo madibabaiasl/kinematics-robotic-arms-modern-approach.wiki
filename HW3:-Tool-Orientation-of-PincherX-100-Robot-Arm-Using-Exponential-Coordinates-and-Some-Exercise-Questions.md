@@ -104,7 +104,7 @@ simplified_result = sp.simplify(result)
 # Display the simplified result
 print(simplified_result)
 ```
-b) Now equate this orientation to the desired orientation given above. What do you see? Can the tool frame of the Pincherx 100 reach the given orientation? Can you find $`\theta_1`$, $`\theta_2`$, $`\theta_3`$, and $`\theta_4`$ such that the desired orientation can be achieved (**points**)? 
+b) Now equate this orientation to the desired orientation given above. What do you see? Can the tool frame of the Pincherx 100 reach the given orientation? In other words, can you find $`\theta_1`$, $`\theta_2`$, $`\theta_3`$, and $`\theta_4`$ such that the desired orientation can be achieved (**points**)? 
 
 ## Part 2: Determining the ZYX Euler Angles for the Robotic Wrist's Desired Orientation
 
