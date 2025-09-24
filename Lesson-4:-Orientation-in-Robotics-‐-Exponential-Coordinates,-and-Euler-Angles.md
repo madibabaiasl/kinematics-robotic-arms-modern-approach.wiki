@@ -288,6 +288,13 @@ C) $`R = I + 2[\hat{\omega}]^2`$
 
 D) $`R = e^{[\hat{\omega}]\pi}`$
 
+**Question 5.** Given the rotation matrix $`R = \begin{bmatrix}
+0 & -1 & 0 \\
+1 & 0 & 0 \\
+0 & 0 & 1
+\end{bmatrix}`$, use the matrix logarithm approach to compute the axis of rotation $`\hat{\omega}`$ and the angle $`\theta`$.
+
+
 ---
 
 ## Euler Angles 
