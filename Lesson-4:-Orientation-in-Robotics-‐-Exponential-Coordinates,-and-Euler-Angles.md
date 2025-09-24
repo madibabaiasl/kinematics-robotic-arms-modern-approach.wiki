@@ -123,9 +123,9 @@ A) The vector p is translated along $`\hat{\omega}`$.
 
 B) The vector p is rotated about the $`{\hat{\omega}}_s`$ by angle $`\theta`$
 
-C)
+C) The frame is scaled relative to p.
 
-D)
+D) The vector p is reflected across $`\hat{\omega}`$. 
 
 ---
 
