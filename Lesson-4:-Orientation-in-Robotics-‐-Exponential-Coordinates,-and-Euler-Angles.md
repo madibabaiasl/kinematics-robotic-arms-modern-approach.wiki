@@ -298,8 +298,6 @@ $`R = \begin{bmatrix}
 
 use the matrix logarithm approach to compute the axis of rotation $`\hat{\omega}`$ and the angle $`\theta`$.
 
----
-
 ## Euler Angles 
 
 In the lesson about the degrees of freedom of a robot, we learned that there are at least three independent parameters needed to express the orientation of a rigid body. At the start of this lesson, we learned about the exponential coordinate representation for the orientation which is a three-parameter representation for a rotation matrix R, and parameterizes the rotation matrix using a unit axis of rotation and the angle of rotation about this axis.
