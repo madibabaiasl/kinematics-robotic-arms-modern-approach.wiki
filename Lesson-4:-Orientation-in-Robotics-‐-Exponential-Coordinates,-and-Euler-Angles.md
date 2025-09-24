@@ -65,7 +65,7 @@ https://youtu.be/I2p1lCcmOsM?list=PLlqdnFs9xNwpD9zJr8BgAbfHH3AyixTqt
 
 ### Test Yourself
 
-In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$, the term $`[\hat{\omega}]`$ represents:
+**Question 1**. In Rodrigues’s rotation formula: $`Rot(\hat{\omega}, \theta) = e^{[\hat{\omega}]\theta} = I + sin\theta[\hat{\omega}] + (1-cos\theta)[\hat{\omega}]^2 \in SO(3)`$, the term $`[\hat{\omega}]`$ represents:
 
 A) A diagonal matrix whose entries are the components of the axis vector $`\hat{\omega}`$.
 
@@ -74,6 +74,8 @@ B) A symmetric matrix that ensures orthogonality of the rotation.
 C) A skew-symmetric matrix representation of $`\hat{\omega}`$. 
 
 D) A projection matrix that projects vectors onto the axis $`\hat{\omega}`$. 
+
+**Question 2.** Using Rodrigues’s formula, compute the rotation matrix R for a rotation of $`\theta`$ about the axis $`\hat{\omega} = [0,0,1]^T`$. What do you notice? Is this familiar to you? What does this rotation matrix represent?
 
 ---
 
