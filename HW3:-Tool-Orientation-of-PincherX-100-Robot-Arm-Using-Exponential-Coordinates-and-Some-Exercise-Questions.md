@@ -121,7 +121,7 @@ $`\begin{pmatrix}
 \end{pmatrix}`$
 
 - Draw the coordinate frame representing this orientation using the code that you wrote in HW 2 (**8 points**). 
-- Determine the ZYX Euler angles $`(\alpha,\beta,\gamma)`$ that represent this orientation of the robotic wrist (**8 points**). 
+- Determine the ZYX Euler angles $`(\alpha,\beta,\gamma) \in [0, 2\pi)`$ that represent this orientation of the robotic wrist (**8 points**). 
 - Download and install the free version of [RoboDK](https://robodk.com/), add a coordinate frame, then choose ABB/KUKA/Nachi from the drop-down menu and apply these sets of angles that you calculated. Do you get the same orientation as your drawn coordinate frame? Show this (**9 points**).  Also, check and show if the two sets of Euler angles that you calculated give the same orientation (**9 points**). 
 
 ## Report Requirements for Homework 3
