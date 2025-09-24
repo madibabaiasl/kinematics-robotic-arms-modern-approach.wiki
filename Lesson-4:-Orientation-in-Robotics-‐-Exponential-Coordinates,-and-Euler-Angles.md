@@ -353,11 +353,11 @@ does there exist $`(\alpha,\beta,\gamma)`$ that satisfies $`R(\alpha,\beta,\gamm
 
 Given the rotation matrix
 
-$`R = \begin{bmatrix}
+$`R = \begin{pmatrix}
 0 & -1 & 0 \\
 1 & 0 & 0 \\
 0 & 0 & 1
-\end{bmatrix}`$,
+\end{pmatrix}`$,
 
 find the corresponding Euler angles $`\alpha, \beta, \gamma`$ using the ZYX convention.
 
