@@ -119,7 +119,7 @@ Now let’s discuss the properties of transformation matrices.
 
 ## Properties of Homogeneous Transformation Matrices to Express Pose in Robotics
 
-As we also studied with [the rotation matrices](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-3:-Orientation-in-Robotics-(Rotation-Matrices)), **homogenous transformation matrices** have a bunch of properties that are unique to them:
+As we also studied with [the rotation matrices](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), **homogenous transformation matrices** have a bunch of properties that are unique to them:
 
 - Identity matrix I is a trivial form of a transformation matrix and it means that the pose of the body frame {b} is the same as the space frame {s}.
 
