@@ -31,6 +31,20 @@ where $`R`$ is a **rotation matrix** in the Special Orthogonal Group SO(3) and $
 
 The advantage of adopting the $`4 \times 4`$ matrices to implicitly represent the configuration of a robot is the simple algebraic calculations that can be used to work with these matrices.
 
+---
+
+### Test Yourself
+
+In the context of robot pose representation, what does the homogeneous transformation matrix $`T \in SE(3)`$ represent?
+
+A) Only the rotation of the robot’s body frame relative to the space frame.
+
+B) Only the position of the robot’s body frame origin relative to the space frame.
+
+C) Both the orientation and position of the robot’s body frame relative to the space frame.
+
+D) The velocity and acceleration of the robot’s body frame in the space frame.
+
 ## Robot's Pose on a Plane
 
 As many robotic mechanisms are **planar**:
