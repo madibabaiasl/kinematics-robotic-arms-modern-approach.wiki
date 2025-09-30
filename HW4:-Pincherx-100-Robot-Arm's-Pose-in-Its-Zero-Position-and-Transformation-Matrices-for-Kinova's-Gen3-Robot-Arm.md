@@ -24,7 +24,7 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 
 - Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (**10 points**).
 
-- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose**. This will give you the orientation part of the pose transformation matrix (**10 points**). 
+- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose** (home pose). This will give you the orientation part of the pose transformation matrix (**10 points**). 
 
 - Now use the robot's technical drawing (make sure you also verify that the measurements are correct on the physical robot) and find the **position** of the end-effector frame w.r.t the base frame. That will give you the position part of the transformation matrix (**10 points**). 
 
