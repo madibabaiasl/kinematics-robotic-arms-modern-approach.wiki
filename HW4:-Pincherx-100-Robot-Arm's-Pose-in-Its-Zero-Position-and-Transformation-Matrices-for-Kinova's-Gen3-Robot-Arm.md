@@ -20,7 +20,7 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 
 **Step 1.** Launch the robot simulation in RViz as we learned in the previous activities. 
 
-- Put the robot in its zero position. 
+- Put the robot in its home pose. 
 
 - Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (**10 points**).
 
