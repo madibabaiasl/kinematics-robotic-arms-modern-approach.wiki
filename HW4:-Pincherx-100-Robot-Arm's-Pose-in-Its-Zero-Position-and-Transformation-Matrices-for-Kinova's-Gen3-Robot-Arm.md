@@ -22,11 +22,11 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 
 - Put the robot in its home pose. 
 
-- Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (**10 points**).
+- Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (**5 points**).
 
-- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose** (home pose). This will give you the orientation part of the pose transformation matrix (**10 points**). 
+- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose** (home pose). This will give you the orientation part of the pose transformation matrix (**7 points**). 
 
-- Now use the robot's technical drawing (make sure you also verify that the measurements are correct on the physical robot) and find the **position** of the end-effector frame w.r.t the base frame. That will give you the position part of the transformation matrix (**10 points**). 
+- Now use the robot's technical drawing (make sure you also verify that the measurements are correct on the physical robot) and find the **position** of the end-effector frame w.r.t the base frame. That will give you the position part of the transformation matrix (**8 points**). 
 
 <figure>
 <p align="center">
@@ -60,7 +60,7 @@ Now for more practice, we want to find transformations between successive refere
 </p>
 </figure>
 
-Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), where {s} is the base frame and {e} is the interface module frame (**5.5 points for each of the matrices - 8 in total**). 
+Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), where {s} is the base frame and {e} is the interface module frame (**5.5 points for each of the matrices - 8 in total (44 points)**). 
 
 - What is the transformation matrix describing the pose of the end-effector frame in the base frame? What is the easiest way to calculate this? Is this matrix what you expected (**6 points**)? 
 
