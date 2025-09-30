@@ -18,7 +18,7 @@
 
 One of the first steps to calculate the **forward kinematics** of an open-chain robot arm using **screw theory** is to find the pose in the zero position of the robot. We will calculate the full forward kinematics when studying screw theory but for now, let's complete one of the first strides. 
 
-**Step 1.** Launch the robot simulation in RViz as we learned in the previous labs. 
+**Step 1.** Launch the robot simulation in RViz as we learned in the previous activities. 
 
 - Put the robot in its zero position. 
 
