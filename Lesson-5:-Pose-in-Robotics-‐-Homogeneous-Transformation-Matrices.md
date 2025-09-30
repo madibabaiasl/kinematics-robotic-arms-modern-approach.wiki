@@ -452,7 +452,7 @@ T_{sb'} &= T T_{sb} = Trans(p)Rot(\hat{\omega}, \theta)T_{sb} \\
 \end{pmatrix}
 \end{split}`$
 
-where $`Rot(\hat{\omega},\theta)`$ can be calculated using [the Rodrigues’ formula that we learned in the lesson about the exponential coordinate representation of orientation](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-4:-Orientation-in-Robotics-(Exponential-Coordinates,-and-Euler-Angles)) as $`Rot(\hat{\omega},\theta) = I + sin\theta[\hat{\omega}] + (1 - cos\theta) [\hat{\omega}]^2`$. And then, we wrote it as a 4×4 rotation operator. The above transformation matrix can also be verified from the figure.
+where $`Rot(\hat{\omega},\theta)`$ can be calculated using [the Rodrigues’ formula that we learned in the lesson about the exponential coordinate representation of orientation](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-4:-Orientation-in-Robotics-%E2%80%90-Exponential-Coordinates,-and-Euler-Angles) as $`Rot(\hat{\omega},\theta) = I + sin\theta[\hat{\omega}] + (1 - cos\theta) [\hat{\omega}]^2`$. And then, we wrote it as a 4×4 rotation operator. The above transformation matrix can also be verified from the figure.
 
 - **Case (2):** $`T_{sb}`$ is **post-multiplied** by T (**body-frame transformation**), then the rotation axis $`\hat{\omega}`$ and the position vector p are both interpreted in the **body frame** {b}. In this case, first, a translation along the {b} frame’s y-axis, $`\hat{y}_b`$, is done by two units, and then a rotation about the new body frame’s z-axis is done by 90 deg. This rotation **does not change** the origin of the new body frame. The final pose of the body frame relative to the space frame can be visualized as:
 
