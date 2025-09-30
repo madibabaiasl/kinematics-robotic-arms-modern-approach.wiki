@@ -135,7 +135,7 @@ As we also studied with [the rotation matrices](https://github.com/madibabaiasl/
      o & 1
      \end{pmatrix} \in SE(3)`$
 
-**Class Activity:** **Prove** this using the fact that the multiplication of a matrix with its inverse is the identity matrix and use a simple matrix 
+**Class Activity:** Prove this using the fact that the multiplication of a matrix with its inverse is the identity matrix and use a simple matrix 
      multiplication to find the elements of the inverse of the transformation matrix.
 
   2. The product of two transformation matrices is also a transformation matrix: $`T_1 T_2 \in SE(3)`$.
