@@ -125,7 +125,7 @@ As we also studied with [the rotation matrices](https://github.com/madibabaiasl/
 
 - The Special Euclidean Group SE(3) is a group because:
 
-  1. The inverse of a transformation matrix $`T \in SE(3)`$ is also a transformation matrix and can be computed as:
+  i. The inverse of a transformation matrix $`T \in SE(3)`$ is also a transformation matrix and can be computed as:
 
      $`T^{-1} = {\begin{pmatrix}
      R & p\\
@@ -138,9 +138,9 @@ As we also studied with [the rotation matrices](https://github.com/madibabaiasl/
 **Class Activity:** Prove this using the fact that the multiplication of a matrix with its inverse is the identity matrix and use a simple matrix 
      multiplication to find the elements of the inverse of the transformation matrix.
 
-  2. The product of two transformation matrices is also a transformation matrix: $`T_1 T_2 \in SE(3)`$.
+  ii. The product of two transformation matrices is also a transformation matrix: $`T_1 T_2 \in SE(3)`$.
   
-  3. The multiplication of transformation matrices is associative: $`(T_{1} T_{2})T_{3} = T_{1}(T_{2} T_{3})`$. But not generally commutative: $`T_{1} T_{2} \neq T_{2} T_{1}`$. 
+  iii. The multiplication of transformation matrices is associative: $`(T_{1} T_{2})T_{3} = T_{1}(T_{2} T_{3})`$. But not generally commutative: $`T_{1} T_{2} \neq T_{2} T_{1}`$. 
 
 - If we have $`T = (R,p) \in SE(3))`$ and $`x,y \in \mathbb{R}^3`$ then:
   
