@@ -6,7 +6,7 @@ In order to represent the pose of a rigid body, we adopt a **sixteen-dimensional
 
 ## Robot's Pose in Space 
 
-In the [rotation matrices lesson](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-3:-Orientation-in-Robotics-(Rotation-Matrices)), we saw that the **body frame** is a fixed frame that is instantaneously attached to the moving body and the **space frame** is the fixed frame that is fixed somewhere in the space. Then the configuration of the body can be expressed by the pair $`(R,p)`$ in which $`R \in SO(3)`$ is the $`3 \times 3`$ rotation matrix representing the orientation of the {b} frame relative to the {s} frame (which we discussed thoroughly in previous lessons) and $`p \in \mathbb{R}^3`$ is a 3-vector that is the position of the origin of the {b} frame relative to the {s} frame:
+In the [rotation matrices lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices)), we saw that the **body frame** is a fixed frame that is instantaneously attached to the moving body and the **space frame** is the fixed frame that is fixed somewhere in the space. Then the configuration of the body can be expressed by the pair $`(R,p)`$ in which $`R \in SO(3)`$ is the $`3 \times 3`$ rotation matrix representing the orientation of the {b} frame relative to the {s} frame (which we discussed thoroughly in previous lessons) and $`p \in \mathbb{R}^3`$ is a 3-vector that is the position of the origin of the {b} frame relative to the {s} frame:
 
 <figure>
 <p align="center">
