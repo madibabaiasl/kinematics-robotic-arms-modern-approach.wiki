@@ -123,9 +123,9 @@ In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fix
 ## Report Requirements for Homework 2
 
 - Submit reports individually. 
-- Title, Name (5 points)
+- Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
-- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
 - The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to/included in the submission.  
 
 Note: This activity is eligible for "best report" points in our reward system.
