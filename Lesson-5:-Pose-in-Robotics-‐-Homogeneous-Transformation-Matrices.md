@@ -35,7 +35,7 @@ The advantage of adopting the $`4 \times 4`$ matrices to implicitly represent th
 
 ### Test Yourself
 
-In the context of robot pose representation, what does the homogeneous transformation matrix $`T \in SE(3)`$ represent?
+**Question 1.** In the context of robot pose representation, what does the homogeneous transformation matrix $`T \in SE(3)`$ represent?
 
 A) Only the rotation of the robot’s body frame relative to the space frame.
 
@@ -44,6 +44,16 @@ B) Only the position of the robot’s body frame origin relative to the space fr
 C) Both the orientation and position of the robot’s body frame relative to the space frame.
 
 D) The velocity and acceleration of the robot’s body frame in the space frame.
+
+**Question 2.** A homogeneous transformation T is a $`4 \times 4`$ matrix with 16 entries, but a rigid body in 3D has only 6 degrees of freedom. How many independent constraints must the entries of T satisfy for $`T \in SE(3)`$?
+
+A) 4
+
+B) 6
+
+C) 10
+
+D) 12
 
 ## Robot's Pose on a Plane
 
