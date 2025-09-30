@@ -18,6 +18,6 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/HW2:-Tool-Orientation-of-PincherX-100-Robot-Arm-Using-Rotation-Matrices-and-Some-Practice-Questions">HW2: Tool Orientation of PincherX 100 Robot Arm Using Rotation Matrices and Some Practice Questions</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-4:-Orientation-in-Robotics-%E2%80%90-Exponential-Coordinates,-and-Euler-Angles">Lesson 4: Orientation in Robotics ‐ Exponential Coordinates, and Euler Angles</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/HW3:-Tool-Orientation-of-PincherX-100-Robot-Arm-Using-Exponential-Coordinates-and-Some-Exercise-Questions">HW3: Tool Orientation of PincherX 100 Robot Arm Using Exponential Coordinates and Some Exercise Questions</a>
-
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-5:-Pose-in-Robotics-%E2%80%90-Homogeneous-Transformation-Matrices">Lesson 5: Pose in Robotics ‐ Homogeneous Transformation Matrices</a>
 
 
