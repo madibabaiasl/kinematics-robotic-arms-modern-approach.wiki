@@ -308,7 +308,7 @@ $`T_{ce} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-Now, let’s see another example. In this example, we go back to an example from [the lesson about rotation matrices](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-3:-Orientation-in-Robotics-(Rotation-Matrices)), and this time we are not solely interested in the orientation, but we want to calculate configurations.
+Now, let’s see another example. In this example, we go back to an example from [the lesson about rotation matrices](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), and this time we are not solely interested in the orientation, but we want to calculate configurations.
 
 **Example.** Suppose that a camera and a gripper are attached to the end-effector of the industrial arm. The camera is used to observe the workpiece and position the end-effector in the right position, and the gripper is used to grip the workpiece. The overall system can be depicted in the figure below:
 
