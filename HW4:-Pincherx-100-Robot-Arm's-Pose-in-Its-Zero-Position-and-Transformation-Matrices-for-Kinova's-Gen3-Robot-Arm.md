@@ -22,11 +22,11 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 
 - Put the robot in its zero position. 
 
-- Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (10 points).
+- Draw the schematic of the robot's base frame and end-effector frame or alternatively hide the robot and all other frames but the base and the end-effector frame from the left-hand side in RViz and take a screenshot to start with (**10 points**).
 
-- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose**. This will give you the orientation part of the pose transformation matrix (10 points). 
+- Find the **orientation** of the end-effector frame w.r.t. the base frame in the robot's **zero pose**. This will give you the orientation part of the pose transformation matrix (**10 points**). 
 
-- Now use the robot's technical drawing (make sure you also verify that the measurements are correct on the physical robot) and find the **position** of the end-effector frame w.r.t the base frame. That will give you the position part of the transformation matrix (10 points). 
+- Now use the robot's technical drawing (make sure you also verify that the measurements are correct on the physical robot) and find the **position** of the end-effector frame w.r.t the base frame. That will give you the position part of the transformation matrix (**10 points**). 
 
 <figure>
 <p align="center">
@@ -36,9 +36,9 @@ One of the first steps to calculate the **forward kinematics** of an open-chain 
 </figure>
 
 
-- Complete the **transformation matrix** and call this matrix M which will give you the pose of the end-effector frame w.r.t the base frame in the robot's zero position (10 points). 
+- Complete the **transformation matrix** and call this matrix M which will give you the pose of the end-effector frame w.r.t the base frame in the robot's zero position (**10 points**). 
 
-**Step 2.** Now put the physical robot in the home position and show that the matrix M makes sense. Show the measurements on the board that the robot is attached to (show that the pose is actually what you calculated) (10 points). 
+**Step 2.** Now put the physical robot in the home position and show that the matrix M makes sense. Show the measurements on the board that the robot is attached to (show that the pose is actually what you calculated) (**10 points**). 
 
 ## Part 2: Transformation Matrices for Kinova's Gen3 Robot Arm
 
@@ -60,13 +60,15 @@ Now for more practice, we want to find transformations between successive refere
 </p>
 </figure>
 
-Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), where {s} is the base frame and {e} is the interface module frame (5.5 points for each of the matrices - 8 in total). 
+Find the successive Transformation matrices ($`T_{s1}, T_{12}, ..., T_{7e}`$), where {s} is the base frame and {e} is the interface module frame (**5.5 points for each of the matrices - 8 in total**). 
 
-- What is the transformation matrix describing the pose of the end-effector frame in the base frame? What is the easiest way to calculate this? Is this matrix what you expected (6 points)? 
+- What is the transformation matrix describing the pose of the end-effector frame in the base frame? What is the easiest way to calculate this? Is this matrix what you expected (**6 points**)? 
 
-## Guidelines for Lab 7 report
+## Report Requirements for Homework 4
 
-- Submit one report per person (disclose all your collaborators, including the AI ones) through Canvas. **It will be graded based on the above rubric. Please see above for points for each part.** 
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
+- Submit reports individually. 
+- Title, Name (5 points)
+- Meeting the requirements of each part or question above that has points in front of it. 
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
 
-Pat yourself on the back for completing Lab 7! You've done a fantastic job.
+Note: This activity is eligible for "best report" points in our reward system.
