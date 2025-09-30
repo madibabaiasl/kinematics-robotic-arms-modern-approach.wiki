@@ -1,4 +1,4 @@
-## Objectives of lab 7
+## Objectives of HW 4
 
 - Find the Pincherx 100 Robot Arm's Pose in Its Zero Position
 
