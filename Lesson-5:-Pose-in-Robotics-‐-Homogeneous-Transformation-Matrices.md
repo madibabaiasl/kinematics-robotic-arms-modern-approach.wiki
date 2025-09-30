@@ -367,7 +367,7 @@ o & 1\\
 
 And the $`4 \times 4`$ transformation matrix that can act as the **translation operator** and can only **translate** but cannot **rotate** can be defined as:
 
-$`Trans(p) = Tran(\hat{p}, ||p||) = \begin{pmatrix}
+$`Trans(p) = Trans(\hat{p}, ||p||) = \begin{pmatrix}
 1 & 0 & 0 & p_x \\
 0 & 1 & 0 & p_y \\
 0 & 0 & 1 & p_z \\
