@@ -30,7 +30,7 @@ As another example, to know the configuration of a point on a plane, we need to 
 </figure>
 
 
-Just as knowing the angle of a door's hinge or the x and y coordinates of a point on a plane defines their positions, the **configuration of a robot** is the specific arrangement of its movable parts. It defines the robot's exact location and orientation in space at a given moment. On the other hand, the degrees of freedom (DOF) of a robot represent the number of independent ways the robot can move. Each DOF corresponds to a distinct motion that the robot can perform. These motions can involve translations (linear movements) and rotations (angular movements) along specific axes. 
+Just as knowing the angle of a door's hinge or the x and y coordinates of a point on a plane defines their positions, the **configuration of a robot** is the specific arrangement of its movable parts. On the other hand, the degrees of freedom (DOF) of a robot represent the number of independent ways the robot can move. Each DOF corresponds to a distinct motion that the robot can perform. These motions can involve translations (linear movements) and rotations (angular movements) along specific axes. 
 
 <figure>
 <p align="center">
