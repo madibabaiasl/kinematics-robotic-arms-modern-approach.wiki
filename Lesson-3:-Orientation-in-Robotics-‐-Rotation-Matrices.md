@@ -59,7 +59,7 @@ D) Both the point and its coordinates remain unchanged.
 
 ## Frames in Robotics
 
-In Robotics, frames are important. We use **frames** to represent the robot’s **configurations**, **velocities**, and **forces** causing the motion. Frames in robotics:
+In Robotics, frames are important. We use **frames** to represent the robot’s **pose**, **velocities**, and **forces** causing the motion. Frames in robotics:
 
 - have an **origin**
 - consist of orthogonal x, y, and z **coordinate axes**:
