@@ -1,21 +1,21 @@
-Up to this point, we have discussed **orientations in robotics**, and we have become familiarized with different representations to express orientations in robotics. In this lesson, we will start with configurations, and we will learn about homogeneous transformation matrices which are great tools for expressing **pose** (both **position and orientation**) in a compact matrix form.
+Up to this point, we have discussed **orientations in robotics**, and we have become familiarized with different representations to express orientations in robotics. In this lesson, we will start with robot poses, and we will learn about homogeneous transformation matrices which are great tools for expressing **pose** (both **position and orientation**) in a compact matrix form.
 
 In the lesson about the **degrees of freedom of a robot**, we saw that in 3D physical space, we need **six parameters** to explicitly represent the position and orientation of a rigid body (three parameters for the position and three parameters for the orientation).
 
-In order to represent the pose of a rigid body, we adopt a **sixteen-dimensional** $`4 \times 4`$ matrix subject to **ten constraints** ($`16 - 10 = 6`$). This matrix can be used to express the configuration of the body frame relative to the fixed frame.
+In order to represent the pose of a rigid body, we adopt a **sixteen-dimensional** $`4 \times 4`$ matrix subject to **ten constraints** ($`16 - 10 = 6`$). This matrix can be used to express the pose of the body frame relative to the fixed frame.
 
 ## Robot's Pose in Space 
 
-In the [rotation matrices lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), we saw that the **body frame** is a fixed frame that is instantaneously attached to the moving body and the **space frame** is the fixed frame that is fixed somewhere in the space. Then the configuration of the body can be expressed by the pair $`(R,p)`$ in which $`R \in SO(3)`$ is the $`3 \times 3`$ rotation matrix representing the orientation of the {b} frame relative to the {s} frame (which we discussed thoroughly in previous lessons) and $`p \in \mathbb{R}^3`$ is a 3-vector that is the position of the origin of the {b} frame relative to the {s} frame:
+In the [rotation matrices lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), we saw that the **body frame** is a fixed frame that is instantaneously attached to the moving body and the **space frame** is the fixed frame that is fixed somewhere in the space. Then the pose of the body can be expressed by the pair $`(R,p)`$ in which $`R \in SO(3)`$ is the $`3 \times 3`$ rotation matrix representing the orientation of the {b} frame relative to the {s} frame (which we discussed thoroughly in previous lessons) and $`p \in \mathbb{R}^3`$ is a 3-vector that is the position of the origin of the {b} frame relative to the {s} frame:
 
 <figure>
 <p align="center">
 <img width="514" alt="represenation-robot-motion-space" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/b4458c98-759f-471e-8dc5-6c666640be80">
-<figcaption> <p align="center">The configuration of a rigid body can be expressed using the pair (R,p) in which R and p are the orientation and the position of the origin of the body frame {b} relative to the space frame {s}, respectively.</figcaption> </p>
+<figcaption> <p align="center">The pose of a rigid body can be expressed using the pair (R,p) in which R and p are the orientation and the position of the origin of the body frame {b} relative to the space frame {s}, respectively.</figcaption> </p>
 </p>
 </figure>
 
-If we package both $`R`$ and $`p`$ into a single $`4 \times 4`$ matrix form, we get the homogenous transformation matrix representation of the robot’s configuration T as:
+If we package both $`R`$ and $`p`$ into a single $`4 \times 4`$ matrix form, we get the homogenous transformation matrix representation of the robot’s pose T as:
 
 $`T = \begin{pmatrix}
 R_{3 \times 3} & p_{3 \times 1} \\
@@ -29,7 +29,7 @@ r_{31} & r_{32} & r_{33} & p_3 \\
 
 where $`R`$ is a **rotation matrix** in the Special Orthogonal Group SO(3) and $`p \in \mathbb{R}^3`$ is a column vector. Set of all $`4 \times 4`$ real matrices, T described above is called the **Special Euclidean group** SE(3), which is the group of rigid body motions. An element $`T \in SE(3)`$ can also be expressed as the pair $`(R,p)`$.
 
-The advantage of adopting the $`4 \times 4`$ matrices to implicitly represent the configuration of a robot is the simple algebraic calculations that can be used to work with these matrices.
+The advantage of adopting the $`4 \times 4`$ matrices to implicitly represent the pose of a robot is the simple algebraic calculations that can be used to work with these matrices.
 
 ---
 
@@ -62,7 +62,7 @@ As many robotic mechanisms are **planar**:
 <figure>
 <p align="center">
 <img width="680" alt="robot-motion-on-plane-toy-car" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5dec57dc-fd3a-4997-a05b-f31f8e72e295">
-<figcaption> <p align="center">The configuration of a toy car on a plane has a rather simpler form in terms of homogenous transformation matrices.</figcaption> </p>
+<figcaption> <p align="center">The pose of a toy car on a plane has a rather simpler form in terms of homogenous transformation matrices.</figcaption> </p>
 </p>
 </figure>
 
@@ -90,11 +90,11 @@ where $`\theta \in [0,2\pi)`$. We saw how to derive the orientation part in the 
 
 ### Example: Pose in 2D Plane
 
-Suppose that frame {a} is instantaneously attached to a small mobile robot and it is initially coincident with the space frame {s}. The robot starts to move and first rotates $`90^{o}`$ and then travels forward for five units to reach configuration {b}, it then rotates $`-90^{o}`$, and moves forward for five units, and reaches the configuration {c} and finally, it rotates $`-90^{o}`$ and moves forward for three units to reach the configuration {d}:
+Suppose that frame {a} is instantaneously attached to a small mobile robot and it is initially coincident with the space frame {s}. The robot starts to move and first rotates $`90^{o}`$ and then travels forward for five units to reach {b}, it then rotates $`-90^{o}`$, and moves forward for five units, and reaches the {c} and finally, it rotates $`-90^{o}`$ and moves forward for three units to reach {d}:
 
 ![homogenous-transformations-2d-case-mobile-robot](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/ce28f16d-2566-460b-b084-c7b7dab056e0)
 
-The homogenous transformation matrices representing the configuration of the robot at each stage can be calculated as the following:
+The homogenous transformation matrices representing the pose of the robot at each stage can be calculated as the following:
 
 $`T_{ab} = \begin{pmatrix}
 0 & -1 & 0 \\
@@ -173,7 +173,7 @@ Rx + p\\
 
 Similar to what we studied for the rotation matrix, the homogenous transformation matrix $`T \in SE(3)`$ can have three different applications.
 
-1. It can be used to express the **configuration (position and orientation)** of a frame relative to a fixed frame. If we consider the figure of the robot with body frame {b} and the space frame {s} that we saw at the beginning of this lesson, then the configuration of the body frame relative to the space frame can be defined as: $`T_{sb} = \begin{pmatrix}
+1. It can be used to express the **pose (position and orientation)** of a frame relative to a fixed frame. If we consider the figure of the robot with body frame {b} and the space frame {s} that we saw at the beginning of this lesson, then the pose of the body frame relative to the space frame can be defined as: $`T_{sb} = \begin{pmatrix}
 R_{sb} & p_{sb}\\
 o & 1
 \end{pmatrix}`$. Where $`R_{sb}`$ is the **rotation matrix** representing the **orientation** of the frame {b} relative to the frame {s} and by now you definitely feel conformable to easily calculate it, and p is the **position** of the body frame {b} origin in the space frame’s coordinates. Let's see an example of this application. 
@@ -259,7 +259,7 @@ Let’s now see an example that uses these two applications to find the relative
 
 ![homogenous-transformations-arm-mounted-mobile-robot-camera-object](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/62218710-0bdd-4f25-8392-05ad8e2ee10f)
 
-A camera is fixed to the ceiling, and based on its measurements, the configuration of the frames attached to the wheeled platform {b} and the object frame {e} relative to the camera’s frame {d} are known:
+A camera is fixed to the ceiling, and based on its measurements, the pose of the frames attached to the wheeled platform {b} and the object frame {e} relative to the camera’s frame {d} are known:
 
 $`T_{db} = \begin{pmatrix}
 0 & 0 & -1 & 250 \\
@@ -282,7 +282,7 @@ $`T_{bc} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-The configuration of the camera frame {d} relative to the fixed-frame {a} is known in advance:
+The pose of the camera frame {d} relative to the fixed-frame {a} is known in advance:
 
 $`T_{ad} = \begin{pmatrix}
 0 & 0 & -1 & 400 \\
@@ -291,7 +291,7 @@ $`T_{ad} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-In order to calculate how to move the robot arm so as to pick up the object, the configuration of the object relative to the robot hand, $`T_{ce}`$, should be determined. Using the things that we’ve learned thus far, we can write:
+In order to calculate how to move the robot arm so as to pick up the object, the pose of the object relative to the robot hand, $`T_{ce}`$, should be determined. Using the things that we’ve learned thus far, we can write:
 
 $`\begin{cases}
     T_{cb} T_{bd} T_{da} T_{ae} = T_{ce} \\
@@ -299,7 +299,7 @@ $`\begin{cases}
     \rightarrow {T^{-1}_{bc}} {T^{-1}_{db}} \underbrace{{{T^{-1}_{ad}} T_{ad}}}_{=I} T_{de} = T_{ce}
 \end{cases}`$
 
-Therefore, the configuration of the object relative to the robot’s end-effector can be calculated as:
+Therefore, the pose of the object relative to the robot’s end-effector can be calculated as:
 
 $`T_{ce} = \begin{pmatrix}
 0 & 0 & 1 & -75 \\
@@ -308,16 +308,16 @@ $`T_{ce} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-Now, let’s see another example. In this example, we go back to an example from [the lesson about rotation matrices](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), and this time we are not solely interested in the orientation, but we want to calculate configurations.
+Now, let’s see another example. In this example, we go back to an example from [the lesson about rotation matrices](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-3:-Orientation-in-Robotics-%E2%80%90-Rotation-Matrices), and this time we are not solely interested in the orientation, but we want to calculate poses.
 
 **Example.** Suppose that a camera and a gripper are attached to the end-effector of the industrial arm. The camera is used to observe the workpiece and position the end-effector in the right position, and the gripper is used to grip the workpiece. The overall system can be depicted in the figure below:
 
 ![homogenous-transformation-matrices-example-configuration](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/638f0d5c-2f9c-48cd-9d90-2e6f780f6108)
-<figcaption> <p align="center">A camera is attached to the robot end-effector to observe the object and position the end-effector in the right position. Four reference frames are attached to different elements in the robot’s workspace, as shown in the figure. The configuration of one frame relative to the other can be represented by a homogenous transformation matrix.</figcaption> </p>
+<figcaption> <p align="center">A camera is attached to the robot end-effector to observe the object and position the end-effector in the right position. Four reference frames are attached to different elements in the robot’s workspace, as shown in the figure. The pose of one frame relative to the other can be represented by a homogenous transformation matrix.</figcaption> </p>
 
 Four frames are attached to different elements in the robot’s workspace, as shown above. {a} is the frame coincident with the space frame {s}, {b} is the gripper frame, {c} is the camera frame, and {d} is the workpiece frame.
 
-First, we want to calculate the configuration of the workpiece frame {d} relative to the frame {a} and the camera frame {c}. To this end, we just need to calculate the homogenous transformation matrices, $`T_{ad}`$ and $`T_{cd}`$. In the lesson about the rotation matrices, we calculated the orientation part of the transformation matrix. Now, we just build up to the configuration matrix with the position data as:
+First, we want to calculate the pose of the workpiece frame {d} relative to the frame {a} and the camera frame {c}. To this end, we just need to calculate the homogenous transformation matrices, $`T_{ad}`$ and $`T_{cd}`$. In the lesson about the rotation matrices, we calculated the orientation part of the transformation matrix. Now, we just build up to the pose matrix with the position data as:
 
 $`T_{ad} = \begin{pmatrix}
 1 & 0 & 0 & -1 \\
@@ -331,7 +331,7 @@ $`T_{ad} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-Now, suppose that the configuration of the camera frame {c} relative to the end-effector frame {b} is given as:
+Now, suppose that the pose of the camera frame {c} relative to the end-effector frame {b} is given as:
 
 $`T_{bc} = \begin{pmatrix}
 1 & 0 & 0 & 4 \\
@@ -340,7 +340,7 @@ $`T_{bc} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-And we’d like to calculate the configuration of the end-effector frame {b} relative to the frame {a}. To this end, we use the **subscript cancellation rule**, and we can write:
+And we’d like to calculate the pose of the end-effector frame {b} relative to the frame {a}. To this end, we use the **subscript cancellation rule**, and we can write:
 
 $`\begin{split}
 T_{ab} &= T_{ad}T_{db} \\
@@ -378,7 +378,7 @@ Where $`p = \hat{p} ||p||`$.
 
 This **translation operator** causes a **translation** along the unit direction $`\hat{p}`$ by a distance $`||p||`$.
 
-Now let’s see the effect of **pre-multiplying** or **post-multiplying** a **transformation matrix** by the **operator** $`T = (R,p)`$. Suppose that $`T_{sb}`$ is the configuration of the body frame {b} relative to the space frame {s} and $`T = (Rot(\hat{\omega},\theta),Trans(p))`$ is the rotation and translation operator. Then we will have two cases:
+Now let’s see the effect of **pre-multiplying** or **post-multiplying** a **transformation matrix** by the **operator** $`T = (R,p)`$. Suppose that $`T_{sb}`$ is the pose of the body frame {b} relative to the space frame {s} and $`T = (Rot(\hat{\omega},\theta),Trans(p))`$ is the rotation and translation operator. Then we will have two cases:
 
 - **Fixed-frame transformation:** If we **pre-multiply** $`T_{sb}`$ by T, then $`\hat{\omega}`$, and p are interpreted in the space frame {s}:
 
@@ -394,7 +394,7 @@ In this case, the operator $`T = (\text{Rot}(\hat{\omega},\theta), \text{Trans}(
 
 Let’s see all these with examples.
 
-**Example:** Suppose that the configuration of the body frame {b} relative to the space frame {s} is as the following figure:
+**Example:** Suppose that the pose of the body frame {b} relative to the space frame {s} is as the following figure:
 
 <figure>
 <p align="center">
@@ -402,11 +402,11 @@ Let’s see all these with examples.
 </p>
 </figure>
 
-Where the configuration of the body frame relative to the space frame, as we saw earlier in the lesson, can be represented by a 4×4 transformation matrix as:
+Where the pose of the body frame relative to the space frame, as we saw earlier in the lesson, can be represented by a 4×4 transformation matrix as:
 
 $`T_{sb} = \begin{pmatrix} R_{sb} & p_{sb} \\ o & 1 \end{pmatrix} = \begin{pmatrix} 0 &  0 & 1 & 0 \\ 0 & -1 & 0 & -2 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}`$. 
 
-Now suppose that displacement (rotation and translation) operator $`T = (\text{Rot}(\hat{\omega},\theta), \text{Trans}(p))`$ corresponds to a rotation about the unit axis $`\hat{\omega} = (0,0,1)`$ by $`\theta = 90^{o}`$ and a translation along the vector $`p = (0,2,0)`$. Let’s find the final pose (position and orientation) of the body frame relative to the space frame after going through a transformation of pre-multiplying or post-multiplying of the transformation matrix representing the configuration of the body frame relative to the space frame by the displacement operator defined.
+Now suppose that displacement (rotation and translation) operator $`T = (\text{Rot}(\hat{\omega},\theta), \text{Trans}(p))`$ corresponds to a rotation about the unit axis $`\hat{\omega} = (0,0,1)`$ by $`\theta = 90^{o}`$ and a translation along the vector $`p = (0,2,0)`$. Let’s find the final pose (position and orientation) of the body frame relative to the space frame after going through a transformation of pre-multiplying or post-multiplying of the transformation matrix representing the pose of the body frame relative to the space frame by the displacement operator defined.
 
 - **Case (1):** $`T_{sb}`$ is pre-multiplied by T, then the rotation axis $`\hat{\omega}`$ is interpreted in the space frame {s} and is equal to the axis $`\hat{z}_s`$. p is also interpreted in the {s} frame and represents a translation of two units along the $`\hat{y}_s`$ axis. Then the final pose of the body frame relative to the space frame can be visualized as:
 
