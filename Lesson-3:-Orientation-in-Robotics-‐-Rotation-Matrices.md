@@ -91,7 +91,7 @@ After these short preliminaries, let's go into detail about one of the ways to r
 
 # Rotation Matrix: An Implicit Representation of the Orientation
 
-As we saw at the beginning of this lesson, in order to know the configuration of a robot, we should know the position and orientation w.r.t to some base frame. One **implicit** way to express the **orientation** is using **rotation matrices**. 
+As we saw at the beginning of this lesson, in order to know the pose of a robot, we should know the position and orientation w.r.t to some base frame. One **implicit** way to express the **orientation** is using **rotation matrices**. 
 
 From the DOF lesson, we learned that a rigid body in space has 3 rotational DOFs. Therefore, we need **three parameters** to **explicitly** represent a rigid body’s orientation (rotations about the x, y, and z axes). One **implicit** way to represent the orientation of a rigid body is using 3×3 rotation matrices (note that this is one of the applications of the rotation matrix) to express the orientation of the body frame relative to the base frame. With the **9-dimensional space** of the 3×3 rotation matrices subject to **6 constraints**, we can implicitly represent the 3-dimensional space of orientations. In other words, of these 9 parameters, only 3 can be chosen independently. The reason that we opt for implicit representation is to take advantage of the **algebraic calculations** on matrices. 
 
