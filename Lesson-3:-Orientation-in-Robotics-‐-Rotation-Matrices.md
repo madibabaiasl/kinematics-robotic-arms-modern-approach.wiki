@@ -1,4 +1,4 @@
-As we talked in the previous lesson, the configuration of the robot answers the question: where is the robot? In order to know where the robot is, we need to know the position and orientation of the robot's body frame {b} w.r.t some base (space) frame {s}:
+As we talked in the previous lesson, the configuration of the robot answers the question: where is the robot? This concept is tightly connected to the robot's position and orientation (pose). In order to know the robot's pose, we need to know the position and orientation of the robot's body frame {b} w.r.t some base (space) frame {s}:
 
 <figure>
 <p align="center">
