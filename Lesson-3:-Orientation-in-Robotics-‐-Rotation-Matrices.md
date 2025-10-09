@@ -7,7 +7,7 @@ As we talked in the previous lesson, the configuration of the robot answers the 
 </p>
 </figure>
 
-In this lesson, we want to talk about the robot's orientation and one of the ways that we can express this orientation. Before divining into more details, let's see some **preliminary concepts** that we will use when studying the robot's configuration.  
+In this lesson, we want to talk about the robot's orientation and one of the ways that we can express this orientation. Before divining into more details, let's see some **preliminary concepts** that we will use when studying the robot's pose.  
 
 ## Free Vector vs. a Vector
 
