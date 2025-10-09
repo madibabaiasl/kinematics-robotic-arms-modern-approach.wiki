@@ -363,7 +363,7 @@ find all the corresponding Euler angles $`\alpha, \beta, \gamma \in [0,2\pi)`$ u
 
 ---
 
-Since we are dealing with cosines and sines here, Euler angles like any other 3-parameter representation of orientation suffer from singularities. When cosines or sines approach zero or values close to zero, it can lead to singularities in the Euler angle representations, resulting in situations where multiple sets of Euler angles can represent the same orientation or where certain orientations cannot be effectively represented. This is problematic in practical applications where the robot’s controller will be confused at those configurations and can generate solutions that can cause problems.
+Since we are dealing with cosines and sines here, Euler angles like any other 3-parameter representation of orientation suffer from singularities. When cosines or sines approach zero or values close to zero, it can lead to singularities in the Euler angle representations, resulting in situations where multiple sets of Euler angles can represent the same orientation or where certain orientations cannot be effectively represented. This is problematic in practical applications where the robot’s controller will be confused at those poses and can generate solutions that can cause problems.
 
 There are also other ways to represent orientation like **unit quaternions** and the **Cayley-Rodrigues** parameters that you can refer to the videos below if you are interested in learning them (they are not required in our class):
 
