@@ -295,7 +295,7 @@ We will get back to this matrix when we study twists in robotics in future lesso
 
 ## Exponential Coordinates of Robot Motions
 
-By now, we are familiar with [the exponential coordinate representation for orientations](https://github.com/madibabaiasl/modern-robotics-I-course/wiki/Lesson-4:-Orientation-in-Robotics-(Exponential-Coordinates,-and-Euler-Angles)), and we know that it is a three-parameter representation of orientation and parameterizes the orientation using a unit axis of rotation $`\hat{\omega}`$ and the angle of rotation $`\theta`$ about that axis:
+By now, we are familiar with [the exponential coordinate representation for orientations](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-4:-Orientation-in-Robotics-%E2%80%90-Exponential-Coordinates,-and-Euler-Angles), and we know that it is a three-parameter representation of orientation and parameterizes the orientation using a unit axis of rotation $`\hat{\omega}`$ and the angle of rotation $`\theta`$ about that axis:
 
 <figure>
 <p align="center">
