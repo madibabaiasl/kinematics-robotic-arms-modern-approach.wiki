@@ -2,7 +2,7 @@ In this lesson, we will see an introduction to screw motion in robotics, and we 
 
 ## Introduction to Screw Theory
 
-Screw theory in robotics provides a foundation to express robot motions and states that **any robot configuration** can be achieved by starting from the home (fixed) reference frame and then simultaneous rotation about and translation along the screw axis:
+Screw theory in robotics provides a foundation to express robot motions and states that **any robot pose** can be achieved by starting from the home (fixed) reference frame and then simultaneous rotation about and translation along the screw axis:
 
 <figure>
 <p align="center">
