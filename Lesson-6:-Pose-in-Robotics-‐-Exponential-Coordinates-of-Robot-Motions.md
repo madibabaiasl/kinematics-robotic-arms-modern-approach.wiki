@@ -175,6 +175,10 @@ $`\mathcal{S}_{\omega}`$ is the angular part of the screw axis (the one related 
 
 Note here that six numbers are needed to represent the screw axis $`\mathcal{S} = (\mathcal{S}_{\omega}, \mathcal{S}_v)`$, but the space of all screws is five-dimensional (5D), and this is because either $`\mathcal{S}_{\omega}`$ or $`\mathcal{S}_v`$ has a unit length.
 
+![IMG_8495](https://github.com/user-attachments/assets/acc1de0d-ce62-40b3-aa8f-ac1833ca74ac)
+
+![IMG_8496](https://github.com/user-attachments/assets/31dfe93d-ee75-4887-ae3a-d0f273d711af)
+
 ---
 
 ### Test Yourself
@@ -208,6 +212,43 @@ B) $`{\mathcal{S}}_{\omega} = 0`$, $`{\mathcal{S}}_v = 0`$
 C) $`{\mathcal{S}}_{\omega}`$ is nonzero, $`{\mathcal{S}}_v = 0`$
 
 D) $`{\mathcal{S}}_{\omega} = {\mathcal{S}}_v`$
+
+**Question 4.** Why is the space of all possible screw axes five-dimensional even though each $`\mathcal{S}`$ has six components?
+
+A) Because both $`{\mathcal{S}}_{\omega}`$ and $`{\mathcal{S}}_v`$ are unit vectors.
+
+B) Because one component is always zero.
+
+C) Because either $`{\mathcal{S}}_{\omega}`$ or $`{\mathcal{S}}_v`$ is normalized, reducing one degree of freedom.
+
+D) Because rotation and translation cannot be independent. 
+
+**Question 5.** What does the angular component $`{\mathcal{S}}_{\omega}`$ physically represent?
+
+A) The direction and rate of linear translation.
+
+B) The axis and direction of rotation.
+
+C) The angular velocity vector of the end-effector.
+
+D) The point on the screw axis.
+
+**Question 6.** If the pitch h equals zero, what does this imply about the screw motion?
+
+A) It is a pure translation.
+
+B) It is a pure rotation.
+
+C) It is a helical motion.
+
+D) It is an instantaneous motion without displacement.
+
+
+
+
+
+
+
 
 
 
