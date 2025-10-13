@@ -69,6 +69,46 @@ Screw theory can be used to describe the kinematics of these needles accurately:
 </p>
 </figure>
 
+---
+
+### Test Yourself
+
+**Question 1.** Which of the following best describes the core idea of screw theory in robotics?
+
+A) Every rigid body motion can be represented as a sequence of independent rotations and translations.
+
+B) Any robot motion can be achieved by a rotation about and translation along a single screw axis.
+
+C) All robot motions can be represented by a single translation along a linear axis.
+
+D) Robot motion must always involve a fixed rotation about the z-axis.
+
+**Question 2.** According to the Chasles–Mozzi theorem, any rigid body displacement can be represented by:
+
+A) Two successive rotations about perpendicular axes.
+
+B) A translation along a plane followed by a rotation about a point.
+
+C) A finite rotation about and a translation along a fixed axis.
+
+D) An arbitrary rotation followed by an arbitrary translation.
+
+
+**Question 3.** The analogy of a physical screw is used in screw theory because:
+
+A) It moves only linearly when rotated.
+
+B) It translates and rotates simultaneously along a fixed axis.
+
+C) It describes circular motion in a plane.
+
+D) It models motion constrained to a single direction without rotation.
+
+
+**Question 4.** In the expression $`T(q) = e^{[\mathcal{S}_1]q_1} ... e^{[\mathcal{S}_{n-1}]q_{n-1}}e^{[\mathcal{S}_{n}]q_{n}}M`$, what does $`[\mathcal{S}_i]`$ represent?
+
+
+
 Now let's see how we can define the screw axis mathematically. 
 
 ## Mathematical Interpretation of the Screw Axis
