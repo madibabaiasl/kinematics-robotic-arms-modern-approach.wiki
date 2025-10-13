@@ -175,9 +175,9 @@ $`\mathcal{S}_{\omega}`$ is the angular part of the screw axis (the one related 
 
 Note here that six numbers are needed to represent the screw axis $`\mathcal{S} = (\mathcal{S}_{\omega}, \mathcal{S}_v)`$, but the space of all screws is five-dimensional (5D), and this is because either $`\mathcal{S}_{\omega}`$ or $`\mathcal{S}_v`$ has a unit length.
 
-![IMG_8495](https://github.com/user-attachments/assets/acc1de0d-ce62-40b3-aa8f-ac1833ca74ac)
+![proof_1](https://github.com/user-attachments/assets/acc1de0d-ce62-40b3-aa8f-ac1833ca74ac)
 
-![IMG_8496](https://github.com/user-attachments/assets/31dfe93d-ee75-4887-ae3a-d0f273d711af)
+![proof_2](https://github.com/user-attachments/assets/31dfe93d-ee75-4887-ae3a-d0f273d711af)
 
 ---
 
