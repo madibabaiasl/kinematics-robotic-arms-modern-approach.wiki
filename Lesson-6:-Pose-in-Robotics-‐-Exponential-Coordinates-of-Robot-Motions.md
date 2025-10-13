@@ -245,7 +245,11 @@ D) It is an instantaneous motion without displacement.
 
 **Question 7.** A robotic manipulator joint performs a screw motion about the screw axis described as follows:
 
-$`{\mathcal{S}}_{\omega} = [0,0,1]^T`$
+$`{\mathcal{S}}_{\omega} = [0,0,1]^T`$, and $`{\mathcal{S}}_{v} = [-0.2,0.4,0.5]^T`$. Find:
+
+- The pitch of the screw axis h
+
+- The point a on the screw axis that passes through the origin
 
 
 
