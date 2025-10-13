@@ -251,13 +251,6 @@ $`{\mathcal{S}}_{\omega} = [0,0,1]^T`$, and $`{\mathcal{S}}_{v} = [-0.2,0.4,0.5]
 
 - The point a on the screw axis that passes through the origin
 
-
-
-
-
-
-
-
 **Now let’s see how we can define the matrix representation of the screw axis 𝘚.**
 
 ## Matrix Representation of the Screw Axis 𝘚
@@ -271,7 +264,14 @@ o & 0
 
 Here, the first bracket notation does not imply a skew-symmetric matrix, but it only wants to show the 4×4 matrix representation of the screw axis.
 
-Now let’s see how we can change the frame of reference in which a screw axis 𝘚 is defined.
+---
+
+### Test Yourself
+
+For the screw axis of Question 7 above, find its matrix representation.
+
+**Now let’s see how we can change the frame of reference in which a screw axis 𝘚 is defined.**
+
 
 ## Change of Frame of Reference of a Screw Axis 𝘚
 
