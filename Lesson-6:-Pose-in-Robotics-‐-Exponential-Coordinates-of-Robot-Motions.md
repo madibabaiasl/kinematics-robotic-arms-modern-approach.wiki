@@ -107,7 +107,54 @@ D) It models motion constrained to a single direction without rotation.
 
 **Question 4.** In the expression $`T(q) = e^{[\mathcal{S}_1]q_1} ... e^{[\mathcal{S}_{n-1}]q_{n-1}}e^{[\mathcal{S}_{n}]q_{n}}M`$, what does $`[\mathcal{S}_i]`$ represent?
 
+A) The translation matrix for joint i.
 
+B) The screw axis of joint i in matrix form.
+
+C) The velocity of the end-effector.
+
+D) The Denavit–Hartenberg transformation matrix.
+
+**Question 5.** **One** main advantage of screw theory over the Denavit–Hartenberg (D–H) convention is that:
+
+A) It requires defining fewer reference frames.
+
+B) It eliminates the need for exponential coordinates.
+
+C) It simplifies translation-only kinematics.
+
+D) It cannot describe spatial motion.
+
+**Question 6.** Why is screw theory particularly useful for modeling steerable needles and continuum robots?
+
+A) Their motion is purely rotational.
+
+B) They have discrete joint angles.
+
+C) Their deformation and motion can be modeled as continuous screw-like motions along their body.
+
+D) They only operate in planar motion.
+
+**Question 7.** In screw motion, the positive direction of rotation is defined by:
+
+A) The left-hand rule.
+
+B) The direction opposite to the translation.
+
+C) The right-hand rule along the screw axis.
+
+D) The gravitational vector.
+
+
+**Question 8.** In the screw theory formulation, the matrix M represents:
+
+A) The base coordinate frame of the robot.
+
+B) The zero configuration pose of the end-effector.
+
+C) The Jacobian matrix for motion control.
+
+D) The instantaneous twist vector.
 
 Now let's see how we can define the screw axis mathematically. 
 
