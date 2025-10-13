@@ -175,7 +175,25 @@ $`\mathcal{S}_{\omega}`$ is the angular part of the screw axis (the one related 
 
 Note here that six numbers are needed to represent the screw axis $`\mathcal{S} = (\mathcal{S}_{\omega}, \mathcal{S}_v)`$, but the space of all screws is five-dimensional (5D), and this is because either $`\mathcal{S}_{\omega}`$ or $`\mathcal{S}_v`$ has a unit length.
 
-Now let’s see how we can define the matrix representation of the screw axis 𝘚.
+---
+
+### Test Yourself
+
+**Question 1.** What is the screw axis $`\mathcal{S}`$ in its vector form?
+
+A) $`\mathcal{S} = (\omega, v)`$
+
+B)
+
+C)
+
+D)
+
+
+
+
+
+**Now let’s see how we can define the matrix representation of the screw axis 𝘚.**
 
 ## Matrix Representation of the Screw Axis 𝘚
 
