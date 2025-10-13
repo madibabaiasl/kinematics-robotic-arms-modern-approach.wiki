@@ -243,7 +243,9 @@ C) It is a helical motion.
 
 D) It is an instantaneous motion without displacement.
 
+**Question 7.** A robotic manipulator joint performs a screw motion about the screw axis described as follows:
 
+$`{\mathcal{S}}_{\omega} = [0,0,1]^T`$
 
 
 
