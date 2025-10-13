@@ -156,7 +156,7 @@ C) The Jacobian matrix for motion control.
 
 D) The instantaneous twist vector.
 
-Now let's see how we can define the screw axis mathematically. 
+**Now let's see how we can define the screw axis mathematically.**
 
 ## Mathematical Interpretation of the Screw Axis
 
