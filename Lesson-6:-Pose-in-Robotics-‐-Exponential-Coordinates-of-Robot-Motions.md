@@ -269,7 +269,7 @@ $`[\mathcal{S}] = \begin{pmatrix}
 o & 0
 \end{pmatrix} \in se(3)`$
 
-Here, the first bracket notation does not imply a skew-symmetric matrix, but it only wants to show the 4×4 matrix representation of the screw axis. The proof of this comes from the concept of twists in robotics that we will study in the future. 
+Here, the first bracket notation does not imply a skew-symmetric matrix, but it only wants to show the 4×4 matrix representation of the screw axis.
 
 Now let’s see how we can change the frame of reference in which a screw axis 𝘚 is defined.
 
