@@ -183,13 +183,31 @@ Note here that six numbers are needed to represent the screw axis $`\mathcal{S} 
 
 A) $`\mathcal{S} = (\omega, v)`$, where both $`\omega`$ and $`v`$ are 2D vectors. 
 
-B) $`\mathcal{S} = ({\mathcal{S}}_\omega, {\mathcal{S}}_v)`$, 
+B) $`\mathcal{S} = ({\mathcal{S}}_\omega, {\mathcal{S}}_v)`$, where $`{\mathcal{S}}_{\omega}`$ is the angular part and $`{\mathcal{S}}_v`$ is the linear part.
 
-C)
+C) $`\mathcal{S} = (\theta, h)`$, where $`\theta`$ is rotation and h is translaion. 
 
-D)
+D) $`\mathcal{S} = (R, p)`$, where R is a rotation matrix and p is a position. 
 
+**Question 2.** What does the pitch h of a screw axis represent?
 
+A) The distance between successive rotations.
+
+B) The angular speed of rotation.
+
+C) The ratio of translation to rotation along the screw axis.
+
+D) The direction of the screw’s rotation.
+
+**Question 3.** If there is no rotation in the motion, what are the components of the screw axis?
+
+A) $`{\mathcal{S}}_{\omega} = 0`$, $`{\mathcal{S}}_v`$ is a unit vector in the direction of motion.
+
+B) $`{\mathcal{S}}_{\omega} = 0`$, $`{\mathcal{S}}_v = 0`$
+
+C) $`{\mathcal{S}}_{\omega}`$ is nonzero, $`{\mathcal{S}}_v = 0`$
+
+D) $`{\mathcal{S}}_{\omega} = {\mathcal{S}}_v`$
 
 
 
