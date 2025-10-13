@@ -10,7 +10,7 @@ Screw theory in robotics provides a foundation to express robot motions and stat
 </p>
 </figure>
 
-We can say that all configurations can be achieved by a **screw motion** (spatial rigid body displacements) that comes from the **Chasles-Mozzi** theorem in kinematics, which states that every **displacement** (rotation and translation at the same time) of the rigid body can be obtained by a finite rotation about and translation along a fixed screw axis $`\mathcal{S}`$:
+We can say that all poses can be achieved by a **screw motion** (spatial rigid body displacements) that comes from the **Chasles-Mozzi** theorem in kinematics, which states that every **displacement** (rotation and translation at the same time) of the rigid body can be obtained by a finite rotation about and translation along a fixed screw axis $`\mathcal{S}`$:
 
 <figure>
 <p align="center">
@@ -24,7 +24,7 @@ This motion is like the motion of a screw that simultaneously rotates about and 
 <figure>
 <p align="center">
 <img width="385.5" alt="screw-motion" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/11bbb064-f8c9-43ce-b41d-8e86e4bd0ba2">
-<figcaption> <p align="center">Any robot’s configuration can be achieved by starting from the home reference frame and then rotating about and translating along a screw axis. This act is like a screw motion.</figcaption> </p>
+<figcaption> <p align="center">Any robot’s pose can be achieved by starting from the home reference frame and then rotating about and translating along a screw axis. This act is like a screw motion.</figcaption> </p>
 </p>
 </figure>
 
@@ -33,11 +33,11 @@ The screw theory provides a geometric description of robot motions that makes th
 <figure>
 <p align="center">
 <img width="578.25" alt="screw-motion-exp-coordinates-1" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/2c4011c4-07de-478e-80b6-40d50fe000c4">
-<figcaption> <p align="center">The end-effector’s configuration with respect to the world frame can be easily calculated using the product of the exponentials formula and the screw theory.</figcaption> </p>
+<figcaption> <p align="center">The end-effector’s pose with respect to the world frame can be easily calculated using the product of the exponentials formula and the screw theory.</figcaption> </p>
 </p>
 </figure>
 
-$`\mathcal{S}_1 ... \mathcal{S}_n`$ are **screw axes** expressed in the fixed base frame when the robot is at its home position. $`q_1 ... q_n`$ are **joint variables**, and M is the end-effector configuration when the robot is at **zero position**. Unlike conventional methods like Denavit-Hartenberg, this method **does not require** link reference frames to be defined.
+$`\mathcal{S}_1 ... \mathcal{S}_n`$ are **screw axes** expressed in the fixed base frame when the robot is at its home position. $`q_1 ... q_n`$ are **joint variables**, and M is the end-effector pose when the robot is at **zero position**. Unlike conventional methods like Denavit-Hartenberg, this method **does not require** link reference frames to be defined.
 
 [Prof. Daniel Martins ](https://scholar.google.com.br/citations?user=AlzmDlIAAAAJ)from the Federal University of Santa Catarina made a great presentation on the importance of screw theory that puts all of this more articulately:
 
@@ -141,7 +141,7 @@ R & p\\
 o & 1
 \end{pmatrix}`$
 
-Another possible representation of displacement (rotation and translation) is a **6-parameter** representation called exponential coordinates of motion. The 6D exponential coordinates of a homogenous transformation T can be defined as: $`\mathcal{S} q \in \mathbb{R}^6`$. Where 𝘚 is the screw axis and q is the distance that must be traveled along the screw axis to take the frame from the initial configuration I to T.
+Another possible representation of displacement (rotation and translation) is a **6-parameter** representation called exponential coordinates of motion. The 6D exponential coordinates of a homogenous transformation T can be defined as: $`\mathcal{S} q \in \mathbb{R}^6`$. Where 𝘚 is the screw axis and q is the distance that must be traveled along the screw axis to take the frame from the initial pose I to T.
 
 In the exponential coordinate representation, $`\mathcal{S} q \in \mathbb{R}^6`$:
 
@@ -151,7 +151,7 @@ In the exponential coordinate representation, $`\mathcal{S} q \in \mathbb{R}^6`$
 
 As we saw in the lesson about the exponential coordinates of rotation, the matrix exponential $`e^{[\hat{\omega}]\theta}`$ is equal to the rotation matrix that can act on a vector or a frame and can rotate it from the initial orientation to the final orientation. Similarly, the matrix representation of the screw axis can be used in the matrix exponential $`e^{[\mathcal{S}]q}`$ for robot motions. Thus, the matrix exponential for robot motions can map the elements of the Lie algebra se(3) to the elements of the Lie group SE(3): $`exp: [\mathcal{S}] q \in se(3) \rightarrow T \in SE(3)`$. 
 
-And this means that exponentiation takes the initial configuration of the frame to the final configuration of the frame by following along and about a screw axis 𝘚 by q.
+And this means that exponentiation takes the initial pose of the frame to the final pose of the frame by following along and about a screw axis 𝘚 by q.
 
 <figure>
 <p align="center">
@@ -183,9 +183,9 @@ The proof is similar to the approach to the exponential coordinates of rotation 
 
 $`\text{log: }T \in SE(3) \rightarrow [\mathcal{S}]q \in se(3)`$. 
 
-And this means that if we have a **given configuration**, we want to find the **screw axis** and q such that if followed about and along this screw axis by that amount gives the same configuration. The unit screw axis for full spatial motions is similar to the unit rotation axis for pure rotations that we saw in the orientation lesson.
+And this means that if we have a **given pose**, we want to find the **screw axis** and q such that if followed about and along this screw axis by that amount gives the same pose. The unit screw axis for full spatial motions is similar to the unit rotation axis for pure rotations that we saw in the orientation lesson.
 
-The inverse problem says that given an **arbitrary configuration** $`(R,p) \in SE(3)`$, we can always find a screw axis $`\mathcal{S} = (\mathcal{S}_{\omega},\mathcal{S}_v)`$ and a scalar q such that:
+The inverse problem says that given an **arbitrary pose** $`(R,p) \in SE(3)`$, we can always find a screw axis $`\mathcal{S} = (\mathcal{S}_{\omega},\mathcal{S}_v)`$ and a scalar q such that:
 
 $`e^{[\mathcal{S}]q} = \begin{pmatrix}
 R & p\\
@@ -217,7 +217,7 @@ Now let’s see some examples that use all the knowledge that we have learned th
 
 ## Example: Homogenous Transformation Matrix to Exponential Coordinates of Motion
 
-Suppose that the configuration of the body frame relative to the space frame is as the following figure:
+Suppose that the pose of the body frame relative to the space frame is as the following figure:
 
 <figure>
 <p align="center">
@@ -225,7 +225,7 @@ Suppose that the configuration of the body frame relative to the space frame is 
 </p>
 </figure>
 
-In which the origin of the {b} frame is at (3,0,0) in terms of the space frame coordinates. The configuration of the {b} frame relative to the {s} frame, as we learned in the lesson about the homogenous transformation matrices, can be found using the transformation matrix $`T_{sb}`$ as:
+In which the origin of the {b} frame is at (3,0,0) in terms of the space frame coordinates. The pose of the {b} frame relative to the {s} frame, as we learned in the lesson about the homogenous transformation matrices, can be found using the transformation matrix $`T_{sb}`$ as:
 
 $`T_{sb} = \begin{pmatrix}
 0 & -1 & 0 & 3\\
@@ -234,7 +234,7 @@ $`T_{sb} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-We want to find the **screw motion** (the screw axis 𝘚 and the amount of traveled distance q about the screw axis) that can generate the **same configuration**.
+We want to find the **screw motion** (the screw axis 𝘚 and the amount of traveled distance q about the screw axis) that can generate the **same pose**.
 
 Since the orientation of the body frame is **not the same as** the orientation of the space frame, then we have a **rotational motion**. Using the approach we learned in the lesson about the exponential coordinates of orientation for the matrix logarithm of rotations, we can easily find the unit axis and the amount of rotation about this axis that can produce the given orientation as:
 
@@ -282,7 +282,7 @@ $`\mathcal{S} = \begin{pmatrix}
 -0.6769
 \end{pmatrix}`$.
 
-Therefore, a screw motion about the screw axis 𝘚 calculated above with the amount of θ calculated earlier produces the same configuration defined by the homogenous transformation matrix $`T_{sb}`$.
+Therefore, a screw motion about the screw axis 𝘚 calculated above with the amount of θ calculated earlier produces the same pose defined by the homogenous transformation matrix $`T_{sb}`$.
 
 For more practice, let's draw this screw axis. For this we need a point on the screw axis and the direction of the screw axis. Since we have rotational motion here, then the direction of the screw axis is in the direction of the axis of rotation. To find a point on the screw axis, we should first calculate it's pitch and then use the equation $`\mathcal{S}_v = a \times \mathcal{S}_{\omega} + h\mathcal{S}_{\omega}`$ to find the point a (note that this point is not the only solution). 
 
@@ -313,7 +313,7 @@ $`\mathcal{S}\theta = \begin{pmatrix}
 0
 \end{pmatrix}`$
 
-In order to find the homogenous transformation matrix representing the same configuration, we should find the matrix exponential corresponding to the exponential coordinates. Since the upper matrix part is not zero, we have rotational motion and thus the rotational part of the screw axis should be normalized. Thus we can write:
+In order to find the homogenous transformation matrix representing the same pose, we should find the matrix exponential corresponding to the exponential coordinates. Since the upper matrix part is not zero, we have rotational motion and thus the rotational part of the screw axis should be normalized. Thus we can write:
 
 $`\mathcal{S}\theta = \sqrt{5} \begin{pmatrix}
 0\\
@@ -367,7 +367,7 @@ $`G(\theta)\mathcal{S}_v = (I\theta + (1-cos\theta)[\mathcal{S}_{\omega}] + (\th
 -0.9695
 \end{pmatrix}`$
 
-Therefore the homogenous transformation matrix representing the same configuration can be calculated as:
+Therefore the homogenous transformation matrix representing the same pose can be calculated as:
 
 $`T_{sb} = e^{[\mathcal{S}]\theta} \underbrace{T_{sb}(0)}_{I} = \begin{pmatrix}
 -0.6121 & -0.7070 & 0.3533 & 1.0637\\
@@ -376,11 +376,11 @@ $`T_{sb} = e^{[\mathcal{S}]\theta} \underbrace{T_{sb}(0)}_{I} = \begin{pmatrix}
 0 & 0 & 0 & 1
 \end{pmatrix}`$. 
 
-This homogenous transformation matrix represents the same configuration as the configuration of the frame after going through a screw motion about the defined screw axis. The initial configuration is the identity matrix since the {b} frame is initially coincident with the frame {s}.
+This homogenous transformation matrix represents the same pose as the pose of the frame after going through a screw motion about the defined screw axis. The initial pose is the identity matrix since the {b} frame is initially coincident with the frame {s}.
 
-Now let’s see how we can find the body frame’s final configuration after traveling a distance θ along the screw axis 𝘚 if the screw axis is defined in the space or the body frame.
+Now let’s see how we can find the body frame’s final pose after traveling a distance θ along the screw axis 𝘚 if the screw axis is defined in the space or the body frame.
 
-## Body Frame’s Final Configuration After Travelling along the Screw Axis Defined in the Space or the Body Frame
+## Body Frame’s Final pose After Travelling along the Screw Axis Defined in the Space or the Body Frame
 
 Suppose that the space frame {s} and the body frame {b} are configured in space as the following figure:
 
@@ -390,11 +390,11 @@ Suppose that the space frame {s} and the body frame {b} are configured in space 
 </p>
 </figure>
 
-The configuration of the body frame relative to the space frame can be found using the matrix $`T_{sb}`$. We would like to know the body frame’s final configuration, $`T_{sb’}`$ if it travels a distance θ along the screw axis 𝘚. We would have two cases since 𝘚 can be represented in either {b} or {s} frame.
+The pose of the body frame relative to the space frame can be found using the matrix $`T_{sb}`$. We would like to know the body frame’s final pose, $`T_{sb’}`$ if it travels a distance θ along the screw axis 𝘚. We would have two cases since 𝘚 can be represented in either {b} or {s} frame.
 
-- If the screw axis 𝘚 is expressed in the {s} frame then the final configuration of the body frame can be calculated using the equation $`T_{sb’} =  e^{[\mathcal{S}_s]\theta}T_{sb}`$. In this case, the transformation matrix representation of the {b} frame relative to the {s} frame, $`T_{sb}`$, is pre-multiplied by the matrix exponential.
+- If the screw axis 𝘚 is expressed in the {s} frame then the final pose of the body frame can be calculated using the equation $`T_{sb’} =  e^{[\mathcal{S}_s]\theta}T_{sb}`$. In this case, the transformation matrix representation of the {b} frame relative to the {s} frame, $`T_{sb}`$, is pre-multiplied by the matrix exponential.
 
-- If the screw axis 𝘚 is expressed in the {b} frame then the final configuration of the body frame can be calculated using the equation $`T_{sb"} = T_{sb} e^{[\mathcal{S}_b]\theta}`$. In this case, the transformation matrix representation of the {b} frame relative to the {s} frame, $`T_{sb}`$, is post-multiplied by the matrix exponential.
+- If the screw axis 𝘚 is expressed in the {b} frame then the final pose of the body frame can be calculated using the equation $`T_{sb"} = T_{sb} e^{[\mathcal{S}_b]\theta}`$. In this case, the transformation matrix representation of the {b} frame relative to the {s} frame, $`T_{sb}`$, is post-multiplied by the matrix exponential.
 
 ## References
 
