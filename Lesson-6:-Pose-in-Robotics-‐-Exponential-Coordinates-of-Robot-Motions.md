@@ -181,9 +181,9 @@ Note here that six numbers are needed to represent the screw axis $`\mathcal{S} 
 
 **Question 1.** What is the screw axis $`\mathcal{S}`$ in its vector form?
 
-A) $`\mathcal{S} = (\omega, \vee)`$, where both $`\omega`$ and 
+A) $`\mathcal{S} = (\omega, v)`$, where both $`\omega`$ and $`v`$ are 2D vectors. 
 
-B)
+B) $`\mathcal{S} = ({\mathcal{S}}_\omega, {\mathcal{S}}_v)`$, 
 
 C)
 
