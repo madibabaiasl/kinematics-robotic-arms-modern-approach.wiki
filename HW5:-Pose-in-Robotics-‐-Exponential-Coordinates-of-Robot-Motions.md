@@ -2,9 +2,9 @@
 
 To practice representing and computing robot motions using exponential coordinates.
 
-## Practice Questions
+## Practice Question
 
-**Question 1.** Given 
+Given 
 
 $`T = 
 \begin{pmatrix}
