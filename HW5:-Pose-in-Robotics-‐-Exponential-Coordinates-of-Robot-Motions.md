@@ -14,4 +14,16 @@ $`T =
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$, the rotation angle $`\theta \in [0,2\pi)`$, the pitch h, and a point a on the screw axis. Draw the screw axis.  
+find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**16 points**), the rotation angle $`\theta \in [0,2\pi)`$ (**16 points**), the pitch h (**16 points**), and a point a on the screw axis (**16 points**). Draw the screw axis (**16 points**).  
+
+## Report Requirements for Homework 5
+
+This was a short homework so it should not take much time to complete. 
+
+- Submit reports individually. 
+- Title, Name (**5 points**)
+- Meeting the requirements of each part or question above that has points in front of it. 
+- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**10 points**)
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
+
+Note: This activity is eligible for "best report" points in our reward system.
