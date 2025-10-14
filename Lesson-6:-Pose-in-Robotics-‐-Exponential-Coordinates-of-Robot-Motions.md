@@ -105,7 +105,7 @@ C) It describes circular motion in a plane.
 D) It models motion constrained to a single direction without rotation.
 
 
-**Question 4.** In the expression $`T(q) = e^{[\mathcal{S}_1]q_1} ... e^{[\mathcal{S}_{n-1}]q_{n-1}}e^{[\mathcal{S}_{n}]q_{n}}M`$, what does $`[\mathcal{S}_i]`$ represent?
+**Question 4.** In the expression $`T(q) = e^{[\mathcal{S}_1]q_1} ... e^{[\mathcal{S}_{n-1}]q_{n-1}}e^{[\mathcal{S}_{n}]q_{n}}M`$, what does $`\mathcal{S}_i`$ represent?
 
 A) The translation matrix for joint i.
 
