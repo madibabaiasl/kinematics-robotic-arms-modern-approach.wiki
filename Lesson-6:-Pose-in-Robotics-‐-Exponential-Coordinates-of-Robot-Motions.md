@@ -171,7 +171,7 @@ $`\mathcal{S}_{\omega}`$ is the angular part of the screw axis (the one related 
 
 - Case one is when there is a **rotational component**. The angular component $`\mathcal{S}_{\omega}`$ of the screw axis is nonzero, and the screw axis can be found as: $`\mathcal{S}_{\omega} = \hat{\omega}`$ (the axis of rotation), and $`\mathcal{S}_v = a \times \mathcal{S}_{\omega} + h\mathcal{S}_{\omega}`$. a is a point (any point) on the screw axis, and h is called the pitch of the screw axis and it is the ratio of translation to the rotation and can be calculated as: $`h = \mathcal{S}^T_{\omega} \mathcal{S}_v`$ .
 
-- Case two is when there is **no rotational motion**. In this case, the motion is a **purely linear motion** with no rotation. The angular component is zero, and the linear part is a unit vector that shows the direction of linear motion: $`\mathcal{S}_{\omega} = 0`$, and $`\mathcal{S}_v`$ will be a unit vector in the direction of linear motion. 
+- Case two is when there is **no rotational motion**. In this case, the motion is a **purely linear motion** with no rotation. The angular component is zero, and the linear part is a unit vector that shows the direction of linear motion: $`\mathcal{S}_{\omega} = o`$, and $`\mathcal{S}_v`$ will be a unit vector in the direction of linear motion. 
 
 Note here that six numbers are needed to represent the screw axis $`\mathcal{S} = (\mathcal{S}_{\omega}, \mathcal{S}_v)`$, but the space of all screws is five-dimensional (5D), and this is because either $`\mathcal{S}_{\omega}`$ or $`\mathcal{S}_v`$ has a unit length.
 
