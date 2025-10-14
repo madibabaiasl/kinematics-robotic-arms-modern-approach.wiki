@@ -14,4 +14,4 @@ $`T =
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$, the rotation angle $`\theta \in [0,2\pi)`$, the pitch h, and a point a on the screw axis. 
+find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$, the rotation angle $`\theta \in [0,2\pi)`$, the pitch h, and a point a on the screw axis. Draw the screw axis.  
