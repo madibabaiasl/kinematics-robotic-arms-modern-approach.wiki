@@ -446,7 +446,23 @@ $`\mathcal{S}_{\omega_4} = \begin{pmatrix}
 
 Note that, for example, the rotational part of the screw axis of joint 4 is in the opposite direction of the y-axis of the base frame, and it is a unit vector.
 
-Now that we have the rotational parts and the arbitrary points on the screw axes, we can find the linear parts of the screw axes by finding the cross product of the rotational part and the 3D arbitrary point:
+Now that we have the rotational parts and the arbitrary points on the screw axes, we can find the linear parts of the screw axes by finding the cross product of the rotational part and the 3D arbitrary point (**first try to calculate yourself**):
+
+$`\mathcal{S}_{v_1} = `$
+
+$`\mathcal{S}_{v_2} = `$
+
+$`\mathcal{S}_{v_3} = `$
+
+$`\mathcal{S}_{v_4} = `$
+
+$`\mathcal{S}_{v_5} = `$
+
+$`\mathcal{S}_{v_6} = `$
+
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`\mathcal{S}_{v_1} = a_1 \times \mathcal{S}_{\omega_1} =  \begin{pmatrix} 
 0\\
@@ -475,6 +491,8 @@ H_1 - H_2\\
 0\\
 L_1 + L_2
 \end{pmatrix}`$
+
+</details>
 
 You can easily calculate this cross product using MATLAB. For instance, for the linear part of the joint 3 axis, we can write:
 
