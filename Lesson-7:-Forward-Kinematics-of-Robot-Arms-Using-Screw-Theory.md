@@ -321,7 +321,7 @@ $`q = \begin{pmatrix}
 </details>
 
 
-Below is a figure of this robot in its zero position with the base and end-effector frames attached. The screw axes in the robot’s zero position are chosen based on the positive rotation of the joints based on the right-hand rule:
+Below is a figure of this robot in its zero position with the base and end-effector frames attached (**test this yourself in RoboDK**). The screw axes in the robot’s zero position are chosen based on the positive rotation of the joints based on the right-hand rule:
 
 <figure>
 <p align="center">
