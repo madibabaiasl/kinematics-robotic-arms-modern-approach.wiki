@@ -352,9 +352,12 @@ $`M = \begin{pmatrix}
 
 The next step is to calculate the coordinates of **3D arbitrary points** on the joint axes at zero configuration with respect to the coordinates of the fixed base frame (**first try it yourself**):
 
-$`a_1 = \\
+$`a_1 = `$
 
-a_2 = \\
+$`a_2 = `$
+
+
+
 a_3 = \\
 a_4 = \\
 a_5 = \\
