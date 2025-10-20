@@ -211,6 +211,20 @@ Forward kinematics calculates the position and orientation of the robot end-effe
 </p>
 </figure>
 
+---
+
+### Test Yourself
+
+Question 1. In the context of robotic manipulators, forward kinematics defines the transformation T(q) that maps joint coordinates q to the end-effector pose relative to the base frame. Which of the following statements correctly characterizes this mapping?
+
+A) T(q) provides the unique joint configuration q needed to achieve a desired end-effector position and orientation in the fixed frame.
+
+B) T(q) is a transformation matrix that expresses the position and orientation of the end-effector frame {b} relative to the base frame {s}, given the current joint angles q
+
+C) T(q) directly computes the inverse relationship between end-effector motion and joint velocities.
+
+D) T(q) is independent of the robot’s geometry and depends only on the number of joints.
+
 ## Product of Exponentials Formula (PoE)
 
 Now that we have seen how the PoE formula is used to find the forward kinematics of a three-link planar robot arm, let’s look at a more general description. Let’s consider the figure below, which consists of n one-dof joints connected serially in an n-link spatial open chain:
