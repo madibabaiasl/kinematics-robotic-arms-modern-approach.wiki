@@ -215,7 +215,7 @@ Forward kinematics calculates the position and orientation of the robot end-effe
 
 ### Test Yourself
 
-Question 1. In the context of robotic manipulators, forward kinematics defines the transformation T(q) that maps joint coordinates q to the end-effector pose relative to the base frame. Which of the following statements correctly characterizes this mapping?
+**Question 1.** In the context of robotic manipulators, forward kinematics defines the transformation T(q) that maps joint coordinates q to the end-effector pose relative to the base frame. Which of the following statements correctly characterizes this mapping?
 
 A) T(q) provides the unique joint configuration q needed to achieve a desired end-effector position and orientation in the fixed frame.
 
