@@ -9,6 +9,7 @@
 - Computer running Ubuntu 22.04 and RViz where control software for the robot are installed
 - A ruler or any measurement tool
 - Pen and paper for calculations and notes
+- RoboDK
 
 ## Part 1: Python Version of the MATLAB Code for POE Formula for Forward Kinematics
 
