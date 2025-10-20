@@ -321,19 +321,6 @@ $`q = \begin{pmatrix}
 </details>
 
 
-
-
-
-
-$`q = \begin{pmatrix}
-\theta_1\\
-\theta_2\\
-\theta_3\\
-\theta_4\\
-\theta_5\\
-\theta_6\\
-\end{pmatrix}`$
-
 Below is a figure of this robot in its zero position with the base and end-effector frames attached. The screw axes in the robot’s zero position are chosen based on the positive rotation of the joints based on the right-hand rule:
 
 <figure>
