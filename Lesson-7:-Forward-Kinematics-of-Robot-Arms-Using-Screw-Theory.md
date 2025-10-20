@@ -302,24 +302,22 @@ Consider the UR5e 6R robot arm from [Universal Robots](http://www.universal-robo
 
 Our goal is to determine the forward kinematics of this open-chain collaborative industrial robot. By following the steps outlined in this lesson, we can easily accomplish this.
 
-All joints in this robot are revolute joints, so the vector of joint angles can be written as:
+All joints in this robot are revolute joints, so the vector of joint angles can be written as (**first try it yourself**):
+
+$`q = `$
 
 <details>
 <summary>Click to reveal answer</summary>
 
-\[
-q = 
-\begin{bmatrix}
-\theta_1 \\
-\theta_2 \\
-\theta_3 \\
-\theta_4 \\
-\theta_5 \\
-\theta_6
-\end{bmatrix}
-\]
+$`q = \begin{pmatrix}
+\theta_1\\
+\theta_2\\
+\theta_3\\
+\theta_4\\
+\theta_5\\
+\theta_6\\
+\end{pmatrix}`$
 
-All joints are revolute, so each \(\theta_i\) represents a rotational joint variable.
 </details>
 
 
