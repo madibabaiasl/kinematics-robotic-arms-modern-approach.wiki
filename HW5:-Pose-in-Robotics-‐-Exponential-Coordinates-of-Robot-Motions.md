@@ -24,7 +24,7 @@ find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**
 
 ## Part 2: Python Code for All the Math from Lesson 3 up to Lesson 6
 
-Based on the lessons that we have learned starting from Lesson 3: Orientation in Robotics (Rotation Matrices) to Lesson 6: Pose in Robotics (Exponential Coordinates of Robot Motions), develop functions in Python that can calculate the following. **Important note: make sure to include the hand-written procedure on how to get that function in your report as well. Reports with only the code will get half credit. For example for the first one, I would include this in my report: the inverse of a rotation matrix is equal to its transpose: $`R^{-1} = R^T`$**. 
+Based on the lessons that we have learned starting from Lesson 3: Orientation in Robotics (Rotation Matrices) to Lesson 6: Pose in Robotics (Exponential Coordinates of Robot Motions), develop functions in Python that can calculate the following. **Important note: make sure to include the hand-written procedure on how to get that function in your report as well. Reports with only the code will get half credit. For example for the first one, one can include this in their report: the inverse of a rotation matrix is equal to its transpose: $`R^{-1} = R^T`$** **Also include an example output of your program given a sample input. Again for the first part, you should input a rotation matrix R to the program and show that it returns its inverse.**
 
 One function
 
