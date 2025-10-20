@@ -41,7 +41,7 @@ In order to find the forward kinematics of a 3-dof planar open-chain robot, we w
 
 Since all the joints, in this case, are revolute, the vector of joint angles can be written as:
 
-$`\begin{pmatrix}
+$`q = \begin{pmatrix}
 \theta_1\\
 \theta_2\\
 \theta_3
