@@ -170,7 +170,7 @@ Then, the **final configuration** of the end-effector in the base frame can be u
 
 $`T_{04} = e^{[\mathcal{S}_1]\theta_1}e^{[\mathcal{S}_2]\theta_2}e^{[\mathcal{S}_3]\theta_3} M`$ . 
 
-At the end of this lesson, I will provide you with a MATLAB code that you can easily find the position and orientation of the end-effector frame in the base frame using the PoE formula. You will be then asked to write the Python version of this code in the coming lab. 
+At the end of this lesson, I will provide you with a MATLAB code that you can easily find the position and orientation of the end-effector frame in the base frame using the PoE formula. You will be then asked to write the Python version of this code in the coming homework. 
 
 Using the code provided in this lesson, we can find the position and orientation of the end-effector frame in the base frame as the following equations:
 
