@@ -397,7 +397,22 @@ H_1 - H_2
 
 </details>
 
-Note that these points can easily be found on the screw axes using simple geometry. Next, we will calculate the screw axis of each joint expressed in the **base frame** in the **robot’s zero position**. First, we calculate the rotation parts of the screw axes:
+Note that these points can easily be found on the screw axes using simple geometry. Next, we will calculate the screw axis of each joint expressed in the **base frame** in the **robot’s zero position**. First, we calculate the rotation parts of the screw axes (**try it yourself first**):
+
+$`\mathcal{S}_{\omega_1} = `$
+
+$`\mathcal{S}_{\omega_2} = `$
+
+$`\mathcal{S}_{\omega_3} = `$
+
+$`\mathcal{S}_{\omega_4} = `$
+
+$`\mathcal{S}_{\omega_5} = `$
+
+$`\mathcal{S}_{\omega_6} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`\mathcal{S}_{\omega_1} = \begin{pmatrix}
 0\\
@@ -426,6 +441,8 @@ $`\mathcal{S}_{\omega_4} = \begin{pmatrix}
 -1\\
 0
 \end{pmatrix}`$
+
+</details>
 
 Note that, for example, the rotational part of the screw axis of joint 4 is in the opposite direction of the y-axis of the base frame, and it is a unit vector.
 
