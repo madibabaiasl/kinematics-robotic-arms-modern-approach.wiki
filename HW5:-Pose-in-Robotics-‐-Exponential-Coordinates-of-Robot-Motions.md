@@ -61,6 +61,7 @@ One function
 ## Report Requirements for Homework 5
 
 - Submit reports individually. 
+- Don't forget to include a written report for part 2, explaining your procedure and showing an example output of your prgram given the desired input. 
 - Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
 - Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**6 points**)
