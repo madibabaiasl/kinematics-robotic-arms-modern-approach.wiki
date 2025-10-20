@@ -589,7 +589,20 @@ As shown in the video below, this robot has three **rotational** degrees of free
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/17dd97cc-f986-47eb-b991-dc9e8829c72d
 
-From the [robot’s technical specs](https://www.kuka.com/-/media/kuka-downloads/imported/6b77eecacfe542d3b736af377562ecaa/pf0056_kr_5_scara_en.pdf), we can calculate $`\ell_1 = 325`$ mm, $`\ell_2 = 225`$ mm, and $`\ell_0 = 46`$ mm. Now following the steps to calculate the forward kinematics of this robot using screw theory, we can write the matrix M and the screw axes as:
+From the [robot’s technical specs](https://www.kuka.com/-/media/kuka-downloads/imported/6b77eecacfe542d3b736af377562ecaa/pf0056_kr_5_scara_en.pdf), we can calculate $`\ell_1 = 325`$ mm, $`\ell_2 = 225`$ mm, and $`\ell_0 = 46`$ mm. Now following the steps to calculate the forward kinematics of this robot using screw theory, we can write the matrix M and the screw axes as (**first try it yourself**):
+
+$`M = `$
+
+$`\mathcal{S}_1 = `$
+
+$`\mathcal{S}_2 = `$
+
+$`\mathcal{S}_3 = `$
+
+$`\mathcal{S}_4 = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`M = \begin{pmatrix}
 1 & 0 & 0 & \ell_1 + \ell_2\\
@@ -625,6 +638,8 @@ $`M = \begin{pmatrix}
 \ell_1 + \ell_2\\
 0
 \end{pmatrix}`$
+
+</details>
 
 Note that since one of the joints (3rd joint) is prismatic, the linear part of the screw axis is the unit vector in the direction of the translation which is in the z-axis direction of the base frame.
 
