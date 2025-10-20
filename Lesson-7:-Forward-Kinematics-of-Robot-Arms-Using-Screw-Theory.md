@@ -561,7 +561,7 @@ Watch a simulation of this in the video below:
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d97abd86-24e6-4b3f-aedc-da02ac5b7b02
 
-This example shows that the choice of the base frame is **arbitrary** when calculating the forward kinematics. Similarly, the end-effector frame can also be chosen arbitrarily as long as it follows the right-hand rule. Typically, frames are chosen with their z-axis aligned in the direction of the joint’s positive movement.
+This example shows that the choice of the base frame is **arbitrary** when calculating the forward kinematics. Similarly, the end-effector frame can also be chosen arbitrarily as long as it follows the right-hand rule. **Typically, frames are chosen with their z-axis aligned in the direction of the joint’s positive movement.**
 
 Here, it’s noteworthy that 6-dof robotic arms are commonly referred to as general purpose manipulators, and they are important for robotics and industrial applications since they have a minimum number of joints, allowing the end-effector to move a rigid body in all its degrees of freedom subject to only limits on the robot’s workspace (do you remember from the degrees of freedom lesson that a rigid body in space has 6 degrees of freedom?).
 
