@@ -44,7 +44,7 @@ One function
 
 - gets the $`4 \times 4`$ homogenous transformation matrix T and extract the $`3 \times 3`$ rotation matrix and $`3 \times 1`$  position vector from it (**4 points**).
 
-- gets the $`4 \times 4`$ homogenous transformation matrix T and computes the inverse of it (**4 points**). 
+- gets the $`4 \times 4`$ homogenous transformation matrix T and computes the inverse of it (**4 points**). Note that using the `inv()` function is not allowed. 
 
 - gets a 3-vector and returns its homogenous coordinates (**4 points**).
 
