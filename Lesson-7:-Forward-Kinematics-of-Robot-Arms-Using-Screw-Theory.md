@@ -96,7 +96,7 @@ The first point is on the origin of the base frame, and that’s why its coordin
 
 **Step 5.** Calculate the **screw axis of each joint** expressed in the base frame in the robot’s zero position. 
 
-$`\mathcal{S} = \begin{pmatrix}
+$`\mathcal{S}_1 = \begin{pmatrix}
 \mathcal{S}_{\omega_1}\\
 \mathcal{S}_{v_1}\\
 \end{pmatrix} \text{ where } \mathcal{S}_{\omega_1} = \begin{pmatrix}
