@@ -60,8 +60,6 @@ One function
 
 ## Report Requirements for Homework 5
 
-This was a short homework so it should not take much time to complete. 
-
 - Submit reports individually. 
 - Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
