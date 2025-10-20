@@ -13,7 +13,7 @@
 
 ## Part 1: Python Version of the MATLAB Code for POE Formula for Forward Kinematics
 
-Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Robot Arms Using Screw Theory, and develop the Python version of this code that calculates the position and orientation of the end-effector frame in the base frame using the PoE formula (12.5 points).
+Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Robot Arms Using Screw Theory, and develop the Python version of this code that calculates the position and orientation of the end-effector frame in the base frame using the PoE formula (**points**).
 
 ## Part 2: Pincherx 100 Robot Arm's Forward Kinematics Using Screw Theory 
 
