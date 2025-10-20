@@ -334,7 +334,12 @@ You can see the simulation of the positive direction of the rotation for each jo
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/d26e74fc-9d4d-4042-be7b-8076718b10f2
 
-Note that $`W_1`$ is the distance between the anti-parallel axes of joints 1 and 5. Now it’s time to calculate M, which is the position and orientation of the tool frame relative to the base frame in the robot’s zero position:
+Note that $`W_1`$ is the distance between the anti-parallel axes of joints 1 and 5. Now it’s time to calculate M, which is the position and orientation of the tool frame relative to the base frame in the robot’s zero position (**try yourself first**):
+
+$`M = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`M = \begin{pmatrix}
 1 & 0 & 0 & -L_1 - L_2\\
@@ -342,6 +347,8 @@ $`M = \begin{pmatrix}
 0 & 1 & 0 & H_1 - H_2\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 The next step is to calculate the coordinates of **3D arbitrary points** on the joint axes at zero configuration with respect to the coordinates of the fixed base frame:
 
