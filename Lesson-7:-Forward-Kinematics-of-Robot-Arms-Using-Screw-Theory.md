@@ -643,7 +643,12 @@ $`M = \begin{pmatrix}
 
 Note that since one of the joints (3rd joint) is prismatic, the linear part of the screw axis is the unit vector in the direction of the translation which is in the z-axis direction of the base frame.
 
-For educational purposes and using our MATLAB code, the configuration of the end-effector relative to the base frame for the set of joint variables $`q = (0,\frac{\pi}{2}, 10 \, mm, -\frac{\pi}{2})`$ can be found as:
+For educational purposes and using our MATLAB code, the configuration of the end-effector relative to the base frame for the set of joint variables $`q = (0,\frac{\pi}{2}, 10 \, mm, -\frac{\pi}{2})`$ can be found as (**try it yourself first**):
+
+$`T = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`T = \begin{pmatrix}
 -1 & 0 & 0 & 325\\
@@ -651,6 +656,8 @@ $`T = \begin{pmatrix}
 0 & 0 & -1 & 56\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 This configuration can be visualized as the following figure:
 
