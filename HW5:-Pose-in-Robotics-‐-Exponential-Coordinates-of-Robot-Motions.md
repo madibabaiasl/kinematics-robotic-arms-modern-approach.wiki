@@ -14,7 +14,7 @@ $`T =
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**16 points**), the rotation angle $`\theta \in [0,2\pi)`$ (**16 points**), the pitch h (**16 points**), and a point a on the screw axis (**16 points**). Draw the screw axis (**16 points**).  
+find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**13 points**), the rotation angle $`\theta \in [0,2\pi)`$ (**13 points**), the pitch h (**13 points**), and a point a on the screw axis (**15 points**). Draw the screw axis (**16 points**). Explain the physical interpretation of this (**10 points**).   
 
 ## Report Requirements for Homework 5
 
