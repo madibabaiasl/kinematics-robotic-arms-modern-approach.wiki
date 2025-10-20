@@ -1,6 +1,7 @@
 ## Objective of HW 5
 
-To practice representing and computing robot motions using exponential coordinates.
+- To practice representing and computing robot motions using exponential coordinates.
+- Writing the Python Code for All the Math from Lesson 3 up to Lesson 6. **Note: Make sure to save an keep this software! You will need them for the projects.** 
 
 ## Practice Question
 
