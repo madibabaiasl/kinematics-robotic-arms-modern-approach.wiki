@@ -20,46 +20,43 @@ $`T =
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
-find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**13 points**), the rotation angle $`\theta \in [0,2\pi)`$ (**13 points**), the pitch h (**13 points**), and a point a on the screw axis (**15 points**). Draw the screw axis (**16 points**). Explain the physical interpretation of this (**10 points**).   
+find the screw axis $`\mathcal{S} = ({\mathcal{S}}_{\omega},\mathcal{S}_v)`$ (**4 points**), the rotation angle $`\theta \in [0,2\pi)`$ (**4 points**), the pitch h (**4 points**), and a point a on the screw axis (**4 points**). Draw the screw axis (**4 points**). Explain the physical interpretation of this (**4 points**).   
 
 ## Part 2: Python Code for All the Math from Lesson 3 up to Lesson 6
 
-Based on the lessons that we have learned starting from Lesson 3: Orientation in Robotics (Rotation Matrices) to Lesson 6: Pose in Robotics (Exponential Coordinates of Robot Motions), develop functions in Python that can calculate the following. **Important note: make sure to include the hand-written procedure on how to get that function in your report as well. For example for the first one, I would include this in my report: the inverse of a rotation matrix is equal to its transpose: $`R^{-1} = R^T`$**  One function
+Based on the lessons that we have learned starting from Lesson 3: Orientation in Robotics (Rotation Matrices) to Lesson 6: Pose in Robotics (Exponential Coordinates of Robot Motions), develop functions in Python that can calculate the following. **Important note: make sure to include the hand-written procedure on how to get that function in your report as well. Reports with only the code will get half credit. For example for the first one, I would include this in my report: the inverse of a rotation matrix is equal to its transpose: $`R^{-1} = R^T`$** 
 
-- gets the rotation matrix R and returns its inverse (6 points). 
+One function
 
-- gets a 3-vector $`\hat{\omega}`$ and gives back the $`3 \times 3`$ skew-symmetric matrix representation of it (7 points). 
+- gets the rotation matrix R and returns its inverse (**4 points**). 
 
-- gets the angle $`\theta`$ and the unit axis of rotation $`\hat{\omega}`$ and returns the rotation matrix representing the rotation about $`\hat{\omega}`$ by $`\theta`$. This function should be able to handle the special cases of rotation operators about $`\hat{x}`$, $`\hat{y}`$, and $`\hat{z}`$. Use Rodrigues' formula to write this function (7 points). 
+- gets a 3-vector $`\hat{\omega}`$ and gives back the $`3 \times 3`$ skew-symmetric matrix representation of it (**4 points**). 
 
-- gets the $`3 \times 3`$ skew-symmetric matrix representation of $`\hat{\omega}`$ and returns the 3-verctor $`\hat{\omega}`$ (7 points). 
+- gets the angle $`\theta`$ and the unit axis of rotation $`\hat{\omega}`$ and returns the rotation matrix representing the rotation about $`\hat{\omega}`$ by $`\theta`$. This function should be able to handle the special cases of rotation operators about $`\hat{x}`$, $`\hat{y}`$, and $`\hat{z}`$. Use Rodrigues' formula to write this function (**4 points**). 
 
-- gest the 3-vector exponential coordinates for rotation $`\hat{\omega}\theta`$ and extracts the rotation axis $`\hat{\omega}`$ and the rotation amount $`\theta`$ (7 points).
+- gets the $`3 \times 3`$ skew-symmetric matrix representation of $`\hat{\omega}`$ and returns the 3-verctor $`\hat{\omega}`$ (**4 points**). 
 
-- gets a $`3 \times 3`$ rotation matrix R and finds the axis $`\hat{\omega}`$, and angle $`\theta`$ representation of it (7 points). 
+- gest the 3-vector exponential coordinates for rotation $`\hat{\omega}\theta`$ and extracts the rotation axis $`\hat{\omega}`$ and the rotation amount $`\theta`$ (**4 points**).
 
-- gets the rotation matrix $`R \in SO(3)`$ and a position vector $`p \in \mathbb{R}^3`$ and returns the $`4 \times 4`$ homogenous matrix T coressponding to them (7 points). 
+- gets a $`3 \times 3`$ rotation matrix R and finds the axis $`\hat{\omega}`$, and angle $`\theta`$ representation of it (**4 points**). 
 
-- gets the $`4 \times 4`$ homogenous transformation matrix T and extract the $`3 \times 3`$ rotation matrix and $`3 \times 1`$  position vector from it (7 points).
+- gets the rotation matrix $`R \in SO(3)`$ and a position vector $`p \in \mathbb{R}^3`$ and returns the $`4 \times 4`$ homogenous matrix T coressponding to them (**4 points**). 
 
-- gets the $`4 \times 4`$ homogenous transformation matrix T and computes the inverse of it (7 points). 
+- gets the $`4 \times 4`$ homogenous transformation matrix T and extract the $`3 \times 3`$ rotation matrix and $`3 \times 1`$  position vector from it (**4 points**).
 
-- gets a 3-vector and returns its homogenous coordinates (6 points).
+- gets the $`4 \times 4`$ homogenous transformation matrix T and computes the inverse of it (**4 points**). 
 
-- gets the $`4 \times 4`$ homogenous transformation matrix T and computes its $`6 \times 6`$ adjoint representation $`[Ad_{T}]`$ (7 points). 
+- gets a 3-vector and returns its homogenous coordinates (**4 points**).
 
-- gets the 6-vector exponential coordinates of motion $`\mathcal{S}q`$ and extracts the normalized screw axis $`\mathcal{S}`$ and the distance traveled along the screw q (7 points). 
+- gets the $`4 \times 4`$ homogenous transformation matrix T and computes its $`6 \times 6`$ adjoint representation $`[Ad_{T}]`$ (**4 points**). 
 
-- gets the 6-vector screw axis and computes the matrix representation of it (6 points). 
+- gets the 6-vector exponential coordinates of motion $`\mathcal{S}q`$ and extracts the normalized screw axis $`\mathcal{S}`$ and the distance traveled along the screw q (**4 points**). 
 
-- gets the screw axis $`\mathcal{S}`$ and q and calculates the corresponding homogenous transformation matrix $`T \in SE(3)`$ (6 points). 
+- gets the 6-vector screw axis and computes the matrix representation of it (**4 points**). 
 
-- gets the $`4 \times 4`$ homogenous transformation matrix and computes the screw axis and q (6 points). 
+- gets the screw axis $`\mathcal{S}`$ and q and calculates the corresponding homogenous transformation matrix $`T \in SE(3)`$ (**4 points**). 
 
-
-
-
-
+- gets the $`4 \times 4`$ homogenous transformation matrix and computes the screw axis and q (**4 points**). 
 
 ## Report Requirements for Homework 5
 
@@ -68,7 +65,7 @@ This was a short homework so it should not take much time to complete.
 - Submit reports individually. 
 - Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
-- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**10 points**)
+- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**6 points**)
 - References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
 
 Note: This activity is eligible for "best report" points in our reward system.
