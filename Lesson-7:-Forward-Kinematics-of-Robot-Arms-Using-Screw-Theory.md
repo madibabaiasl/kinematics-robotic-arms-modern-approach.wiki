@@ -352,6 +352,16 @@ $`M = \begin{pmatrix}
 
 The next step is to calculate the coordinates of **3D arbitrary points** on the joint axes at zero configuration with respect to the coordinates of the fixed base frame:
 
+$`a_1 = \\
+a_2 = \\
+a_3 = \\
+a_4 = \\
+a_5 = \\
+a_6 = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`a_1 = \begin{pmatrix}
 0\\
 0\\
@@ -379,6 +389,8 @@ H_1
 0\\
 H_1 - H_2
 \end{pmatrix}`$
+
+</details>
 
 Note that these points can easily be found on the screw axes using simple geometry. Next, we will calculate the screw axis of each joint expressed in the **base frame** in the **robot’s zero position**. First, we calculate the rotation parts of the screw axes:
 
