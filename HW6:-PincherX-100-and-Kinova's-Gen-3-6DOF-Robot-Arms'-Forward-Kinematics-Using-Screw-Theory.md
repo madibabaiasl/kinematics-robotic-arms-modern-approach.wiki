@@ -31,7 +31,7 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 
 - Choose another set of angles (pay attention to the **joint limits** of the robot) and verify that your calculation is the same as the physical position and orientation of the robot (**points**). 
 
-## Part 1. Forward Kinematics of Kinova's Gen 3 6DOF Robot Arm Using Screw Theory
+## Part 3: Forward Kinematics of Kinova's Gen 3 6DOF Robot Arm Using Screw Theory
 
 **Step 1.** Open up RoboDK, go to file, and then choose open online library.
 
@@ -51,9 +51,9 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 </p>
 </figure>
 
-**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory (40 points). 
+**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory (**points**). 
 
-**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you (30 points). 
+**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you (**points**). 
 
 **Notes:** 
 
@@ -62,21 +62,16 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 
 https://www.kinovarobotics.com/product/gen3-robots
 
-## Part 2 (required for only graduate students). Screw Theory in Robotics in the Literature 
+## Part 4 (required for only graduate students): Screw Theory in Robotics in the Literature 
 
-Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (30 points). 
+Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (**points**). 
 
+## Report Requirements for Homework 6
 
-## Guidelines for Lab 9 report
+- Submit reports individually. 
+- Title, Name (**points**)
+- Meeting the requirements of each part or question above that has points in front of it. 
+- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**points**)
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus (**points**).
 
-- Submit one report per person (disclose all your collaborators, including the AI ones) through Canvas. **It will be graded based on the above rubric. Please see above for points for each part.** For every part, photo and/or video proofs are required. 
-- Reports are due **one week after the class** that they completed. You can submit the report one week later than the due date for half credit.
-
-Pat yourself on the back for completing Lab 9! You've done a fantastic job. 
-
-## Submission
-
-- Submit your answers via Canvas in a PDF format. 
-- The PDF should contain the math, descriptive photos, and explanations and will be graded based on the above rubric.
-
-Good luck
+Note: This activity is eligible for "best report" points in our reward system.
