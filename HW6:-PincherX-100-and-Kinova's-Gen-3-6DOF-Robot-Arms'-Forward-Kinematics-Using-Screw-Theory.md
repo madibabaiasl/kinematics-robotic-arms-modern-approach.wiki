@@ -14,23 +14,23 @@
 
 ## Part 1: Python Version of the MATLAB Code for POE Formula for Forward Kinematics
 
-Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Robot Arms Using Screw Theory, and develop the Python version of this code that calculates the position and orientation of the end-effector frame in the base frame using the PoE formula (**7 points UG, 6 points G**).
+Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Robot Arms Using Screw Theory, and develop the Python version of this code that calculates the position and orientation of the end-effector frame in the base frame using the PoE formula (**8 points UG, 7 points G**).
 
 ## Part 2: Pincherx 100 Robot Arm's Forward Kinematics Using Screw Theory 
 
-- Run the robot in simulation, put the robot in **zero** configuration, and hide the robot arm and all other frames **but** the base frame and the end-effector frame (you may also leave other links in case you need to use rotation axes later to compute the screw axis) from the left-hand side of the RViz (**7 points UG, 6 points G**).
+- Run the robot in simulation, put the robot in **zero** configuration, and hide the robot arm and all other frames **but** the base frame and the end-effector frame (you may also leave other links in case you need to use rotation axes later to compute the screw axis) from the left-hand side of the RViz (**8 points UG, 7 points G**).
 
-- Find M which is the pose of the end-effector of the robot w.r.t the base frame in the robot's **zero** configuration. Use the robot's technical drawing for the measurements or simply measure the link lengths etc. using a ruler/measurement tape (**7 points UG, 6 points G**).
+- Find M which is the pose of the end-effector of the robot w.r.t the base frame in the robot's **zero** configuration. Use the robot's technical drawing for the measurements or simply measure the link lengths etc. using a ruler/measurement tape (**8 points UG, 7 points G**).
 
-- Determine, draw, and calculate all the screw axes (the direction of the screw axis should be in the positive movement of the joint based on the RHR) (**7 points UG, 6 points G**).
+- Determine, draw, and calculate all the screw axes (the direction of the screw axis should be in the positive movement of the joint based on the RHR) (**8 points UG, 7 points G**).
 
-- Now use the Product of Exponentials (PoE) formula to find the pose of the end-effector with respect to the base frame. You do not need to do the matrix multiplication (**7 points UG, 6 points G**). 
+- Now use the Product of Exponentials (PoE) formula to find the pose of the end-effector with respect to the base frame. You do not need to do the matrix multiplication (**8 points UG, 7 points G**). 
 
--  Use the code that you wrote in part 1 and find the transformation matrix representing the pose of the end-effector in the base frame for $`\theta_1 = 0^{0}, \theta_2 = 0^{0}, \theta_3 = -90^{0}, \theta_4 = 90^{0}`$ (**7 points UG, 6 points G**). 
+-  Use the code that you wrote in part 1 and find the transformation matrix representing the pose of the end-effector in the base frame for $`\theta_1 = 0^{0}, \theta_2 = 0^{0}, \theta_3 = -90^{0}, \theta_4 = 90^{0}`$ (**8 points UG, 7 points G**). 
 
-- Now, attach the physical robot, first go to the home pose, and from there put the robot in the above pose (meaning you should set the joint values to the above given values). **Physically** show that the transformation matrix that you calculated above is the **same** as the physical robot's end effector's position and orientation (**7 points UG, 6 points G**).   
+- Now, attach the physical robot, first go to the home pose, and from there put the robot in the above pose (meaning you should set the joint values to the above given values). **Physically** show that the transformation matrix that you calculated above is the **same** as the physical robot's end effector's position and orientation (**8 points UG, 7 points G**).   
 
-- Choose another set of angles (pay attention to the **joint limits** of the robot) and verify that your calculation is the same as the physical position and orientation of the robot (**7 points UG, 6 points G**). 
+- Choose another set of angles (pay attention to the **joint limits** of the robot) and verify that your calculation is the same as the physical position and orientation of the robot (**8 points UG, 7 points G**). 
 
 ## Part 3: Forward Kinematics of Kinova's Gen 3 6DOF Robot Arm Using Screw Theory
 
@@ -52,9 +52,9 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 </p>
 </figure>
 
-**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory (**7 points UG, 6 points G**). 
+**Step 4.** Follow the steps in the lesson to find the forward kinematics of this robot using screw theory (**8 points UG, 7 points G**). 
 
-**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you (**7 points UG, 6 points G**). 
+**Step 5.** Choose a set of joint angles, calculate the transformation matrix representing the pose of the end-effector w.r.t the base frame for those angles (you can use the Python code from the lab or MATLAB code from the lesson), then set these joint angles in the RoboDK and verify that your calculation is the same as what RoboDK is showing you (**8 points UG, 7 points G**). 
 
 **Notes:** 
 
@@ -65,11 +65,11 @@ https://www.kinovarobotics.com/product/gen3-robots
 
 ## Part 4 (required for only graduate students): Screw Theory in Robotics in the Literature 
 
-Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (**6 points G**). 
+Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (**7 points G**). 
 
 ## Part 5: Open-ended Question
 
-Using only what you’ve learned about forward kinematics, propose one creative or entrepreneurial application where this knowledge could be useful (like for simulation, design, validation, education, planning, etc). Describe your idea in a few sentences and explain how forward kinematics plays a role in it (**7 points UG, 6 points G**).
+Using only what you’ve learned about forward kinematics, propose one creative or entrepreneurial application where this knowledge could be useful (like for simulation, design, validation, education, planning, etc). Describe your idea in a few sentences and explain how forward kinematics plays a role in it (**8 points UG, 7 points G**).
 
 ## Report Requirements for Homework 6
 
