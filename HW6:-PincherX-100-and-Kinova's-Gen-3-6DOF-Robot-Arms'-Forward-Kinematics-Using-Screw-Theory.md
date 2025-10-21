@@ -66,7 +66,9 @@ https://www.kinovarobotics.com/product/gen3-robots
 
 Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (**points**). 
 
-## Part 5: Using only what you’ve learned about forward kinematics, propose one creative or entrepreneurial application where this knowledge could be useful (like for simulation, design, validation, education, planning, etc). Describe your idea in a few sentences and explain how forward kinematics plays a role in it (**points**).
+## Part 5: Open-ended Question
+
+Using only what you’ve learned about forward kinematics, propose one creative or entrepreneurial application where this knowledge could be useful (like for simulation, design, validation, education, planning, etc). Describe your idea in a few sentences and explain how forward kinematics plays a role in it (**points**).
 
 ## Report Requirements for Homework 6
 
