@@ -1,3 +1,6 @@
+## Video version
+
+
 ## Objectives
 - Working with Python-ROS interface 
 - Doing a simple pick-and-place task
