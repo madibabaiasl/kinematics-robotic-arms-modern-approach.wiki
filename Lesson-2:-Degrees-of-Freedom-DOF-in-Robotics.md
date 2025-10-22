@@ -1,3 +1,7 @@
+## Objectives
+
+
+
 ## Introduction
 
 In robotics, degrees of freedom (DOFs) refer to the number of independent variables or parameters required to uniquely specify the configuration of a robot (answers the question where the robot is?). It essentially describes the ways in which a robot can move. Each degree of freedom represents a single independent motion that the robot can perform.
