@@ -1,4 +1,4 @@
-**IMPORTANT: All the materials are proprietary to Dr. Madi Babaiasl and Saint Louis University. You can use them for educational purposes with proper attribution to the main source.**
+**IMPORTANT: All the materials are proprietary to Dr. Madi Babaiasl and Saint Louis University. You are encouraged to use them for educational purposes with proper attribution to the main source.**
 
 **Note:** Robotics instructors, please reach out to me using your official school email to request access to exam questions, diagnostic tests, quizzes, and other learning resources.
 
