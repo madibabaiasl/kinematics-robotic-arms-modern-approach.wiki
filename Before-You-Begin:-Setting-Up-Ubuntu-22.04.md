@@ -1,6 +1,6 @@
 ## Important Note Before You Begin
 
-* Make sure to back up any important files before proceeding.
+* Before you begin, take a moment to review the risks and follow the steps closely.
 * It is **your responsibility** to understand the risks and follow the steps carefully.
 * If you're not comfortable doing this on your own, I strongly recommend asking someone with experience to help you (like SLU's ITS). Don’t attempt it unless you're confident in what you’re doing.
 
