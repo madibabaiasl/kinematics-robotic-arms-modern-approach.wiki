@@ -85,7 +85,7 @@ After completing this activity, **each** student should write and submit a short
 - **Introduction**: Briefly explain the purpose of the activity (15 points).
 - **Materials and Setup**: Make sure to include photos of your setup (20 points).  
 - **Answers to Embedded Questions**: Make sure to include photos/diagrams when needed. There are **6** embedded questions that need to be answered (5 points each/30 points total). 
-- **Reflection**: A short reflection on any interesting observations, surprises, or difficulties (20 points).  
+- **Reflection**: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (20 points).  
 - **References**: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI tools according to the allowed instances in the Syllabus. Also, 100% AI-generated content is not allowed (10 points).
 
 **Note: This activity is eligible for "best report" points in our reward system.**
