@@ -4,7 +4,7 @@
 - Apply Grübler’s formula to determine the total DOFs in both planar and spatial robotic mechanisms.
 - Connect theoretical kinematic principles to real-world robotic systems such as four-bar linkages, Stewart platforms, and Delta robots.
 
-## Learning Outcome
+## Learning Outcomes
 After this lesson, you should be able to:
 
 - Explain the relationship between configuration, motion constraints, and degrees of freedom in robotic systems.
