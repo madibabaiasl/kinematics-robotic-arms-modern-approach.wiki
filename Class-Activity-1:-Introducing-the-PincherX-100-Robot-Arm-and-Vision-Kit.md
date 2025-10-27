@@ -7,10 +7,6 @@ By the end, you will be able to set up and safely operate the PincherX 100 robot
 ## Video version
 https://youtu.be/8Q3oiBn_P7U
 
-## Objectives
-- Become familiar with the PincherX 100 robot arm and the vision kit
-- Identify the robot's links, joints, actuators, and sensors
-
 ## PincherX 100 robot arm and the vision kit
 
 For most of the projects in this class, we will use the serial robot arm, the PincherX 100, from Trossen Robotics with the vision kit for vision-based control. This robot arm is controlled by Robot Operating System (ROS), and we will use <a href="https://docs.ros.org/en/humble/index.html">ROS2 Humble</a>, which is the eighth release of ROS, and it is a long-term support (LTS) release, meaning that it will be updated and the bugs will be fixed until May 2027. We will use <a href="http://wiki.ros.org/rviz">RViz</a> as the visualization tool to visualize the state of the robot, including its position, orientation, and sensor data. Python is the preferred language, and we will use the Python-ROS API, which sits above ROS, so that even if you are not proficient with ROS, you can still control and program the robot arm. 
