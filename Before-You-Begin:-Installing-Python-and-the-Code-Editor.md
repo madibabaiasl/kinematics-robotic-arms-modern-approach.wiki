@@ -1,3 +1,9 @@
+## Overarching Objective
+We will set up a complete Python development environment by installing Python and Visual Studio Code on Ubuntu, so we can write, test, and organize code for robotics programming.
+
+## Learning Outcome
+By the end of this lesson, you will have Python and VS Code properly installed, configured, and tested, and you will be able to create and run Python programs within a professional coding environment.
+
 ## Installing Python and the Code Editor
 
 By now, you should have [installed Ubuntu 22.04](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Before-You-Begin:-Setting-Up-Ubuntu-22.04) on your computers.
