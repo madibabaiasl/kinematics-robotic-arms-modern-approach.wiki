@@ -1,4 +1,4 @@
-## Important Note Before You Begin
+## Important Notes Before You Begin
 
 * Make sure to back up any important files before proceeding.
 * Before you begin, take a moment to review the risks and follow the steps closely.
