@@ -1,3 +1,19 @@
+## Overarching Objective
+Enable you to model, analyze, and manipulate rigid-body orientation using rotation matrices, justifying the properties of SO(3) and correctly applying frame changes and rotations to solve practical orientation problems in robotics.
+
+## Learning Outcomes
+- Differentiate between a free vector and a (coordinate) vector, explaining dependence on frame and length scale, and represent a point as a vector in a chosen frame.
+- Apply the right-hand rule and identify right-handed frames; explain how this implies $`det R = 1`$ for valid rotation matrices.
+- Construct a rotation matrix $`R_{sb}`$ from known axis directions (dot products of body axes with space axes) for a given frame pair.
+- Verify that a matrix is a rotation matrix by checking the six constraints $`R^T R = I`$ (unit-norm + orthogonality of columns) and confirming $`det R = 1`$. 
+- Explain and use core SO(3) properties: closure, associativity, identity, inverse, and show that $`R^{-1} = R^T`$ and that rotations preserve vector norms.
+- Compute and compose rotations about $`\hat{x}`$, $`\hat{y}`$, $`\hat{z}`$ using the standard operators $`Rot(\hat{x},\theta)`$, $`Rot(\hat{y},\theta)`$, and $`Rot(\hat{z},\theta)`$; analyze order effects (non-commutativity in 3D). 
+- Recognize the special case SO(2) and demonstrate why planar rotations commute, contrasting with SO(3).
+- Change reference frames correctly using rotation matrices as operators (with subscript cancellation) for both vectors $`p_s = R_{sb} p_b`$ and frames $`R_{sc} = R_{sb} R_{bc}`$.
+- Distinguish between using R to change frames vs. to rotate a vector/frame within the same frame, and predict the effect of pre- vs. post-multiplication.
+
+## Introduction
+
 As we talked in the previous lesson, the configuration of the robot answers the question: where is the robot? This concept is tightly connected to the robot's position and orientation (pose). In order to know the robot's pose, we need to know the position and orientation of the robot's body frame {b} w.r.t some base (space) frame {s}:
 
 <figure>
