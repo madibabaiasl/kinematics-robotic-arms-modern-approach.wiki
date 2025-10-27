@@ -4,6 +4,12 @@
 * Before you begin, take a moment to review the risks and follow the steps closely.
 * If you’re unsure at any point, getting support from someone experienced, such as SLU’s ITS, can be helpful. Move forward once you’re comfortable.
 
+## Lesson's Overarching Objective
+We will set up a Linux environment for robotics work by installing Ubuntu 22.04 and learning how to use its terminal and tools.
+
+## Learning Outcome
+By the end of this lesson, you will have a fully functional Ubuntu 22.04 system and be able to navigate it confidently, manage software updates, and troubleshoot common installation issues.
+
 ## Installing Ubuntu 22.04 
 
 **Video Tutorial:** https://youtu.be/C51S9C1KO1Q
