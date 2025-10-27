@@ -1,7 +1,7 @@
 ## Overarching Objective
 We will get hands-on with the PincherX 100 robot arm and vision kit, learning how to assemble, connect, and identify the robot’s mechanical and electronic components so that we can prepare it for ROS2-based control.
 
-# Learning Outcome
+## Learning Outcome
 By the end, you will be able to set up and safely operate the PincherX 100 robot arm and vision kit, identify its links, joints, actuators, and sensors, and explain how its hardware communicates and integrates within a ROS2 environment.
 
 ## Video version
