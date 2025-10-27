@@ -1,10 +1,11 @@
+## Overarching Objective
+We will install and configure the ROS2 Humble interface and the Python-ROS API to control the PincherX 100 robot arm. Then, we will run the robot in both simulation and on real hardware to understand how ROS2 connects virtual models and physical motion.
+
+## Learning Outcome
+By the end, you will be able to install and verify the ROS2 Humble interface, run the PincherX 100 robot in RViz simulation, and operate the physical robot through ROS2 packages, topics, and services, confidently switching between virtual and real-world control.
+
 ## Video version
-
 https://youtu.be/nLcbdBVqKpA
-
-## Objectives
-- Installing ROS Interface 
-- Running the robot in both simulation and reality
 
 ## ROS2 Humble Interface Installation
 
