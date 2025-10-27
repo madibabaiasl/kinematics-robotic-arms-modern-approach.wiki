@@ -1,6 +1,10 @@
-## Video Version
+## Overarching Objective
+We will build an intuitive and mathematical understanding of configuration and degrees of freedom (DOF), how joints constrain motion, and how to use Grübler’s formula to analyze planar and spatial mechanisms.
 
-## Objectives
+## Learning Outcome
+By the end, you will explain a robot’s configuration and DOFs, classify common joint types by the freedoms they allow, and correctly apply Grübler’s formula to compute DOFs for mechanisms such as planar arms, four-bar linkages, Stewart platforms, Delta robots, etc.
+
+## Video Version
 
 ## Introduction
 
