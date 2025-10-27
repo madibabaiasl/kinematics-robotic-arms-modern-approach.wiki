@@ -1,3 +1,9 @@
+## Overarching Objective
+We will see an introduction on what robots are, how they sense, plan, and act, and how their mechanical, electrical, and computational components come together to create intelligent systems. We will also consider the broader context of robotics: its history, classifications, job opportunities, and ethical implications.
+
+## Learning Outcome
+By the end, you will understand the fundamental building blocks of robots, including sensors, actuators, links, and joints, and how they work together in different robot types. You will also be able to discuss the societal and ethical dimensions of robotics, recognizing how technical innovation intersects with responsibility and human values.
+
 ## Video Version of the Lesson
 
 https://youtu.be/4exT9R0lKLE
