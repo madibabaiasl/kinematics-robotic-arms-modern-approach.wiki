@@ -153,7 +153,7 @@ if __name__ == '__main__':
 - **Title, Name** (5 points)
 - **Introduction:** Briefly explain the aim of the activity (5 points)
 - **Materials and Methods**: make sure to include photos (15 points)
-- **Results:** make sure to include photos/videos (35 points).
+- **Results:** make sure to include photos and videos (35 points).
 - **Answers to Embedded Questions** (5 points/question, 25 points total)
 - **Reflection:** A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (10 points).
 - **References:** Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
