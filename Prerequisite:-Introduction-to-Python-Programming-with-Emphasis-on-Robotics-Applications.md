@@ -1,3 +1,9 @@
+## Overarching Objective
+We will refresh and extend your Python fluency for robotics, covering core syntax, data structures, control flow, functions, classes, file I/O, modules/pip, exceptions, NumPy, and quick prototyping, so we can write clear, testable code for ROS2 tasks.
+
+## Learning Outcome
+By the end, you will be able to write, run, and debug idiomatic Python that uses core types, control flow, functions, classes, file I/O, exceptions, and NumPy arrays, and you will map these skills to robotics problems (e.g., parsing sensor data, simple kinematics utilities) to produce working snippets.
+
 ## Video Version (complements the text)
 https://youtu.be/hG2uOzL9Vc4
 
