@@ -1,9 +1,10 @@
+## Overarching Objective
+We will use the Python-ROS interface to control the PincherX 100 robot arm through code and perform a simple pick-and-place task, gaining hands-on experience with how Python communicates with ROS2 to command robotic motion.
+
+## Learning Outcome
+By the end, you will be able to write and execute Python scripts that use the ROS-Python API to move the robot’s joints, plan basic Cartesian trajectories, and operate the gripper, demonstrating an understanding of how software commands translate into real robot motion.
+
 ## Video version
-
-
-## Objectives
-- Working with Python-ROS interface 
-- Doing a simple pick-and-place task
 
 Now that we have successfully [installed the ROS interface](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Class-Activity-2:-ROS2-Humble-Interface-Installation-&-Running-the-Robot-in-Simulation-&-Reality) and have interacted with the robot in simulation and reality, it is time to work with the [Python-ROS interface](https://docs.trossenrobotics.com/interbotix_xsarms_docs/python_ros_interface.html) (note that this requires that you have already installed the ROS interface) that sits on top of the ROS interface and you can easily control the robot using a bunch of Python code even if you do not know how to work with ROS.
 
