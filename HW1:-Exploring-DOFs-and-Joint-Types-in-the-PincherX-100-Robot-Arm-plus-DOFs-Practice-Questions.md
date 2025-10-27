@@ -4,10 +4,6 @@ We will apply the concepts of configuration, joint constraints, and Grübler’s
 ## Learning Outcome 
 By the end, you will be able to identify and classify joint types in real robots, calculate their degrees of freedom using Grübler’s formula, and validate these results through practical experiments and code implementations.
 
-Here are some implementations by students in the previous semesters, in case you are interested:
-
-https://youtu.be/RYROSBkbkp8
-
 ## PincherX 100 Robot Arm DOFs and Joint Types
 
 **Equipment:**
