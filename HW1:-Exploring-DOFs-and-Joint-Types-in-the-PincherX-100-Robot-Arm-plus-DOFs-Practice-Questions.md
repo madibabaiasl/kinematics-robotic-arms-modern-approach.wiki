@@ -1,8 +1,3 @@
-## Overarching Objective
-We will apply the concepts of configuration, joint constraints, and Grübler’s formula from the [Degrees of Freedom lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-2:-Degrees-of-Freedom-DOF-in-Robotics) to real and complex robotic mechanisms. Using the PincherX 100 robot arm and examples like Boston Dynamics’ Spot, we will analyze and experimentally verify how theoretical DOF calculations translate to actual robotic motion.
-
-## Learning Outcome 
-By the end, you will be able to identify and classify joint types in real robots, calculate their degrees of freedom using Grübler’s formula, and validate these results through practical experiments and code implementations.
 
 ## PincherX 100 Robot Arm DOFs and Joint Types
 
