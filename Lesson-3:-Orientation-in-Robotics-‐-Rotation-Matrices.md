@@ -1,5 +1,5 @@
 ## Overarching Objective
-Enable you to model, analyze, and manipulate rigid-body orientation using rotation matrices, justifying the properties of SO(3) and correctly applying frame changes and rotations to solve practical orientation problems in robotics.
+This lesson will enable you to model, analyze, and manipulate rigid-body orientation using rotation matrices, justifying the properties of SO(3) and correctly applying frame changes and rotations to solve practical orientation problems in robotics.
 
 ## Learning Outcomes
 - Differentiate between a free vector and a (coordinate) vector, explaining dependence on frame and length scale, and represent a point as a vector in a chosen frame.
