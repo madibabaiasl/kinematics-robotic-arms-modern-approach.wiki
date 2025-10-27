@@ -2,7 +2,7 @@
 We will build a conceptual foundation for understanding the Robot Operating System (ROS2) and its ecosystem, including its communication framework, simulation, and visualization tools, so we can confidently use ROS2 Humble with Python to control and simulate our robot arm.
 
 ## Learning Outcome
-By the end, you will understand what ROS2 is, why it was developed, and how its architecture enables distributed robot control. You will be able to explain the roles of nodes, topics, services, and middleware, and you will use Gazebo, Rviz, and RQT to simulate and visualize robotic systems effectively.
+By the end, you will understand what ROS2 is, why it was developed, and how its architecture enables distributed robot control. You will be able to explain the roles of nodes, topics, services, and middleware, and you will learn about Gazebo, RViz, and RQT that can be used to simulate and visualize robotic systems.
 
 ## Robot Operating System (ROS)
 
