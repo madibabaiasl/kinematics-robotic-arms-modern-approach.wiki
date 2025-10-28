@@ -1,3 +1,19 @@
+## Learning Objectives
+- Apply exponential coordinate representation to determine the orientation of a robotic manipulator.
+- Use Rodrigues’s formula to compute orientation matrices through code and symbolic math.
+- Express robot orientations using ZYX Euler angles and verify them in simulation.
+
+## Learning Outcomes
+After completing this homework, you will be able to:
+- Calculate the orientation of the PincherX 100 tool frame using exponential coordinates.
+- Implement matrix exponentials and skew-symmetric matrices in Python to compute rotation matrices.
+- Determine if a given desired orientation is achievable within the robot’s joint limits.
+- Extract Euler angles from a given rotation matrix and verify their correctness using simulation tools such as RViz and RoboDK.
+- Recognize how different mathematical representations describe the same physical orientation of a robot’s end-effector.
+
+## Why This Matters
+In Lesson 4, you learned how exponential coordinates and Euler angles provide compact and intuitive ways to represent orientation: the “how” of rotational motion. This homework brings that theory into practice by applying those tools to a real robot, the PincherX 100. Using exponential coordinates, you will express the robot’s orientation as a series of rotations about joint axes, just as the robot physically moves. Then, by comparing it to the rotation matrix, you’ll see how different mathematical languages can describe the same orientation. 
+
 ## Objectives of HW 3
 
 - Reiterate the concepts learned regarding the orientation of the robot arm, and show you alternative methods for calculating the orientation of the PincherX 100 robot arm's end effector.
