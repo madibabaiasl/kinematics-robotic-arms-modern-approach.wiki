@@ -1,3 +1,22 @@
+## Learning Objectives
+- Explain what a robot’s pose means in terms of both its location and its facing direction in space.
+- Describe how homogeneous transformation matrices represent pose compactly.
+- Identify how these matrices combine multiple movements and how to reverse them.
+- Distinguish between transformations applied in the world frame and those applied in the robot’s own frame.
+- Interpret the geometric meaning of translations and rotations using everyday robot examples.
+
+## Learning Outcomes
+After completing this lesson, you will be able to:
+- Describe the relationship between a robot’s position and orientation in space using transformation matrices.
+- Calculate how to express one reference frame relative to another.
+- Show how a series of movements (rotations and translations) can be combined into a single transformation.
+- Demonstrate the difference between applying a movement relative to the world and applying it relative to the robot.
+
+## Why This Matters
+Every robot action, like moving an arm, positioning a camera, or navigating a room, depends on knowing where things are and how they’re oriented. Homogeneous transformation matrices provide a single, reliable way to describe and combine those spatial relationships. Mastering this lesson gives you the language of spatial reasoning that underlies all of robotics, from manipulation to autonomous navigation.
+
+## Introduction
+
 Up to this point, we have discussed **orientations in robotics**, and we have become familiarized with different representations to express orientations in robotics. In this lesson, we will start with robot poses, and we will learn about homogeneous transformation matrices which are great tools for expressing **pose** (both **position and orientation**) in a compact matrix form.
 
 In the lesson about the **degrees of freedom of a robot**, we saw that in 3D physical space, we need **six parameters** to explicitly represent the position and orientation of a rigid body (three parameters for the position and three parameters for the orientation).
