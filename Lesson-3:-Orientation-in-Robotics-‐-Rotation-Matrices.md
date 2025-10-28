@@ -916,9 +916,21 @@ Suppose p is a point in space with coordinates relative to the space frame as $`
 
 Now suppose that p is rotated about the fixed-frame x-axis by 30 degrees, then about the fixed-frame y-axis by 135 degrees, and finally about the fixed-frame z-axis by -120 degrees. The rotation matrix that rotated p to the new location can be expressed as (note the order in which the rotations are written): 
 
+$`R = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R = Rot(\hat{z},-120)Rot(\hat{y},135)Rot(\hat{x},30)`$. 
 
+</details>
+
 These rotations can easily be calculated using the rotation operators about the coordinate axes provided above. Then the coordinates of the rotated point can be calculated as:
+
+$`p'_s = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`p'_s = R p_s = \begin{pmatrix}
 0.3536 & 0.5732 & -0.7392\\
@@ -933,6 +945,8 @@ $`p'_s = R p_s = \begin{pmatrix}
 5.4334\\
 -7.1843
 \end{pmatrix}`$
+
+</details>
 
 The rotated point can be visualized as:
 
