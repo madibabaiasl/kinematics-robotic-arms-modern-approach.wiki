@@ -79,7 +79,7 @@ Study the MATLAB code that is given to you in Lesson 7: Forward Kinematics of Ro
 
 https://www.kinovarobotics.com/product/gen3-robots
 
-## Part 4 (required for only graduate students): Screw Theory in Robotics in the Literature 
+## Part 4 (required for only graduate students, extra points for undergrads): Screw Theory in Robotics in the Literature 
 
 Go to Google Scholar and search for robotics problems that are solved using screw theory. List some of those for this part. Do the calculations make sense to you now? Explain (for now, you are only interested in the forward kinematics part) (**7 points G**). 
 
