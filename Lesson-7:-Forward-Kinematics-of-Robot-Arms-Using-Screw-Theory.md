@@ -531,12 +531,19 @@ $`T(\theta) = e^{[\mathcal{S}_1]\theta_1}e^{[\mathcal{S}_2]\theta_2}e^{[\mathcal
 
 As an example for a visual representation of the forward kinematics of this robot, suppose that $`\theta_2 = -\frac{\pi}{2}`$, and $`\theta_5 = \frac{\pi}{2}`$ with all other joint angles to be zero. Also, suppose that $`W_1 = 109`$ mm, $`W_2 = 82`$ mm, $`L_1 = 425`$ mm, $`L_2 = 392`$ mm, $`H_1 = 89`$ mm, and $`H_2 = 95`$ mm. Using the MATLAB function at the end of this lesson, we can find the configuration of the end-effector frame in the base frame as:
 
+$`T_{06} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{06} = \begin{pmatrix}
 0 & 1 & 0 & -0.095\\
 -1 & 0 & 0 & -0.109\\
 0 & 0 & 1 & 0.988\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 The visualization of this configuration is as follows:
 
