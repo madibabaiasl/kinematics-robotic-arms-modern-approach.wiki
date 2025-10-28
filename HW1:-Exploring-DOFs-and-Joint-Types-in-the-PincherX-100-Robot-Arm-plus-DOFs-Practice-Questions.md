@@ -1,3 +1,16 @@
+## Learning Objectives
+- Identify and classify the joint types in the PincherX 100 robot arm.
+- Apply Grübler’s formula to compute the robot’s total degrees of freedom (DOFs).
+- Experimentally verify the calculated DOFs through Python-ROS control in both simulation and the physical robot.
+- Extend the analysis to complex systems such as Boston Dynamics’ Spot and its robotic arm.
+
+## Learning Outcomes 
+After completing this homework, you will be able to:
+- Describe how different joint types constrain a robot’s motion.
+- Demonstrate an understanding of how theoretical DOF calculations translate into real robot movement.
+
+## Why This Matters
+This assignment puts the degrees of freedom (DOF) theory from Lesson 2 into motion. By identifying the PincherX 100’s joints and applying Grübler’s formula, you will connect mathematics to real robotic behavior, seeing how each joint adds or limits motion. Extending the same logic to Spot’s legs and arm shows how the same DOF principles govern both manipulators and walking robots. 
 
 ## PincherX 100 Robot Arm DOFs and Joint Types
 
