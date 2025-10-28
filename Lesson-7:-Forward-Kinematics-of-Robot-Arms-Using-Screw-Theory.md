@@ -1,3 +1,24 @@
+## Learning Objectives
+- Describe forward kinematics as the process of turning joint settings into an end-effector position and orientation.
+- Explain the Product of Exponentials approach in plain language and how it differs from frame-by-frame methods like Denavit–Hartenberg.
+- Identify the only frames you truly need: a fixed base frame and an end-effector frame in a chosen zero pose.
+- Determine each joint’s screw axis using a direction and a point on that axis, for both revolute joints and prismatic joints.
+- Assemble the full forward-kinematics description by “stacking” joint motions in the correct order.
+- Explain why different choices of base or tool frames can describe the same physical configuration when conventions are used consistently.
+
+## Learning Outcomes
+By the end of the lesson, you can:
+- Produce the position and orientation of a simple three-link planar arm from its joint angles using the screw-based recipe.
+- Build the zero-pose description of a robot and list the screw axes for all joints in the base frame.
+- Write a clear, step-by-step narrative of how joint motions compose to give the final pose, without relying on frame assignments for every link.
+- Compare two different choices of base or tool frames and justify why they describe the same physical pose.
+- Apply the same workflow to a six-axis industrial arm and a robot with a sliding joint, noting what changes and what stays the same.
+
+## Why This Matters
+This approach replaces tedious frame bookkeeping with a simple story: pick a home pose, list the joint axes, and combine their motions. It treats revolute and prismatic joints the same way, scales to complex robots, and keeps your reasoning clear when models get messy. Learn this once and you will move faster in everything that follows like velocity analysis, Jacobians, etc.
+
+## Introduction
+
 Can you recall a time when you were frustrated when attempting to compute the forward kinematics for robotic systems? Did you find it frustrating to assign coordinate frames to each link when robots become more sophisticated? 
 
 <figure>
