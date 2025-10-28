@@ -1,8 +1,22 @@
-## Overarching Objective
-We will get hands-on with the PincherX 100 robot arm and vision kit, learning how to assemble, connect, and identify the robot’s mechanical and electronic components so that we can prepare it for ROS2-based control.
+## Learning Objectives
+- Identify the key hardware components of the PincherX 100 robot arm and the Vision Kit, including their roles in sensing, actuation, and communication.
+- Understand how the robot interfaces with the ROS2 Humble framework and Python-ROS API for control and programming.
+- Explain the mechanical structure of the PincherX 100 (its links, joints, and actuators) in terms of kinematic design.
+- Recognize how smart servos, encoders, and depth cameras contribute to feedback and control in robotic systems.
+- Develop practical familiarity with hardware assembly, safe operation, and setup procedures for ROS-based robot control.
 
-## Learning Outcome
-By the end, you will be able to set up and safely operate the PincherX 100 robot arm and vision kit, identify its links, joints, actuators, and sensors, and explain how its hardware communicates and integrates within a ROS2 environment.
+## Learning Outcomes
+By the end of this lesson, you will be able to:
+- Assemble, mount, and power up the PincherX 100 robot arm and its vision kit safely and correctly.
+- Use the robot’s joint limits to define safe operating conditions and avoid hardware damage.
+- Annotate and label the robot’s links and joints, demonstrating understanding of its serial manipulator structure.
+- Distinguish between proprioceptive (encoder) and exteroceptive (camera) sensors in the system and explain their functions.
+- Describe how USB-to-TTL/RS-485 communication enables control of Dynamixel servos from a computer.
+- Analyze how a depth camera compensates for the limitations of monocular vision using stereo imaging.
+- Produce a well-structured technical report that includes setup documentation, annotated photos, and thoughtful reflection on the assembly and operation process.
+
+## Why This Matters
+This activity bridges theory and practice: it transforms abstract concepts from Lesson 1 (sensors, actuators, and kinematics) into a tangible, hands-on understanding. By setting up and examining the PincherX 100, you move from knowing about robots to interacting with them. This foundation is essential before diving into ROS2 programming and motion control, because understanding how data and power move through a real robot makes future software design both safer and smarter.
 
 ## Video version
 https://youtu.be/8Q3oiBn_P7U
