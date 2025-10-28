@@ -11,7 +11,6 @@
 
 ## Learning Outcomes
 By the end of this lesson, you will be able to:
-
 - Successfully install Ubuntu 22.04, verify updates, and operate basic Terminal commands.
 - Explain why Linux is preferred for ROS 2 and robotics research.
 - Demonstrate confidence using the command line for software installation and system management.
