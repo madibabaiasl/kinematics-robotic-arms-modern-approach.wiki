@@ -23,7 +23,7 @@ This assignment puts the degrees of freedom (DOF) theory from Lesson 2 into moti
 
 **Step 2.** Using Grübler’s formula that we learned in lesson 2, calculate the total DOFs of the PincherX 100 Robot Arm (do not take into account the opening and closing of the end-effector). Note that a joint connects two links and traditionally ground is considered a link (because the first joint connects the ground to the first link of the robot) (**15 points**). 
 
-**Step 3.** Using the joint control code we had in one of the class activities, experimentally show that the robot actually has that number of DOFs. Write the code and first show it in simulation and then try it on the robot arm. Submit a video for this part (**20 points**).  
+**Step 3.** Using the joint control code we had in one of the class activities, experimentally show that the robot actually has that number of DOFs. Write the code and first show it in simulation and then try it on the robot arm. Submit a video for this part (**15 points**).  
 
 ## Practice Exercises
 
@@ -62,7 +62,8 @@ A diagram of the Spot's arm (Courtesy of Boston Dynamics) is shown in the photo 
 - Submit reports individually. 
 - Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
-- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
+- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (5 points).
+- References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (5 points).
 - The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to/included in the submission.  
 
 Note: This activity is eligible for "best report" and "best video" points in our reward system.
