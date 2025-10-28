@@ -653,12 +653,19 @@ $`G(\theta)\mathcal{S}_v = (I\theta + (1-cos\theta)[\mathcal{S}_{\omega}] + (\th
 
 Therefore, the homogenous transformation matrix representing the same pose can be calculated as:
 
+$`T_{sb} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{sb} = e^{[\mathcal{S}]\theta} \underbrace{T_{sb}(0)}_{I} = \begin{pmatrix}
 -0.6121 & -0.7070 & 0.3533 & 1.0637\\
 0.7070 & -0.2899 & 0.6447 & 1.9398\\
 -0.3533 & 0.6447 & 0.6778 & -0.9695\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$. 
+
+</details>
 
 This homogenous transformation matrix represents the same pose as the pose of the frame after going through a screw motion about the defined screw axis. The initial pose is the identity matrix since the {b} frame is initially coincident with the frame {s}.
 
