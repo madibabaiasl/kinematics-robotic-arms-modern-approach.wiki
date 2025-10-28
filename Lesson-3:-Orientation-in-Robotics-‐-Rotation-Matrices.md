@@ -613,6 +613,13 @@ A rotation matrix can also serve as an **operator** to **change the frame of ref
 
 We want to express p in {s} frame coordinates. We can do this by pre-multiplying $`p_b`$ by $`R_{sb}`$ to get the point coordinates in the {s} frame:
 
+$`p_{b} = `$
+
+$`p_{s} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`p_{b} = \begin{pmatrix}
 -1\\
 0\\
@@ -630,6 +637,8 @@ $`p_{b} = \begin{pmatrix}
 -1\\
 0
 \end{pmatrix}`$
+
+</details>
 
 Note that the **subscript cancellation** rule works here too.
 
