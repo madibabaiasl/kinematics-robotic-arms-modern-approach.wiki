@@ -467,19 +467,33 @@ $`[\hat{\omega}] = \frac{1}{2 sin\theta} (R - R^T) = \frac{1}{\sqrt{3}} \begin{p
 
 So, a rotation of 120 deg about the unit axis calculated above will create the same orientation. Now, using the second approach to calculate the screw axis, we can say that:
 
+$`\mathcal{S}_{\omega} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\mathcal{S}_{\omega} = \hat{\omega} = \frac{1}{\sqrt{3}}\begin{pmatrix}
 1\\
 -1\\
 1
 \end{pmatrix}`$
 
+</details>
+
 And
+
+$`\mathcal{S}_v = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`\mathcal{S}_v =  G^{-1}(\theta) p = (\frac{1}{\theta}I - \frac{1}{2}[\mathcal{S}_{\omega}] + (\frac{1}{\theta} - \frac{1}{2}cot{\frac{\theta}{2}})[\mathcal{S}_{\omega}]^2)p = \begin{pmatrix}
 1.055\\
 -1.055\\
 -0.677
 \end{pmatrix}`$.
+
+</details>
 
 And thus the screw axis can be found as:
 
