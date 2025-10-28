@@ -20,12 +20,6 @@ By completing this homework, you will be able to:
 
 This homework unites every concept learned so far (rotation, pose, screw motion, and forward kinematics) into a single, practical workflow. You will see the direct connection between theory, simulation, and real hardware, building both intuition and verification habits. Writing your own code cements understanding and gives you a reusable kinematics engine for future projects. 
 
-## Objective of Homework 6
-
-- To understand and calculate the forward kinematics of the PincherX 100 robot arm using the Product of Exponentials (PoE) formula based on screw theory and validating it using the physical robot arm. 
-- Calculate the forward kinematics of Kinova's Gen 3, 6 DOF robot arm using screw theory.
-- To connect forward-kinematics concepts with creative and entrepreneurial thinking by exploring how this knowledge can be applied to real-world research, simulation, design, or validation challenges.
-
 ## Required hardware and software
 
 - PincherX 100 robot arm
