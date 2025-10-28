@@ -567,6 +567,13 @@ $`\mathcal{S}\theta = \begin{pmatrix}
 
 In order to find the homogenous transformation matrix representing the same pose, we should find the matrix exponential corresponding to the exponential coordinates. Since the upper matrix part is not zero, we have rotational motion and thus the rotational part of the screw axis should be normalized. Thus we can write:
 
+$`\theta = `$
+
+$`\mathcal{S} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\mathcal{S}\theta = \sqrt{5} \begin{pmatrix}
 0\\
 \frac{1}{\sqrt{5}}\\
@@ -582,6 +589,8 @@ $`\mathcal{S}\theta = \sqrt{5} \begin{pmatrix}
 0\\
 0
 \end{pmatrix}`$
+
+</details>
 
 From the screw axis that we calculated, it will be easy to calculate the matrix exponential of the motion through the following process:
 
