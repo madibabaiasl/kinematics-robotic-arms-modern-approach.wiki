@@ -16,6 +16,8 @@ By the end of this lesson, you can:
 ## Why This Matters
 Screw theory gives one clean language for rotations and translations, so composing many motions becomes simple and less error-prone. It scales from classic manipulators to continuum devices like steerable needles, and it’s the backbone for forward kinematics, Jacobians, and motion planning. Get this right and you avoid frame-mixing headaches later; everything from calibration to control becomes clearer.
 
+---
+
 In this lesson, we will see an introduction to screw motion in robotics, and we will also see how we can define exponential coordinates for robot motions. 
 
 ## Introduction to Screw Theory
