@@ -417,12 +417,19 @@ Suppose that the pose of the body frame relative to the space frame is as the fo
 
 In which the origin of the {b} frame is at (3,0,0) in terms of the space frame coordinates. The pose of the {b} frame relative to the {s} frame, as we learned in the lesson about the homogenous transformation matrices, can be found using the transformation matrix $`T_{sb}`$ as:
 
+$`T_{sb} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{sb} = \begin{pmatrix}
 0 & -1 & 0 & 3\\
 0 & 0 & -1 & 0\\
 1 & 0 & 0 & 0\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 We want to find the **screw motion** (the screw axis 𝘚 and the amount of traveled distance q about the screw axis) that can generate the **same pose**.
 
