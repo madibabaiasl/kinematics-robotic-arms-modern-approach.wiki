@@ -1,8 +1,19 @@
-## Objectives of HW 4
+## Learning Objectives
+- Apply the concept of robot pose by identifying both position and orientation of a robot arm in its zero (home) position.
+- Use homogeneous transformation matrices to represent the pose of the PincherX 100 and Kinova Gen3 robot arms.
+- Practice connecting mathematical pose representations with real-world physical measurements using RViz and the actual hardware.
+- Interpret and verify the relationship between simulation, technical drawings, and physical robot configuration.
 
-- Find the Pincherx 100 Robot Arm's Pose in Its Zero Position
+## Learning Outcomes
+By completing this homework, you will be able to:
+- Represent a robot’s pose in its home position through a complete transformation matrix built from observed position and orientation data.
+- Cross-check the transformation obtained from the calculation with physical measurements from the actual robot.
+- Construct a series of transformation matrices for a multi-joint robot arm, showing how motion propagates through successive links.
+- Explain the physical meaning of each transformation and confirm that the combined result matches the expected end-effector pose.
+- Reflect thoughtfully on the connection between theoretical models and real robotic systems.
 
-- Calculate the Transformation Matrices for Kinova's Gen3 Robot Arm
+## Why This Matters
+Understanding and verifying these transformations lays the groundwork for forward kinematics, where predicting the robot’s motion depends on chaining these matrices correctly. Whether you are programming an industrial manipulator or a mobile robot, this skill is at the core of every movement, calibration, and perception task in robotics.
 
 ## Required hardware and software
 
