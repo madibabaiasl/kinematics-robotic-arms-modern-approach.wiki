@@ -267,6 +267,11 @@ As an instance, in the example that we saw above, we can find the homogenous tra
 
 Note that for any two frames {d} and {e}, $`T_{de} = T^{-1}_{ed}`$. Using the expression for the inverse of the homogenous transformation matrix, we can calculate: 
 
+$`{T^{-1}_{sb}} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`{T^{-1}_{sb}} = \begin{pmatrix}
 {R^T_{sb}} & -{R^T_{sb}}p_{sb} \\
 o & 1
@@ -277,7 +282,14 @@ o & 1
 0 & 0 & 0 & 1
 \end{pmatrix}`$
 
+</details>
+
 And thus:
+
+$`T_{bc} = `$.
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`T_{bc} = \begin{pmatrix}
 0 & 0 & 1 & 0 \\
@@ -295,6 +307,8 @@ $`T_{bc} = \begin{pmatrix}
 -1 & 0 & 0 & -1 \\
 0 & 0 & 0 & 1
 \end{pmatrix}`$.
+
+</details>
 
 Let’s now see an example that uses these two applications to find the relative position and orientation of different coordinate frames.
 
