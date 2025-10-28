@@ -477,7 +477,14 @@ Let’s see all these with examples.
 
 Where the pose of the body frame relative to the space frame, as we saw earlier in the lesson, can be represented by a 4×4 transformation matrix as:
 
+$`T_{sb} =  `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{sb} = \begin{pmatrix} R_{sb} & p_{sb} \\ o & 1 \end{pmatrix} = \begin{pmatrix} 0 &  0 & 1 & 0 \\ 0 & -1 & 0 & -2 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}`$. 
+
+</details>
 
 Now suppose that displacement (rotation and translation) operator $`T = (\text{Rot}(\hat{\omega},\theta), \text{Trans}(p))`$ corresponds to a rotation about the unit axis $`\hat{\omega} = (0,0,1)`$ by $`\theta = 90^{o}`$ and a translation along the vector $`p = (0,2,0)`$. Let’s find the final pose (position and orientation) of the body frame relative to the space frame after going through a transformation of pre-multiplying or post-multiplying of the transformation matrix representing the pose of the body frame relative to the space frame by the displacement operator defined.
 
