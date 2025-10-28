@@ -741,6 +741,11 @@ Using the figure below:
 
 We can find the rotation operator representing the rotation about the x-axis as:
 
+$`Rot(\hat{x},\theta) = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`Rot(\hat{x},\theta) = \begin{pmatrix}
 \hat{x}'.\hat{x} & \hat{y}'.\hat{x} & \hat{z}'.\hat{x}\\
 \hat{x}'.\hat{y} & \hat{y}'.\hat{y} & \hat{z}'.\hat{y}\\
@@ -751,7 +756,14 @@ $`Rot(\hat{x},\theta) = \begin{pmatrix}
 0 & sin\theta & cos\theta
 \end{pmatrix}`$
 
+</details>
+
 With the same approach, rotation operators representing the rotations about the y-axis and the z-axis can be found as (**draw them and show that the equations are correct**):
+
+$`Rot(\hat{y},\theta) = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`Rot(\hat{y},\theta) = \begin{pmatrix}
 cos\theta & 0 & sin\theta\\
@@ -759,13 +771,22 @@ cos\theta & 0 & sin\theta\\
 -sin\theta & 0 & cos\theta
 \end{pmatrix}`$
 
+</details>
+
 and 
+
+$`Rot(\hat{z},\theta) = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`Rot(\hat{z},\theta) = \begin{pmatrix}
 cos\theta & -sin\theta & 0\\
 sin\theta & cos\theta & 0\\
 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 **Generally**, the rotation about an arbitrary unit axis $`\hat{\omega}`$: $`\hat{\omega} = (\hat{\omega}_1,\hat{\omega}_2,\hat{\omega}_3)`$
 
