@@ -1,8 +1,14 @@
-## Overarching Objective
-We will set up a complete Python development environment by installing Python and Visual Studio Code on Ubuntu, so we can write, test, and organize code for robotics programming.
+## Learning Objectives
+- Equip you with a functional Python environment and an integrated development environment (IDE) for robotics coding.
+- Build foundational coding habits that support later development of robot kinematics and ROS2 integration.
 
-## Learning Outcome
-By the end of this lesson, you will have Python and VS Code properly installed, configured, and tested, and you will be able to create and run Python programs within a professional coding environment.
+## Learning Outcomes
+By the end of this lesson, you will be able to:
+- Install and configure Python and Visual Studio Code on Ubuntu 22.04.
+- Write, run, and debug basic Python scripts in an IDE environment.
+
+## Why This Matters
+Programming is how we speak to robots. Installing Python and setting up VS Code is the first step toward commanding mechanical intelligence. A clean, well-configured environment removes friction, so you can focus on problem-solving rather than system errors. Understanding IDEs, virtual environments, and code structure connects directly to the course’s larger objectives: implementing forward and inverse kinematics in Python, controlling manipulators through ROS 2, and documenting robotic systems with professional clarity. 
 
 ## Installing Python and the Code Editor
 
