@@ -497,6 +497,11 @@ $`\mathcal{S}_v =  G^{-1}(\theta) p = (\frac{1}{\theta}I - \frac{1}{2}[\mathcal{
 
 And thus the screw axis can be found as:
 
+$`\mathcal{S} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\mathcal{S} = \begin{pmatrix}
 \mathcal{S}_{\omega}\\
 \mathcal{S}_v
@@ -508,6 +513,8 @@ $`\mathcal{S} = \begin{pmatrix}
 -1.055\\
 -0.6769
 \end{pmatrix}`$.
+
+</details>
 
 Therefore, a screw motion about the screw axis 𝘚 calculated above with the amount of θ calculated earlier produces the same pose defined by the homogenous transformation matrix $`T_{sb}`$.
 
