@@ -1,16 +1,16 @@
 ## Learning Objectives
-- Develop conceptual understanding of configuration and degrees of freedom (DOF) as foundational principles in robotic motion and mechanism design.
-- Analyze how different types of joints (revolute, prismatic, spherical, etc.) impose constraints and determine a robot’s motion capabilities.
-- Apply Grübler’s formula to determine the total DOFs in both planar and spatial robotic mechanisms.
-- Connect theoretical kinematic principles to real-world robotic systems such as four-bar linkages, Stewart platforms, and Delta robots.
+- Understand the concept of degrees of freedom (DOFs) as the number of independent parameters required to specify a robot’s configuration.
+- Recognize how different joint types (revolute, prismatic, universal, spherical, cylindrical, and helical) affect the motion and constraints of robot links.
+- Apply Grübler’s formula to calculate the DOFs of various planar and spatial mechanisms.
 
 ## Learning Outcomes
 After this lesson, you should be able to:
-
-- Explain the relationship between configuration, motion constraints, and degrees of freedom in robotic systems.
-- Identify and classify common robotic joints and describe the type and number of DOFs each allows.
-- Calculate the DOFs of a given robotic mechanism using Grübler’s formula, justifying assumptions and interpreting results.
-- Compare planar and spatial mechanisms to evaluate how joint design affects the mobility and purpose of real robots.
+- Define configuration and explain its relationship to a robot’s DOFs.
+- Identify how a rigid body moves in 2D (three DOFs) and 3D (six DOFs) space.
+- Classify the primary types of joints used in robotic mechanisms and describe the motion each permits.
+- Explain how each joint imposes constraints on motion and reduces the overall DOFs of a mechanism.
+- Use Grübler’s formula to compute the number of DOFs for a given robot or mechanism, distinguishing between planar and spatial cases.
+- Analyze complex robotic systems (e.g., Stewart and Delta robots) to distinguish between internal and external degrees of freedom.
 
 ## Video Version
 
