@@ -28,23 +28,23 @@ Note: The home pose is where all servos are centered, and the joint angles are s
 
 ![pix100 in home pose](https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/af2d6ff2-800b-4d33-a313-b99abe6e55c6)
 
-**Step 2.** Draw a Diagram of Coordinate Frames (**6 points**)
+**Step 2.** Draw a Diagram of Coordinate Frames (**5 points**)
 
 - Based on the above figure, draw a diagram illustrating the coordinate frames, including the base frame and end-effector frame, along with all the frames in between.
 - Note that the first coordinate frame coincides with the {s} frame (the world frame of the pix100 is on the robot's base).
 
-**Step 3.** Identify Rotation Axes and Joint Angles (**6 points**):
+**Step 3.** Identify Rotation Axes and Joint Angles (**5 points**):
 
 - Identify the **rotation axes** of each joint and define the **rotation angles** $`\theta_1`$ to $`\theta_4`$ based on RHR.
 
-**Step 4.** Calculate Rotation Matrices (**6 points**) 
+**Step 4.** Calculate Rotation Matrices (**5 points**) 
 
 - Begin from the base frame and work your way up to find the rotation matrix representing the orientation of one frame with respect to the previous frame. For example, $`R_{01} = IRot(\hat{z},\theta_1)`$.
 - Use the subscript cancellation rule to express all the rotation matrices w.r.t the base frame. For instance, $`R_{02} = R_{01}R_{12} = IRot(\hat{z},\theta_1)Rot(\hat{y},\theta_2)`$. Do this until you get the $`R_{05}`$ which represents the orientation of the tool frame w.r.t the base frame. **Note: Do not do the matrix multiplication by hand** (you can use the symbolic toolbox of MATLAB or leave the equation as is). 
 
 **Note:** Here you can also visualize it as successive rotations from the base frame to the tool frame. Each rotation happens w.r.t the current frame and you can post-multiply the rotation operators starting from joint 1.  
 
-**Step 5.** Write a Python Code to Multiply Rotation Matrices (**6 points**)
+**Step 5.** Write a Python Code to Multiply Rotation Matrices (**5 points**)
 - Write a Python code to multiply the rotation matrices as calculated in Step 4. Complete the following code:
 ``` Python
 import numpy as np 
@@ -72,7 +72,7 @@ rot_0_5 =
 
 ```
 - Calculate the rotation matrix representing the orientation of the tool frame w.r.t the base frame when $`\theta_1 = 90^{0}, \theta_2 = -45^{o}, \theta_3 = 0, \theta_4 = 45^{o}`$. Note that if you are seeing the result in scientific notation, and want to make it more readable, add `np.set_printoptions(suppress=True)` to the above code after importing numpy (**6 points**). 
-- Draw the calculated orientation by hand on a piece of paper (**6 points**). Note that the calculated orientations shows the orientation of the body frame with respect to the robot's base frame. 
+- Draw the calculated orientation by hand on a piece of paper (**5 points**). Note that the calculated orientations shows the orientation of the body frame with respect to the robot's base frame. 
 
 **Step 6.** Visualize the final rotation matrix using matplotlib (**6 points**)
 - Open a command line and install matplotlib if it is not already installed: `pip install matplotlib`
@@ -136,6 +136,7 @@ In terms of the $`\hat{x}_s`$, $`\hat{y}_s`$, $`\hat{z}_s`$ coordinates of a fix
 - Submit reports individually. 
 - Title, Name (**5 points**)
 - Meeting the requirements of each part or question above that has points in front of it. 
+- Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**5 points**).
 - References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
 - The codes can be submitted through a GitHub repo (with link provided) or alternatively be uploaded to/included in the submission.  
 
