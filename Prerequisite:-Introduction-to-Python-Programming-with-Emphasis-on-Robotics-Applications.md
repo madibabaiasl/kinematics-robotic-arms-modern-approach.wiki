@@ -1,8 +1,21 @@
-## Overarching Objective
-We will refresh and extend your Python fluency for robotics, covering core syntax, data structures, control flow, functions, classes, file I/O, modules/pip, exceptions, NumPy, and quick prototyping, so we can write clear, testable code for ROS2 tasks.
+## Learning Objectives
+- Refresh Python fundamentals (variables, types, strings, lists/tuples/dicts, 2D lists) for robotics-flavored examples.
+- Use control flow (if/elif/else), loops (for/while, nested) and functions with parameters/returns to express robot logic.
+- Structure code with classes/objects and simple inheritance to model robot components cleanly.
+- Read/write data and handle errors with `try/except` for robust I/O and sensor-style workflows.
+- Manage packages and environments (`pip`, modules, NumPy) to enable matrix/array math used in kinematics.
 
-## Learning Outcome
-By the end, you will be able to write, run, and debug idiomatic Python that uses core types, control flow, functions, classes, file I/O, exceptions, and NumPy arrays, and you will map these skills to robotics problems (e.g., parsing sensor data, simple kinematics utilities) to produce working snippets.
+## Learning Outcomes
+By the end of this lesson, students will be able to:
+- Write and run short Python scripts that manipulate strings, numbers, and collections tied to robotics examples.
+- Implement functions and conditionals that emulate simple robot behaviors (e.g., joystick commands, obstacle checks).
+- Build a minimal `RobotArm` class and extend it via inheritance (e.g., `WheeledRobot`, `FlyingRobot`) to encapsulate state and actions.
+- Parse a small text/CSV file of “sensor” readings, handle missing/invalid data with `try/except`, and print structured results.
+- Use NumPy arrays for vector/matrix operations and transposes, demonstrating an understanding of shapes for later kinematics math.
+- Import modules, install a package with `pip`.
+
+## Why This Matters
+Python is the control language of this course: it’s how you will express kinematics, command ROS 2 nodes, and turn math into motion. These skills map directly to the course objectives: applying math and programming to analyze and control real robots, integrating tools (Python/ROS 2/NumPy), and documenting systems with professional clarity. 
 
 ## Video Version (complements the text)
 https://youtu.be/hG2uOzL9Vc4
