@@ -517,6 +517,15 @@ Note that because of the properties of a rotation matrix, the **inverse** of a r
 
 Also, note that the point p has the same location in the space but has different representations depending on the choice of the coordinate frame:
 
+$`p_s = `$
+
+$`p_b = `$
+
+$`p_c = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`p_s = \begin{pmatrix}
 1 \\
 1\\
@@ -531,6 +540,7 @@ $`p_s = \begin{pmatrix}
 -1
 \end{pmatrix}`$
 
+</details>
 ---
 
 ### Test Yourself
