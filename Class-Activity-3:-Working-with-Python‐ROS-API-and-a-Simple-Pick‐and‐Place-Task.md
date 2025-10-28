@@ -1,8 +1,21 @@
-## Overarching Objective
-We will use the Python-ROS interface to control the PincherX 100 robot arm through code and perform a simple pick-and-place task, gaining hands-on experience with how Python communicates with ROS2 to command robotic motion.
+## Learning Objectives
+- Understand the purpose and capabilities of the Python-ROS interface and how it simplifies robot control.
+- Demonstrate how to command robot joints, end-effector poses, and gripper operations through Python scripts.
+- Apply object-oriented programming (OOP) principles (classes, objects, methods) to control a physical system.
+- Develop intuition for Cartesian motion and the relationship between code commands and robot movement in simulation and hardware.
+- Explore how high-level Python functions abstract complex ROS topics, services, and transformations.
 
-## Learning Outcome
-By the end, you will be able to write and execute Python scripts that use the ROS-Python API to move the robot’s joints, plan basic Cartesian trajectories, and operate the gripper, demonstrating an understanding of how software commands translate into real robot motion.
+## Learning Outcomes
+By the end of this activity, you will be able to:
+- Install, launch, and run Python-ROS programs to control the PincherX 100 robot in both simulation and physical setups.
+- Use the `InterbotixManipulatorXS` class to instantiate a robot object and manipulate its joints and gripper via its methods.
+- Write and execute Python scripts to command joint positions, perform pick-and-place operations, and observe robot motion.
+- Explain the role of functions like `set_single_joint_position()`, `set_ee_cartesian_trajectory()`, and `grasp()` within the arm.py and gripper.py libraries.
+- Distinguish between control in joint space (angles of each joint) and Cartesian space (x, y, z displacements of the end-effector).
+- Produce a report documenting setup, code, execution, observations, and reflections, supported by screenshots or videos of the robot’s behavior.
+
+## Why This Matters
+This activity marks the first true convergence of coding, kinematics, and control. Up to now, you have prepared the environment and understood the mechanics; now you make the robot move with your code. The Python-ROS interface reveals how abstract programming concepts, like objects, functions, and classes, map directly onto real-world motion. This bridges the course objectives of integrating ROS2, Python, and robotics theory, while giving a taste of professional workflows in research and industry where high-level APIs are used to orchestrate complex robotic behavior safely and efficiently.
 
 ## Video version
 
