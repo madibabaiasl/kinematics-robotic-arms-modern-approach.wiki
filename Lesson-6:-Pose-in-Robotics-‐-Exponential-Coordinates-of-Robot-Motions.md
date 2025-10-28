@@ -435,9 +435,23 @@ We want to find the **screw motion** (the screw axis 𝘚 and the amount of trav
 
 Since the orientation of the body frame is **not the same as** the orientation of the space frame, then we have a **rotational motion**. Using the approach we learned in the lesson about the exponential coordinates of orientation for the matrix logarithm of rotations, we can easily find the unit axis and the amount of rotation about this axis that can produce the given orientation as:
 
+$`\theta = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`1 + 2c\theta = r_{11} + r_{22} + r_{33} \rightarrow 1 + 2c\theta = 0 \rightarrow \theta = 120^{o} = 2.094 \text{ rad or } \theta = 240^{o}`$
 
+</details>
+
 Here, I only solve for the $`\theta = 120^{o}`$ case and the second case is similar. 
+
+$`[\hat{\omega}] = `$
+
+$`\hat{\omega} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`[\hat{\omega}] = \frac{1}{2 sin\theta} (R - R^T) = \frac{1}{\sqrt{3}} \begin{pmatrix}
 0 & -1 & -1\\
@@ -448,6 +462,8 @@ $`[\hat{\omega}] = \frac{1}{2 sin\theta} (R - R^T) = \frac{1}{\sqrt{3}} \begin{p
 -1\\
 1
 \end{pmatrix}`$
+
+</details>
 
 So, a rotation of 120 deg about the unit axis calculated above will create the same orientation. Now, using the second approach to calculate the screw axis, we can say that:
 
