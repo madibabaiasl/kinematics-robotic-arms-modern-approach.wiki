@@ -577,7 +577,12 @@ $`R_{bc} = \begin{pmatrix}
 
 </details>
 
-The goal is to express the {c} frame in {s} frame coordinates instead of the {b} coordinates. To achieve this goal, we can use the rotation matrix $`R_{sb}`$ as a math operator that changes the reference frame from {b} to {s} and then pre-multiply $`R_{bc}`$ by this math operator to get $`R_{sc}`$:  
+The goal is to express the {c} frame in {s} frame coordinates instead of the {b} coordinates. To achieve this goal, we can use the rotation matrix $`R_{sb}`$ as a math operator that changes the reference frame from {b} to {s} and then pre-multiply $`R_{bc}`$ by this math operator to get $`R_{sc}`$: 
+
+$`R_{sc} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`R_{sc} = R_{sb} R_{bc} = \begin{pmatrix}
 0 & -1 & 0\\
@@ -592,6 +597,8 @@ $`R_{sc} = R_{sb} R_{bc} = \begin{pmatrix}
 0 & 0 & -1\\
 1 & 0 & 0
 \end{pmatrix}`$ 
+
+</details>
 
 By pre-multiplying $`R_{bc}`$ by $`R_{sb}`$, we changed the representation of the {c} frame from the {b} frame to the {s} frame. Note that the **subscript cancellation** rule says that the second frame of the first subscript should be the same as the first frame of the second subscript (both are {b}).
 
