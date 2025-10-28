@@ -560,6 +560,11 @@ b) Verify that $`R_{sb}`$ is a rotation matrix.
 
 One of the applications of a rotation matrix is to **change the reference frame** of a vector or a frame. Here, a rotation matrix is an operator that acts on a vector or a frame to change its reference frame. For example, to show the change of frame of reference for a coordinate frame, suppose that we have the rotation matrix representing the orientation of the {c} frame relative to the {b} frame as (frames are defined above):
 
+$`R_{bc} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R_{bc} = \begin{pmatrix}
 \hat{x}_c.\hat{x}_b & \hat{y}_c.\hat{x}_b & \hat{z}_c.\hat{x}_b\\
 \hat{x}_c.\hat{y}_b & \hat{y}_c.\hat{y}_b & \hat{z}_c.\hat{y}_b\\
@@ -569,6 +574,8 @@ $`R_{bc} = \begin{pmatrix}
 0 & 1 & 0\\
 1 & 0 & 0
 \end{pmatrix}`$
+
+</details>
 
 The goal is to express the {c} frame in {s} frame coordinates instead of the {b} coordinates. To achieve this goal, we can use the rotation matrix $`R_{sb}`$ as a math operator that changes the reference frame from {b} to {s} and then pre-multiply $`R_{bc}`$ by this math operator to get $`R_{sc}`$:  
 
