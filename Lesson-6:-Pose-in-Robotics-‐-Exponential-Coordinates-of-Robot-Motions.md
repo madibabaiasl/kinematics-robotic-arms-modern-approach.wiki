@@ -1,3 +1,21 @@
+## Learning Objectives
+- Explain screw motion as “rotate and translate along one axis,” and relate it to reaching any pose from a home frame.
+- Describe what a screw axis encodes: where the axis is, which way it points, and how much it advances per turn (pitch).
+- Explain exponential coordinates for motion as a compact six-number description of a displacement.
+- Describe how chaining joint screws (product of exponentials) builds an end-effector pose.
+- Distinguish screws written in a world frame vs. a body frame.
+- Describe, conceptually, how a change-of-frame operator “re-expresses” a screw in another coordinate frame.
+
+## Learning Outcomes
+By the end of this lesson, you can:
+- Tell an equivalent screw-motion story for any rigid displacement and classify it as pure rotation, pure translation, or helical.
+- From a pose description or diagram, outline how to recover a plausible screw axis, amount of motion, and pitch.
+- Build a pose by chaining joint motions using the product-of-exponentials idea.
+- Re-express a screw between frames using the idea of an adjoint/change-of-frame operator.
+
+## Why This Matters
+Screw theory gives one clean language for rotations and translations, so composing many motions becomes simple and less error-prone. It scales from classic manipulators to continuum devices like steerable needles, and it’s the backbone for forward kinematics, Jacobians, and motion planning. Get this right and you avoid frame-mixing headaches later; everything from calibration to control becomes clearer.
+
 In this lesson, we will see an introduction to screw motion in robotics, and we will also see how we can define exponential coordinates for robot motions. 
 
 ## Introduction to Screw Theory
