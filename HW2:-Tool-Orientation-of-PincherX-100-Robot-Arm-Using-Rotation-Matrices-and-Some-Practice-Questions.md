@@ -1,7 +1,18 @@
-## Objectives of HW 2
+## Learning Objectives
+- Apply the concept of rotation matrices to describe and manipulate a robot’s orientation.
+- Verify the orthogonality and determinant properties of rotation matrices in real systems.
+- Use rotation matrices to transform vectors and frames between coordinate systems.
+- Implement and visualize rotational transformations through simulation and code.
 
-- Calculate and visualize the orientation of the end effector of the PincherX100 robot arm with respect to its base frame using rotation matrices
-- Practice more on orientation in robotics (rotation matrices)
+## Learning Outcomes
+After completing this homework, you will be able to:
+- Construct a rotation matrix for any given orientation.
+- Demonstrate that valid rotation matrices satisfy $`R^T R = I`$ and $`det(R)=1`$.
+- Use rotation matrices to rotate vectors and change frames in simulation or code.
+- Interpret how the mathematical representation of orientation translates into physical robot motion.
+
+## Why This Matters
+In the lesson, we learned that rotation matrices are the mathematical backbone of orientation in robotics: how we represent which way a robot or link is facing. This homework puts that into practice. By coding and testing these rotations, you will connect theory to reality. 
 
 ## Required hardware and software
 - Computer running Ubuntu 22.04
