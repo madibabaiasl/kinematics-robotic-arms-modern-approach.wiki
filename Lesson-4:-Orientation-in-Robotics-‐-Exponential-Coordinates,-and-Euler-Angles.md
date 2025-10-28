@@ -204,12 +204,19 @@ In summary: if we are given $`R \in SO(3)`$, using the approach above, we can fi
 
 **Example.** If the rotation matrix R is defined by successive rotations about the z-axis of the space frame by 180 deg followed by a rotation about the x-axis of the space frame by 90 deg as (notice the order in which the rotations are written):
 
+$`R = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R = Rot(\hat{x}, 90^\circ) Rot(\hat{z}, 180^\circ) =
 \begin{pmatrix}
 -1 & 0 & 0 \\
 0 & 0 & -1 \\
 0 & -1 & 0 \\
 \end{pmatrix}`$
+
+</details>
 
 The rotation operators about the x and z axes used in this calculation can be found in the rotation matrices lesson. If you like to visualize this rotation, you can watch the following demonstration and verify that the orientation of the final frame with respect to the base frame is indeed the rotation matrix above:
 
