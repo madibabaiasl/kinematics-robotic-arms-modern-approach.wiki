@@ -500,11 +500,18 @@ $`R_{sb}`$ and $`R_{sc}`$ represent the orientations of the {b} and {c} frames r
 
 It’s easy to note that the coordinate axes of the {s} frame in the for example {c} frame can be achieved by inverting (or transposing in the case of rotation matrices) the rotation matrix representing the orientation of the {c} frame relative to the {s} frame:
 
+$`R_{cs} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R_{cs} = {R^T_{sc}} = {R^{-1}_{sc}} = \begin{pmatrix}
 0 & 0 & 1\\
 -1 & 0 & 0\\
 0 & -1 & 0
 \end{pmatrix}`$
+
+</details>
 
 Note that because of the properties of a rotation matrix, the **inverse** of a rotation matrix is equal to the **transpose** of a rotation matrix.
 
