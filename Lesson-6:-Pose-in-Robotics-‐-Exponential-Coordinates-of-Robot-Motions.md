@@ -630,6 +630,11 @@ $`e^{[\mathcal{S}_{\omega}]\theta} = I + sin\theta [\mathcal{S}_{\omega}] + (1-c
 
 And the linear part can be calculated as:
 
+$`p = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`G(\theta)\mathcal{S}_v = (I\theta + (1-cos\theta)[\mathcal{S}_{\omega}] + (\theta - sin\theta)[\mathcal{S}_{\omega}]^2)\mathcal{S}_v =  \begin{pmatrix}
 0.7908 & -1.4422 & 0.7208\\
 1.4422 & 1.0785 & 0.5755\\
@@ -644,7 +649,9 @@ $`G(\theta)\mathcal{S}_v = (I\theta + (1-cos\theta)[\mathcal{S}_{\omega}] + (\th
 -0.9695
 \end{pmatrix}`$
 
-Therefore the homogenous transformation matrix representing the same pose can be calculated as:
+</details>
+
+Therefore, the homogenous transformation matrix representing the same pose can be calculated as:
 
 $`T_{sb} = e^{[\mathcal{S}]\theta} \underbrace{T_{sb}(0)}_{I} = \begin{pmatrix}
 -0.6121 & -0.7070 & 0.3533 & 1.0637\\
