@@ -1,7 +1,15 @@
-## Objective of HW 5
+## Learning Objectives
+- Represent a rigid motion as a screw motion and describe its axis, amount of motion, and pitch.
+- Translate between a pose written as a transformation matrix and a motion written in exponential coordinates.
+- Build and test small Python functions that perform the core kinematics operations from Lessons 3–6, with clear inputs, outputs, and checks.
 
-- To practice representing and computing robot motions using exponential coordinates.
-- Writing the Python Code for All the Math from Lesson 3 up to Lesson 6. **Note: Make sure to save and keep this software! You will need them for the projects.** 
+## Learning Outcomes
+By completing this homework, you can:
+- Take a concrete pose and recover a plausible screw axis, rotation amount, pitch, and a point on the axis; sketch that axis and explain what it means physically.
+- Implement and verify a set of reusable Python utilities for rotations, transformation matrices, adjoints, screws, and exponentials/logarithms of motion.
+
+## Why This Matters
+This homework turns the ideas from Lessons 3–6 into tools you can actually use for the coming projects. The screw/motion view is the cleanest way to describe “how a rigid body got from here to there,” and the code you write here becomes your kinematics toolbox for future projects.
 
 ## Required Tools
 
