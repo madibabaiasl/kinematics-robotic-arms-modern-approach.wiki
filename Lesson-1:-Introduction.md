@@ -1,8 +1,21 @@
-## Overarching Objective
-We will see an introduction on what robots are, how they sense, plan, and act, and how their mechanical, electrical, and computational components come together to create intelligent systems. We will also consider the broader context of robotics: its history, classifications, job opportunities, and ethical implications.
+## Learning Objectives
+- Define what a robot is in modern terms, machines that sense, plan, and act, and distinguish this from science-fiction portrayals.
+- Identify and describe the main physical components of robotic systems: sensors, actuators, links, and joints.
+- Classify different types of robots (stationary vs. mobile, serial vs. parallel) and recognize how their mechanical structure shapes their capabilities.
+- Discuss professional contexts for robotics engineers in both industry and research, including the skills and tools used in each.
+- Reflect on the ethical and societal implications of robotics and AI: accountability, job displacement, human–robot interaction, and the use of robots in warfare or care.
 
-## Learning Outcome
-By the end, you will understand the fundamental building blocks of robots, including sensors, actuators, links, and joints, and how they work together in different robot types. You will also be able to discuss the societal and ethical dimensions of robotics, recognizing how technical innovation intersects with responsibility and human values.
+## Learning Outcomes
+By the end of this lesson, you will be able to:
+- Explain how sensors and actuators form the perception-action loop that defines robot behavior.
+- Compare and contrast proprioceptive vs. exteroceptive sensing and relate these to the robot’s ability to navigate and manipulate.
+- Describe how robot links and joints combine to form serial and parallel manipulators, citing real examples such as the PincherX 100 and Stewart platform.
+- Summarize major categories of robots by motion (mobile vs. stationary) and by purpose (industrial, medical, exploratory, service, etc.).
+- Articulate potential career paths in robotics and differentiate between industrial automation and research-driven innovation.
+- Present informed opinions on at least one ethical issue in robotics, supported by logical reasoning and current examples.
+
+## Why This Matters
+This lesson anchors the entire course by showing what robots are and why they matter. Before we calculate a single joint angle, you must understand the physical and ethical ecosystem that robots inhabit. The discussion of sensors, actuators, and structure connects directly to later kinematics lessons, because how a robot senses and moves determines how we model and control it mathematically. The sections on careers and ethics address the course’s broader objective: developing not just technically capable roboticists but thoughtful engineers who can apply these principles responsibly in society.
 
 ## Video Version of the Lesson
 
