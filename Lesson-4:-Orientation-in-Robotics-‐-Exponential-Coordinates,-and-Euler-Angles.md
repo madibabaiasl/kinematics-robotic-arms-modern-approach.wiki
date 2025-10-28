@@ -235,13 +235,21 @@ $`1 + 2c_{\theta} = r_{11} + r_{22} + r_{33} \rightarrow \theta = \pi`$.
 
 Therefore, the angle of rotation is an odd integer multiple of $`\pi`$ and we have:
 
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R = I + 2[\hat{\omega}]^2 \rightarrow R = \begin{pmatrix}
 2{\hat{\omega}_1}^2 - 1 & 2{\hat{\omega}_1}{\hat{\omega}_2} & 2{\hat{\omega}_1}{\hat{\omega}_3}\\
 2{\hat{\omega}_1}{\hat{\omega}_2} & 2{\hat{\omega}_2}^2 - 1 & 2{\hat{\omega}_2}{\hat{\omega}_3}\\
 2{\hat{\omega}_1}{\hat{\omega}_3} & 2{\hat{\omega}_2}{\hat{\omega}_3} & 2{\hat{\omega}_3}^2 - 1
 \end{pmatrix}`$
 
+</details>
+
 Now equate this to the given orientation:
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`\begin{pmatrix}
 2{\hat{\omega}_1}^2 - 1 & 2{\hat{\omega}_1}{\hat{\omega}_2} & 2{\hat{\omega}_1}{\hat{\omega}_3}\\
@@ -252,6 +260,8 @@ $`\begin{pmatrix}
 0 & 0 & -1\\
 0 & -1 & 0
 \end{pmatrix}`$
+
+</details>
 
 Note here that since $`\hat{\omega}`$ is a unit vector, we have: $`{\hat{\omega}_1}^2 + {\hat{\omega}_2}^2 + {\hat{\omega}_3}^2 = 1`$. 
 
