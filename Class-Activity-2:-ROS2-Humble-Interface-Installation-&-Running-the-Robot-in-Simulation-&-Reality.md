@@ -1,8 +1,21 @@
-## Overarching Objective
-We will install and configure the ROS2 Humble interface and the Python-ROS API to control the PincherX 100 robot arm. Then, we will run the robot in both simulation and on real hardware to understand how ROS2 connects virtual models and physical motion.
+## Learning Objectives
+- Install ROS 2 Humble on Ubuntu 22.04 and set up the Interbotix xsarm workspace for the PincherX 100.
+- Explain how sourcing (`setup.bash`) configures the ROS environment and when to add it to `~/.bashrc`.
+- Use core ROS 2 tooling to verify installs (udev, packages), explore the graph, and manage nodes/services.
+- Launch the RViz description (simulation) and the xsarm_control stack (real robot) with safe startup/shutdown habits.
+- Operate critical services (e.g., torque_enable) from CLI and understand the safety implications of torque on/off.
 
-## Learning Outcome
-By the end, you will be able to install and verify the ROS2 Humble interface, run the PincherX 100 robot in RViz simulation, and operate the physical robot through ROS2 packages, topics, and services, confidently switching between virtual and real-world control.
+## Learning Outcomes
+By the end of this activity, you will be able to:
+- Run the Interbotix installer and confirm required packages: interbotix_xs_sdk, interbotix_xs_msgs, interbotix_common_modules, interbotix_xs_modules.
+- Verify udev configuration for the U2D2 adapter and explain why it matters.
+- Correctly source ROS and workspace environments.
+- Launch the robot model in RViz with a GUI joint publisher.
+- Connect to the physical arm, and demonstrate listing services/topics, safely disable/enable torque for all joints, and move between home and sleep poses via the GUI or topic/service calls.
+- Document the process (screenshots, short clips), note issues encountered, and produce the required report sections with reflections.
+
+## Why This Matters
+This is the moment where the abstract “ROS 2 stack” becomes a living system you can launch, inspect, and control. Getting Humble + Interbotix running, and proving it with RViz, services, and safe torque control, directly supports the course goals: integrating tools (ROS 2/Python), applying math to real hardware, and building reliable workflows you will reuse for kinematics, planning, and beyond.
 
 ## Video version
 https://youtu.be/nLcbdBVqKpA
