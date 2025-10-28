@@ -115,6 +115,17 @@ Suppose that frame {a} is instantaneously attached to a small mobile robot and i
 
 The homogenous transformation matrices representing the pose of the robot at each stage can be calculated as the following:
 
+$`T_{ab} = `$
+
+$`T_{bc} = `$
+
+$`T_{cd} = `$
+
+$`T_{ad} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{ab} = \begin{pmatrix}
 0 & -1 & 0 \\
 1 & 0 & 5\\
@@ -133,6 +144,8 @@ T_{cd} = \begin{pmatrix}
 -1 & 0 & 2\\
 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 Now let’s discuss the properties of transformation matrices.
 
