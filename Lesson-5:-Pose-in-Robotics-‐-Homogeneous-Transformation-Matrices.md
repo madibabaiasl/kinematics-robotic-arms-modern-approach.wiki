@@ -408,6 +408,11 @@ $`T_{bc} = \begin{pmatrix}
 
 And we’d like to calculate the pose of the end-effector frame {b} relative to the frame {a}. To this end, we use the **subscript cancellation rule**, and we can write:
 
+$`T_{ab} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\begin{split}
 T_{ab} &= T_{ad}T_{db} \\
 &= T_{ad}T_{dc}T_{cb} \\
@@ -419,6 +424,8 @@ T_{ab} &= T_{ad}T_{db} \\
 0 & 0 & 0 & 1
 \end{pmatrix}
 \end{split}`$.
+
+</details>
 
 3. It can act as an **operator** and can be used to **translate** and **rotate** (**displace**) a frame or a vector.
 
