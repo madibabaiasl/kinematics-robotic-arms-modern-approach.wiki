@@ -226,7 +226,12 @@ We want to find a unit vector $`\hat{\omega}`$ and an angle $`\theta`$ such that
 
 **Solution:** Let's first calculate $`\theta`$:
 
+<details>
+<summary>Click to reveal answer</summary>
+
 $`1 + 2c_{\theta} = r_{11} + r_{22} + r_{33} \rightarrow \theta = \pi`$.
+
+</details>
 
 Therefore, the angle of rotation is an odd integer multiple of $`\pi`$ and we have:
 
