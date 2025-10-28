@@ -376,6 +376,13 @@ Four frames are attached to different elements in the robot’s workspace, as sh
 
 First, we want to calculate the pose of the workpiece frame {d} relative to the frame {a} and the camera frame {c}. To this end, we just need to calculate the homogenous transformation matrices, $`T_{ad}`$ and $`T_{cd}`$. In the lesson about the rotation matrices, we calculated the orientation part of the transformation matrix. Now, we just build up to the pose matrix with the position data as:
 
+$`T_{ad} = `$
+
+$`T_{cd} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{ad} = \begin{pmatrix}
 1 & 0 & 0 & -1 \\
 0 & 1 & 0 & 1 \\
@@ -387,6 +394,8 @@ $`T_{ad} = \begin{pmatrix}
 0 & 0 & -1 & 2\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$
+
+</details>
 
 Now, suppose that the pose of the camera frame {c} relative to the end-effector frame {b} is given as:
 
