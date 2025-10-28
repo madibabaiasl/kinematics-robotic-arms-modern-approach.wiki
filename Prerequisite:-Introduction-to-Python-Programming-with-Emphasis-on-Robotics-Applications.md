@@ -6,7 +6,7 @@
 - Manage packages and environments (`pip`, modules, NumPy) to enable matrix/array math used in kinematics.
 
 ## Learning Outcomes
-By the end of this lesson, students will be able to:
+By the end of this lesson, you will be able to:
 - Write and run short Python scripts that manipulate strings, numbers, and collections tied to robotics examples.
 - Implement functions and conditionals that emulate simple robot behaviors (e.g., joystick commands, obstacle checks).
 - Build a minimal `RobotArm` class and extend it via inheritance (e.g., `WheeledRobot`, `FlyingRobot`) to encapsulate state and actions.
