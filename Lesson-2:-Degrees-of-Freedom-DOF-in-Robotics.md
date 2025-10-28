@@ -12,6 +12,9 @@ After this lesson, you should be able to:
 - Use Grübler’s formula to compute the number of DOFs for a given robot or mechanism, distinguishing between planar and spatial cases.
 - Analyze complex robotic systems (e.g., Stewart and Delta robots) to distinguish between internal and external degrees of freedom.
 
+## Why This Matters
+A robot’s motion (how it reaches, rotates, and positions its end-effector) comes directly from its degrees of freedom. Each DOF represents an independent movement, and together they define what motions are possible or constrained.
+
 ## Video Version
 
 ## Introduction
