@@ -520,9 +520,27 @@ Therefore, a screw motion about the screw axis 𝘚 calculated above with the am
 
 For more practice, let's draw this screw axis. For this we need a point on the screw axis and the direction of the screw axis. Since we have rotational motion here, then the direction of the screw axis is in the direction of the axis of rotation. To find a point on the screw axis, we should first calculate it's pitch and then use the equation $`\mathcal{S}_v = a \times \mathcal{S}_{\omega} + h\mathcal{S}_{\omega}`$ to find the point a (note that this point is not the only solution). 
 
+$`h = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`h = \mathcal{S}^T_{\omega} \mathcal{S}_v = 0.8275`$
 
-And solving the above equation, we can find one possible point as: $`a = (1,1,0)`$. Now we have the direction and the point on the screw axis. We can visualize it as:
+</details>
+
+And solving the above equation, we can find one possible point as: 
+
+$`a = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
+$`a = (1,1,0)`$. 
+
+</details>
+
+Now we have the direction and the point on the screw axis. We can visualize it as:
 
 <figure>
 <p align="center">
