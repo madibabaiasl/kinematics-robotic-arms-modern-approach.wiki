@@ -466,6 +466,13 @@ https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/0be3e8
 
 As we discussed, a rotation matrix can be used to represent the orientation of one frame relative to the base frame. Now, let’s see the rotation matrices representing the orientations of the {b} and {c} coordinate frames relative to the {s} frame. By writing the coordinate axes of the {b} and {c} frames in the {s} frame we can get:
 
+$`R_{sb} = `$
+
+$`R_{sc} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\begin{matrix}
 R_{sb} = \begin{pmatrix}
 \hat{x}_b.\hat{x}_s & \hat{y}_b.\hat{x}_s & \hat{z}_b.\hat{x}_s\\
@@ -486,6 +493,8 @@ R_{sc} = \begin{pmatrix}
 1 & 0 & 0
 \end{pmatrix}
 \end{matrix}`$
+
+</details>
 
 $`R_{sb}`$ and $`R_{sc}`$ represent the orientations of the {b} and {c} frames relative to the {s} frame, respectively.
 
