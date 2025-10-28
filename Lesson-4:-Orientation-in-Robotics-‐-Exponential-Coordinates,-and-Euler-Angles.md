@@ -1,3 +1,23 @@
+## Learning Objectives
+- Explain the axis–angle (exponential coordinate) representation of orientation.
+- Derive the relationship between rotation matrices and exponential coordinates using Rodrigues’s formula.
+- Understand the role of matrix exponentials and matrix logarithms in expressing rotations.
+- Describe how Euler angles represent orientation through a sequence of rotations.
+- Recognize singularities and their implications in different orientation representations.
+
+## Learning Outcomes
+After completing this lesson, you will be able to:
+- Express a 3D rotation using exponential coordinates and convert between this form and a rotation matrix.
+- Apply Rodrigues’s formula to compute rotation matrices and interpret their geometric meaning.
+- Compute the axis and angle from a given rotation matrix using the matrix logarithm.
+- Represent and interpret orientation using ZYX Euler angles.
+- Identify the strengths and limitations of different orientation parameterizations in robotics applications.
+
+## Why This Matters
+In the Degrees of Freedom lesson, you learned how many independent motions a robot can perform. In the Rotation Matrices lesson, you learned how to mathematically describe one of those motions (rotation). This lesson takes that understanding further. Now, we explore more compact and intuitive ways to represent orientation. Exponential coordinates (axis–angle) show how a robot rotates (about what axis, and by how much), while Euler angles let us describe rotations in the sequence most robot joints actually move. 
+
+## Introduction
+
 In the previous lesson, we became familiar with **rotation matrices**, and we saw that the **nine-dimensional** space of rotation matrices subject to six constraints (three unit norm constraints and three orthogonality constraints) could be used to implicitly represent the **three-dimensional** space of orientations.
 
 There are also other methods to express the orientation with a **minimum number of parameters**. **Exponential coordinates** that define an axis of rotation and the angle rotated about that axis (it is also sometimes called axis-angle representation), the three-parameter **Euler angles**, the three-parameter **roll-pitch-yaw angles**, and the **unit quaternions** (uses four variables subject to one constraint) are some of the methods to express the orientations with a fewer number of parameters. We will discuss the exponential coordinates and one type of Euler angles (due to their importance) in this lesson and the rest will be left for your own study (they are not required in our class).
