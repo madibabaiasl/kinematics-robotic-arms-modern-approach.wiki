@@ -594,6 +594,13 @@ $`\mathcal{S}\theta = \sqrt{5} \begin{pmatrix}
 
 From the screw axis that we calculated, it will be easy to calculate the matrix exponential of the motion through the following process:
 
+$`\mathcal{S}_\omega = `$
+
+$`[\mathcal{S}_\omega] = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\mathcal{S}_\omega = \begin{pmatrix}
 0\\
 0.447\\
@@ -604,13 +611,22 @@ $`\mathcal{S}_\omega = \begin{pmatrix}
 -0.447 & 0 & 0
 \end{pmatrix}`$
 
+</details>
+
 And using the Rodrigues’ formula that we learned in the lesson about the exponential coordinates of orientation, we can find the rotational part of the transformation matrix as:
+
+$`e^{[\mathcal{S}_{\omega}]\theta} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`e^{[\mathcal{S}_{\omega}]\theta} = I + sin\theta [\mathcal{S}_{\omega}] + (1-cos\theta)[\mathcal{S}_{\omega}]^2 =  \begin{pmatrix}
 -0.6121 & -0.7070 & 0.3533\\
 0.7070 & -0.2899 & 0.6447\\
 -0.3533 & 0.6447 & 0.6778
 \end{pmatrix}`$
+
+</details>
 
 And the linear part can be calculated as:
 
