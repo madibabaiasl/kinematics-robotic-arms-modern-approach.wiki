@@ -1,8 +1,17 @@
-## Overarching Objective
-We will build a conceptual foundation for understanding the Robot Operating System (ROS2) and its ecosystem, including its communication framework, simulation, and visualization tools, so we can confidently use ROS2 Humble with Python to control and simulate our robot arm.
+## Learning Objectives
+- Explain ROS vs. ROS 2 (why ROS 2 exists, middleware/DDS, QoS, real-time, distributed design).
+- Describe the core ROS 2 concepts and data flow: nodes, topics, services, actions, parameters, and launch.
+- Get to know essential ROS 2 tooling: `ros2` CLI introspection (list/echo/info), rviz, rqt, rosbag, and basic Gazebo simulation.
+- Interpret a simple URDF (links, joints, visuals/collisions, limits).
 
-## Learning Outcome
-By the end, you will understand what ROS2 is, why it was developed, and how its architecture enables distributed robot control. You will be able to explain the roles of nodes, topics, services, and middleware, and you will learn about Gazebo, RViz, and RQT that can be used to simulate and visualize robotic systems.
+## Learning Outcomes
+By the end of this lesson, you will be able to:
+- Summarize in a few sentences what ROS 2 is and why it replaced ROS 1, including DDS’s role and real-time/QoS implications.
+- Explain a minimal ROS 2 graph and explain nodes/topics/services/actions.
+- Answer the six reflection questions after the ROS 2 architecture video with concrete examples from robotics.
+
+## Why This Matters
+ROS 2 is the plumbing that turns Python code into coordinated robot behavior. Understanding nodes, topics, and QoS is how you will later push math into robot motion commands. This directly advances the course goals: integrating tools (ROS 2/Python), applying math and programming to control a real manipulator, and building professional, testable systems that scale from simulation to hardware.
 
 ## Robot Operating System (ROS)
 
