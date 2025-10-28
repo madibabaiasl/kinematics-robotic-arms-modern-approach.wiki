@@ -826,6 +826,11 @@ Four frames are attached to different elements in the robot’s workspace, as sh
 
 The orientation of the workpiece frame relative to the base frame can be expressed by the rotation matrix $`R_{ad}`$ as:
 
+$`R_{ad} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R_{ad} = \begin{pmatrix}
 {\hat{x}}_d.{\hat{x}}_a & {\hat{y}}_d.{\hat{x}}_a & {\hat{z}}_d.{\hat{x}}_a\\
 {\hat{x}}_d.{\hat{y}}_a & {\hat{y}}_d.{\hat{y}}_a & {\hat{z}}_d.{\hat{y}}_a\\
@@ -836,9 +841,16 @@ $`R_{ad} = \begin{pmatrix}
 0 & 0 & 1
 \end{pmatrix} = I`$
 
+</details>
+
 This means that the two frames have the same orientation.
 
 The orientation of the workpiece frame relative to the camera frame can be calculated as follows:
+
+$`R_{cd} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`R_{cd} = \begin{pmatrix}
 {\hat{x}}_d.{\hat{x}}_c & {\hat{y}}_d.{\hat{x}}_c & {\hat{z}}_d.{\hat{x}}_c\\
@@ -850,6 +862,8 @@ $`R_{cd} = \begin{pmatrix}
 0 & 0 & -1
 \end{pmatrix}`$
 
+</details>
+
 Now suppose we have the rotation matrix representing the orientation of the camera frame relative to the gripper frame as:
 
 $`R_{bc} = \begin{pmatrix}
@@ -859,6 +873,11 @@ $`R_{bc} = \begin{pmatrix}
 \end{pmatrix} = I`$
 
 To calculate the orientation of the gripper frame relative to the space frame $`R_{ab}`$, we can do so by changing the reference frame using consecutive rotation matrices:
+
+$`R_{ab} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`R_{ab} = R_{ad}R_{dc}R_{cb} = R_{ad} {R^T_{cd}} {R^T_{bc}} = \begin{pmatrix}
 1 & 0 & 0\\
@@ -877,6 +896,8 @@ $`R_{ab} = R_{ad}R_{dc}R_{cb} = R_{ad} {R^T_{cd}} {R^T_{bc}} = \begin{pmatrix}
 1 & 0 & 0\\
 0 & 0 & -1
 \end{pmatrix}`$
+
+</details>
 
 Note that we used the inverse of a rotation matrix equals its transpose and the subscript cancellation rule to calculate the result.
 
