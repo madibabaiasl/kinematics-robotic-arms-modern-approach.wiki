@@ -1,3 +1,25 @@
+## Learning Objectives
+- Practice expressing forward kinematics using the Product of Exponentials (PoE) method in both code and physical experiments.
+- Translate MATLAB-based PoE calculations into working Python code that computes a robot’s end-effector position and orientation.
+- Apply screw theory to identify a robot’s zero pose, end-effector pose, and joint screw axes using a real or simulated robot.
+- Verify mathematical predictions with physical measurements on the PincherX 100 robot.
+- Explore how the same kinematic principles apply across different robot architectures and tools such as RViz and RoboDK.
+- Investigate how screw theory appears in current robotics research and brainstorm creative uses of forward kinematics beyond the classroom.
+
+## Learning Outcomes
+By completing this homework, you will be able to:
+- Write Python functions that compute forward kinematics for open-chain robots using the PoE formulation.
+- Identify the base frame, end-effector frame, and zero configuration of a real robot arm through observation and measurement.
+- Construct and visualize all joint screw axes of the PincherX 100, and use them to predict the pose of the end-effector.
+- Verify computed poses by comparing them directly with simulation and physical robot configurations.
+- Apply the same process to the Kinova Gen3 6DOF robot.
+- Locate examples of screw theory in robotics research literature and explain how they now make sense in light of your learning.
+- Propose an original idea or application where forward kinematics could enable innovation in design, education, or automation.
+
+## Why This Matters
+
+This homework unites every concept learned so far (rotation, pose, screw motion, and forward kinematics) into a single, practical workflow. You will see the direct connection between theory, simulation, and real hardware, building both intuition and verification habits. Writing your own code cements understanding and gives you a reusable kinematics engine for future projects. 
+
 ## Objective of Homework 6
 
 - To understand and calculate the forward kinematics of the PincherX 100 robot arm using the Product of Exponentials (PoE) formula based on screw theory and validating it using the physical robot arm. 
