@@ -267,6 +267,9 @@ Note here that since $`\hat{\omega}`$ is a unit vector, we have: $`{\hat{\omega}
 
 From the equation above, we can have:
 
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\begin{cases}
   2{\hat{\omega}_1}^2 - 1 = -1 \\
   2{\hat{\omega}_2}^2 - 1 = 0 \\
@@ -277,9 +280,16 @@ $`\begin{cases}
  \hat{\omega}_2 \hat{\omega}_3 = -\frac{1}{2} 
 \end{cases}`$
 
+</details>
+
 Solving these equations:
 
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\hat{\omega} = (0, \frac{1}{\sqrt{2}}, -\frac{1}{\sqrt{2}}) \quad \text{or} \quad \hat{\omega} = (0, -\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}})`$.
+
+</details>
 
 Here, note that when the angle of rotation is an odd integer multiple of $`\pi`$, then rotations about $`\hat{\omega}`$ and $`-\hat{\omega}`$ will yield the same orientation. 
 
