@@ -217,6 +217,15 @@ o & 1
 
 {a} is initially coincident with the space frame {s}. Thus, the pose of the frames {a}, {b}, and {c} relative to {s} can be calculated as:
 
+$`T_{sa} = `$
+
+$`T_{sb} = `$
+
+$`T_{sc} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T_{sa} = (R_{sa}, p_{sa}) = \begin{pmatrix}
 1 & 0 & 0 & 0\\
 0 & 1 & 0 & 0\\
@@ -237,6 +246,8 @@ $`T_{sc} = (R_{sc}, p_{sc}) = \begin{pmatrix}
 0 & 1 & 0 & 0\\
 0 & 0 & 0 & 1
 \end{pmatrix}`$. 
+
+</details>
 
 2. It can act as an **operator** and change the representation of a **frame or vector** from one coordinate frame to another coordinate frame.
 
