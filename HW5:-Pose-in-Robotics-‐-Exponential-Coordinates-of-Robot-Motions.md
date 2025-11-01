@@ -36,7 +36,7 @@ Based on the lessons that we have learned starting from Lesson 3: Orientation in
 
 One function
 
-- gets the rotation matrix R and returns its inverse (**4 points**). Note that using the inv() function is not allowed.
+- gets the rotation matrix R and returns its inverse (**4 points**). Note that using the `inv()` function is not allowed.
 
 - gets a 3-vector $`\hat{\omega}`$ and gives back the $`3 \times 3`$ skew-symmetric matrix representation of it (**4 points**). 
 
