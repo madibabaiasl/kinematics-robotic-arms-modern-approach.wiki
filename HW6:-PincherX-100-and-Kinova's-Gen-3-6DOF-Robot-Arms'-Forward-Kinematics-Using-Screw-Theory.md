@@ -96,4 +96,4 @@ Using only what you’ve learned about forward kinematics, propose one creative 
 - Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**4 points UG, 6 points G**)
 - References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus (**4 points UG, 5 points G**).
 
-Note: This activity is eligible for "best report" points in our reward system (see the reward system sheet for the criteria).
+Note: This activity is eligible for "best report" points in our reward system (**see the reward system sheet for the criteria**).
