@@ -1,3 +1,24 @@
+## Learning Objectives
+- Explain what angular velocity and twists mean in the context of robot motion.
+- Describe how the motion of a rigid body includes both how fast it spins and how fast it moves linearly.
+- Distinguish between spatial velocity (twist) and angular velocity, and how they relate to moving frames.
+- Translate the motion of a robot’s body between different coordinate frames, such as the base frame and the body frame.
+- Understand how a twist can describe the instantaneous motion of a robot in six dimensions: three for rotation, three for translation.
+- Recognize how screw motion connects velocity to physical motion around and along an axis.
+
+## Learning Outcomes
+After completing the lesson, you will be able to:
+- Identify the angular velocity of a rotating robot link using a chosen reference frame.
+- Express how the axes of a moving frame change direction over time due to rotation.
+- Explain what a twist is: a six-dimensional quantity combining rotational and linear motion.
+- Represent the velocity of a robot’s end-effector relative to either the base frame or the body frame.
+- Convert a twist from one frame to another using the robot’s orientation and position.
+- Interpret how a real robot’s joint motion creates velocities in its links and end-effector.
+- Relate twists to screw axes, showing that every motion happens around and along an axis in space.
+
+## Why This Matters
+Robots don’t just move, they move in real time. To control them, we must know not only where a robot arm is, but also how fast it’s moving and in which direction. This is what velocity kinematics provides. It is the bridge between joint speeds and tool speeds. These ideas are the foundation for motion control, trajectory planning, and safe interaction with the physical world. Without understanding twists and angular velocities, a robot can reach a position but will have no idea how to move smoothly, accurately, or safely to get there.
+
 ## Introduction 
 
 In the previous lesson, we saw how to calculate the robot's tool frame's **pose** (position and orientation) for a given set of joint **positions**. In this lesson, we will start to talk about **velocity kinematics** and this time we are interested in relating the end-effector's **velocity** to **joint velocities**. In order to be able to do this, we first should study about velocities in robotics and in particular **angular velocities** and **twists**. In this lesson, we will become familiar with the concept of velocities in robotics, and we will study angular velocities and twists.
