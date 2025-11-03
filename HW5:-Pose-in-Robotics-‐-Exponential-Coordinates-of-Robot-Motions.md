@@ -75,4 +75,4 @@ One function
 - Reflection: A short reflection on any interesting observations, surprises, difficulties, new directions that can be taken and any other feedback you may have (**6 points**)
 - References: Note that utilizing (or not utilizing) AI should be disclosed here. You can use AI according to the allowed instances in the Syllabus. Also, 100% AI-generated content will get 0 (**5 points**).
 
-Note: This activity is eligible for "best report" points in our reward system.
+**Note: This activity is eligible for "best report" points in our reward system (see the reward system sheet for the criteria).**
