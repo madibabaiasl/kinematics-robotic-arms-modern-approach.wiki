@@ -668,8 +668,10 @@ def on_timer(self):
 
 ## Guidelines for Project Report and Presentation
 
-- Submit one report, code, and video per group. Make sure to include your math calculations in the report. Also, explain the parts of the code that I asked to explain within the code guides.
-- The video should show the robot dancing (or maybe painting based on your imagination), and the end-effector twist and the error between the two methods should be published in the command line interface.  
+- Submit one report, code, and video per group. **Make sure to include your math calculations in the report**. Also, explain the parts of the code that I asked to explain within the code guides.
+- The video should show the robot doing something like dancing (or maybe painting based on your imagination), and the end-effector twist and the error between the two methods should be published in the command line interface.  
 - Prepare a presentation for the class as well (you can present it like you present your senior design projects). 
+
+**Note: This project is eligible for "best project" points in our reward system (see the reward system sheet for the criteria).**
 
 Good luck. 
