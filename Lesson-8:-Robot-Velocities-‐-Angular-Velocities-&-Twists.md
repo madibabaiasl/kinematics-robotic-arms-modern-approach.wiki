@@ -185,11 +185,18 @@ $`\omega_b = R_{bs} \omega_s`$
 
 The rotation matrix representing the orientation of the {s} frame relative to the {b} frame can be calculated by taking the transpose of the rotation matrix representing the orientation of the {b} frame relative to the {s} frame as:
 
+$`R_{bs} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`R_{bs} = R_{sb}^T = \begin{pmatrix}
 0 & 0 & 1\\
 -1 & 0 & 0\\
 0 & -1 & 0
 \end{pmatrix}`$
+
+</details>
 
 Thus the representation of the angular velocity in the body frame can be calculated as:
 
