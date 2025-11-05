@@ -174,7 +174,14 @@ For this, the two frames {s} and {b} can be drawn as (**first try to draw it you
 
 Note that since we do not have the position information, we can suppose that the origins are the same, and they are illustrated separately for clarification. As we just learned, we can represent the angular velocity in another coordinate frame using the rotation matrix representation of the orientation of one frame relative to the other. For our example, we can write:
 
+$`\omega_b = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\omega_b = R_{bs} \omega_s`$
+
+</details>
 
 The rotation matrix representing the orientation of the {s} frame relative to the {b} frame can be calculated by taking the transpose of the rotation matrix representing the orientation of the {b} frame relative to the {s} frame as:
 
