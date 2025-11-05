@@ -22,7 +22,7 @@ In class, you learned that the Jacobian is the instant-by-instant map from joint
 
 **Important Note:** Always feel free to add your **own "twist"** to the project. Experiment with **different moves**, study the end-effector twist by changing the joint velocities, etc. Creative results or extra analysis (for example, you can analyze the impact of each joint velocity on the gripper twist) will have **extra credit**. 
 
-The expected output will look something like this (note that you are supposed to design your own project and moves), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
+The expected output will look something like this (**note that you are supposed to design your own project and moves**), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/7ec75926-2e53-45f4-b672-83ad0c72ab42
 
