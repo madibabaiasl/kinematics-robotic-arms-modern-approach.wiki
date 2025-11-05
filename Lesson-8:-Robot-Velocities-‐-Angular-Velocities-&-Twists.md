@@ -309,7 +309,7 @@ In the angular velocity section, we saw that $`\dot{R}R^T`$ is the skew-symmetri
 </p>
 </figure>
 
-As the body moves, the origin of the {b} frame traces a circular path of radius p relative to the origin of the frame {s}. From the dynamics of rigid bodies, we can easily write the motion of the origin of the frame {b} relative to the motion of the origin of the frame {s} as:
+As the body moves, the origin of the {b} frame traces a circular path of radius p relative to the origin of the frame {s}. From the kinematics of rigid bodies, we can easily write the motion of the origin of the frame {b} relative to the motion of the origin of the frame {s} as:
 
 $`\dot{p} = v_s + \omega_s \times p \rightarrow v_s = \dot{p} - \omega_s \times p`$
 
