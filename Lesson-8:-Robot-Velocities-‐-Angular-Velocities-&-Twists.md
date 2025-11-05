@@ -349,7 +349,7 @@ $`[\mathcal{V}_s] = \begin{pmatrix}
 o & 0
 \end{pmatrix} = \dot{T}T^{-1} \in se(3)`$
 
-Note that here, as we discussed earlier, the bracket notation does not imply a skew-symmetric matrix, but it only wants to show the 4×4 matrix representation of the twist. 
+Note that here, as we discussed earlier, the first bracket notation does not imply a skew-symmetric matrix, but it only wants to show the 4×4 matrix representation of the twist. 
 
 Also, note that like the angular velocity, for any given twist, its fixed-frame representation $`\mathcal{V}_s`$ is not dependent on the choice of the body frame, and its body frame representation $`\mathcal{V}_b`$ does not depend on the choice of the fixed frame.
 
