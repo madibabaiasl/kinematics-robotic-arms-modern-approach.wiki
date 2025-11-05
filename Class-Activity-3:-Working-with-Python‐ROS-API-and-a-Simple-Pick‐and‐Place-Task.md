@@ -18,6 +18,7 @@ By the end of this activity, you will be able to:
 This activity marks the first true convergence of coding, kinematics, and control. Up to now, you have prepared the environment and understood the mechanics; now you make the robot move with your code. The Python-ROS interface reveals how abstract programming concepts, like objects, functions, and classes, map directly onto real-world motion. This bridges the course objectives of integrating ROS2, Python, and robotics theory, while giving a taste of professional workflows in research and industry where high-level APIs are used to orchestrate complex robotic behavior safely and efficiently.
 
 ## Video version
+https://youtu.be/3fYlTQHjYlE
 
 ## Introduction
 
