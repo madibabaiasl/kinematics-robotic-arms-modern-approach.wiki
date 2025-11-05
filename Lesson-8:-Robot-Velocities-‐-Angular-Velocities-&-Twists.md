@@ -157,6 +157,8 @@ Note that fixed-frame angular velocity $`\omega_s`$ is not dependent on the choi
 
 Note also that we can represent the angular velocity expressed in an arbitrary frame {d} in another frame {c} if we know the rotation that takes the {c} to {d}: $`\omega_c = R_{cd}\omega_d`$. 
 
+---
+
 **Example:** Suppose that in terms of the axes of the space frame {s}, the body frame’s x-axis and y-axis are in (0,0,1) and (-1,0,0) directions, respectively. An angular velocity $`\omega`$ is expressed in the {s} frame as $`\omega_s = (3,2,1)`$. We want to find the representation of the angular velocity in {b} frame coordinates. 
 
 For this, the two frames {s} and {b} can be drawn as (**first try to draw it yourself**):
