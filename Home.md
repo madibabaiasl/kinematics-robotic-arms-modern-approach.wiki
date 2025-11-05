@@ -29,5 +29,7 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Project-1:-Computation-of-PincherX-100-End%E2%80%90effector-Twist-Using-ROS-2-Utilities-and-The-Derived-Jacobian-%E2%80%90-Did-someone-say-a-dancing-robot-arm%3F">Project 1: Computation of PincherX 100 End‐effector Twist Using ROS 2 Utilities and The Derived Jacobian ‐ Did someone say a dancing robot arm?</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-10:-Robot-Inverse-Kinematics-Using-Screw-Theory-%E2%80%90-Analytical-and-Numerical-Approaches">Lesson 10: Robot Inverse Kinematics Using Screw Theory ‐ Analytical and Numerical Approaches</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Project-2-%E2%80%90-Part-1:-Inverse-Kinematics-of-the-PX100-robot-arm-Using-both-Geometric-and-Numerical-Approaches">Project 2 ‐ Part 1: Inverse Kinematics of the PX100 robot arm Using both Geometric and Numerical Approaches</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Project-2-%E2%80%90-Part-2:-Vision%E2%80%90Aided-Numerical-Inverse-Kinematics-of-the-PX100-Robot-Arm">Project 2 ‐ Part 2: Vision‐Aided Numerical Inverse Kinematics of the PX100 Robot Arm</a>
+
 
 
