@@ -148,7 +148,7 @@ J_1(\theta) & J_2(\theta)
 \end{pmatrix} = J(\theta)\\
 \dot{\theta}`$
 
-The term $`J(\theta)`$ is called the Jacobian, and it represents the linear sensitivity of the end-effector velocity to the joint angle velocities. It shows how small changes in the joint angles/positions affect the velocity of the end-effector (note here that the velocity of the end-effector is the linear velocity of the end-effector frame in the base frame). It is actually a map that maps joint velocities to the end-effector velocities (see simulation below):  
+The term $`J(\theta)`$ is called the Jacobian, and it represents the linear sensitivity of the end-effector velocity to the joint angle velocities. It shows how small changes in the joint angles/positions affect the velocity of the end-effector (**note here that the velocity of the end-effector is the linear velocity of the end-effector frame in the base frame**). It is actually a map that maps joint velocities to the end-effector velocities (see simulation below):  
 
 https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5c2eadf7-6f52-4223-80ac-a4e8baf635a7
 
