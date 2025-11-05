@@ -90,12 +90,18 @@ $`\mathcal{S}_1 = \begin{pmatrix}
 </details>
 And the pose of the end-effector w.r.t the base frame in the robot's zero position is:
 
+$`M = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`M = \begin{pmatrix}
 1 & 0 & 0 & L_1 + L_2 \\
 0 & 1 & 0 & 0 \\
 0 & 0 & 1 & 0 \\
 0 & 0 & 0 & 1 \\
 \end{pmatrix}`$
+</details>
 
 Therefore, the forward kinematics of this robot relating the joint positions to the end-effector pose can be found as the following matrix:
 
