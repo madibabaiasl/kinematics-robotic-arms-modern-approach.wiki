@@ -315,9 +315,9 @@ $`\dot{p} = v_s + \omega_s \times p \rightarrow v_s = \dot{p} - \omega_s \times 
 
 where $`\omega_s = \hat{\omega}_s \dot{\theta}`$ is the angular velocity of the rigid body expressed in the frame {s}; therefore $`\omega_s \times p`$ is the linear velocity of the origin of the frame {b} during rotational motion that is tangent to the circular path expressed in the {s} frame. 
 
-**Start of dynamics of rigid bodies note**
+**Start of kinematics of rigid bodies note**
 
-In rigid dynamics, if we have two points on a rigid body like the following figure:
+In rigid kinematics, if we have two points on a rigid body like the following figure:
 
 <figure>
 <p align="center">
