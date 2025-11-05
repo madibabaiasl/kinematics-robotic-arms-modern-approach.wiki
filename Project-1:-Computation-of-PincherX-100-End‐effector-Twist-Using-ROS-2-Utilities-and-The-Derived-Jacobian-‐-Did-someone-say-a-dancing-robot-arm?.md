@@ -1,9 +1,26 @@
-## Objectives of Project 1
+## Learning Objectives
+- Build a working pipeline that maps joint speeds to end-effector twist using the Jacobian, then validates it against a ground-truth twist from ROS 2 transforms.
+- Translate the Jacobian lesson into code: define joint axes, assemble the Jacobian, and compute tool angular/linear velocity from live joint state streams.
+- Implement a ROS 2 node that listens to transforms, publishes twists, commands joint velocities, and logs the difference between model-based and measured twists.
+- Diagnose why model vs. ground-truth might differ (sampling, numeric differentiation, timestamp sync, frame mix-ups, singular poses).
+- Explore how changing individual joint speeds reshapes the tool’s instantaneous motion (column-by-column Jacobian intuition).
+- Practice safe velocity control on real hardware: set modes, respect limits, and verify motion by inspection and telemetry.
 
-* The purpose of this project is to develop a code for end-effector twist using the the Jacobian method. You will be asked to derive the Jacobian matrix of the robot and use it to compute the gripper twist by multiplying it with the joint velocities.
-* You will then need to validate your calculation by computing the **ground truth** actual velocity of the end-effector using ROS 2 utilities and comparing it against the velocity derived using the Jacobian operator.
+## Learning Outcomes
+By the end of Project 1, you can:
+- Create a ROS 2 package that (1) subscribes to joint states, (2) computes the Jacobian-based twist, (3) derives a ground-truth twist from transforms, and (4) publishes both plus their error.
+- Explain each Jacobian column as “tool motion caused by one joint moving at unit speed,” and use that insight to shape desired twists.
+- Identify configurations that amplify or suppress certain tool motions (good vs. poor manipulability) and avoid singular poses during your “dance.”
+- Debug real-world velocity pipelines: align frames, fix sign conventions, and handle timing so that twist estimates are consistent.
+- Justify engineering choices in your report (topic names, message types, entry points, operating modes, sampling period, numeric differencing window).
+- Demonstrate repeatable agreement between Jacobian-predicted and ground-truth twists on both the simulator and the PincherX 100.
 
-**Note:** Always feel free to add your **own "twist"** to the project. Experiment with **different moves**, study the end-effector twist by changing the joint velocities, etc. Creative results or extra analysis (for example, you can analyze the impact of each joint velocity on the gripper twist) will have **extra credit**. 
+## Why This Matters
+In class, you learned that the Jacobian is the instant-by-instant map from joint speeds to tool twist. This project makes that map tangible: you’ll compute it, push real joint velocities, and watch the tool twist match your prediction. That loop: model, then command, then measure, then compare is the foundation of motion control, calibration, and safety. If your Jacobian is right and your plumbing is clean, the error collapses toward zero; if not, you’ll see exactly where theory and implementation diverge (frames, signs, timing, or configuration). Mastering this now pays off everywhere later: compliant control, visual servoing, online planning, and any task where you need smooth, predictable tool motion.
+
+## Introduction
+
+**Important Note:** Always feel free to add your **own "twist"** to the project. Experiment with **different moves**, study the end-effector twist by changing the joint velocities, etc. Creative results or extra analysis (for example, you can analyze the impact of each joint velocity on the gripper twist) will have **extra credit**. 
 
 The expected output will look something like this (you are supposed to **tweak the dance moves** based on your liking), where you will publish the error between the two twists calculated using the above methods (note that in the video, I am just publishing the ground truth twist (\end_eff_vel topic) and not the error):
 
