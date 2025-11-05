@@ -1,3 +1,29 @@
+## Learning Objectives
+- Explain why we use the Jacobian to relate joint speeds to tool speeds.
+- Describe the difference between linear velocity at the tool and the full six-dimensional twist.
+- Interpret each Jacobian column as the tool motion caused by one joint moving alone.
+- Recognize configuration-dependent behavior: manipulability changes as the robot moves.
+- Identify singular configurations and describe their practical consequences.
+- Distinguish between space and body Jacobians and when each is convenient.
+- Relate joint-count categories to capability: deficient, general-purpose, and redundant arms.
+- Connect Jacobian rank to what end-effector motions are instantly achievable.
+
+## Learning Outcomes
+By the end, you can:
+- Build the Jacobian for simple open-chain robots from known joint axes.
+- Decompose tool velocity into contributions from individual joints.
+- Predict how changing joint speeds alters tool motion direction and magnitude.
+- Diagnose singularities from geometry and explain lost motion directions.
+- Compare manipulability at different poses and choose better working configurations.
+- Convert between space and body Jacobians using the robot’s current pose.
+- Decide if an arm is deficient, general-purpose, or redundant and what that implies for control.
+- Use the Jacobian to back out joint speeds that achieve a desired tool velocity when feasible.
+
+## Why This Matters
+Velocity control is how robots make smooth, accurate moves in the real world, like painting evenly, welding consistently, polishing without gouging, and guiding tools safely near people and fixtures. The Jacobian is the map that makes this possible: it turns joint motor speeds into tool motion you care about, reveals when the robot can’t move a certain way (singularities), and guides you to better poses with stronger, more precise motion (manipulability). Mastering it turns kinematics from a position-only exercise into actionable motion control.
+
+## Introduction 
+
 Up to now, we have understood how to find the tool orientation and position (pose) of the open chain robots from joint positions that we call **forward kinematics**. In this lesson, we are going to learn how to compute the **twist** (angular and linear velocities) of the end-effector of an open chain, **given joint velocities**. But before diving into mathematical details, why do we need the Jacobian matrix to relate the end-effector velocities to the joint velocities? What are the possible applications of understanding the end-effector twist given the joint velocities? 
 
 There are numerous applications in robotics where we want to control the velocity of the end-effector. Common applications are in industrial robotic arms used for manufacturing processes. For example, in the automotive industry, precise velocity control of robotic arms is crucial in tasks such as [painting](https://youtu.be/nee3vYTJSr4). Controlling the end-effector's velocity is essential to ensure a smooth and even application of paint, thereby guaranteeing a high-quality finish on vehicles. This means that in order to get a smooth finish, the robot arms cannot move too fast. 
