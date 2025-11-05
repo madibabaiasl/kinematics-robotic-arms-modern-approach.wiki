@@ -315,6 +315,8 @@ $`\dot{p} = v_s + \omega_s \times p \rightarrow v_s = \dot{p} - \omega_s \times 
 
 where $`\omega_s = \hat{\omega}_s \dot{\theta}`$ is the angular velocity of the rigid body expressed in the frame {s}; therefore $`\omega_s \times p`$ is the linear velocity of the origin of the frame {b} during rotational motion that is tangent to the circular path expressed in the {s} frame. 
 
+---
+
 **Start of kinematics of rigid bodies note**
 
 In rigid kinematics, if we have two points on a rigid body like the following figure:
@@ -329,7 +331,9 @@ Then, the relative motion of one point w.r.t to the other point can be expressed
 
 $`v_A = v_B + \omega \times r_{A|B}`$
 
-**End of dynamics of rigid bodies note**
+**End of kinematics of rigid bodies note**
+
+---
 
 Therefore, we can conclude that $`v_s`$ is the **instantaneous velocity of the point** on the infinitely large rigid body currently **at the origin of the {s} frame expressed in the {s} frame**. With these definitions, the spatial twist, which is the spatial velocity in the space frame, can be expressed as:
 
