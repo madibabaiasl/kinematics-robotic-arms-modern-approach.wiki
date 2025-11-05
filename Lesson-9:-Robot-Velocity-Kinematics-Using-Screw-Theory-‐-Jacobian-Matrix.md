@@ -48,7 +48,7 @@ Consider a two-do planar open-chain robot arm modeled using STEM building blocks
 </p>
 </figure>
 
-Let's first find the forward kinematics of this simple planar robot using screw theory. It should be a piece of cake for you now, if not, review [the forward kinematics lesson](https://github.com/madibabaiasl/modern-robotics-I-course-private/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory). The vector of joint angles can be written as:
+Let's first find the forward kinematics of this simple planar robot using screw theory. It should be a piece of cake for you now, if not, review [the forward kinematics lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory). The vector of joint angles can be written as:
 
 $`\begin{pmatrix}
 \theta_1\\
