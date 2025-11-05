@@ -456,13 +456,18 @@ $`[\mathcal{V}'] = T[\mathcal{V}]T^{-1}`$.
 
 **Example.** Suppose that the body frame’s x-axis and y-axis are in the direction (0,0,1) and (-1,0,0) relative to the {s} frame and the origin of the {b} frame relative to the {s} frame is (3,0,0). The twist $`\mathcal{V}`$ is represented in the space frame {s} as $`\mathcal{V}_s = (3,2,1,-1,-2,-3)`$. What is the representation of the same twist in body frame {b}?
 
-Based on the coordinates of the {b} frame relative to the space frame, we can draw the two frames as the following figure:
+Based on the coordinates of the {b} frame relative to the space frame, we can draw the two frames as the following figure (**first try to draw it yourself**):
+
+<details>
+<summary>Click to reveal answer</summary>
 
 <figure>
 <p align="center">
 <img width="436" alt="twist-one-frame-to-another-example-screw-theory" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/5af52353-fafd-46eb-9a83-b38e2b93d979">
 </p>
 </figure>
+
+</details>
 
 We learned that the adjoint representation of the transformation matrix could be used to relate the spatial twist and the body twist. So, the body twist can be written as the following equation in terms of the spatial twist:
 
