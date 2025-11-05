@@ -159,13 +159,18 @@ Note also that we can represent the angular velocity expressed in an arbitrary f
 
 **Example:** Suppose that in terms of the axes of the space frame {s}, the body frame’s x-axis and y-axis are in (0,0,1) and (-1,0,0) directions, respectively. An angular velocity $`\omega`$ is expressed in the {s} frame as $`\omega_s = (3,2,1)`$. We want to find the representation of the angular velocity in {b} frame coordinates. 
 
-For this, the two frames {s} and {b} can be drawn as:
+For this, the two frames {s} and {b} can be drawn as (**first try to draw it yourself**):
+
+<details>
+<summary>Click to reveal answer</summary>
 
 <figure>
 <p align="center">
 <img width="442" alt="angular-velocities-two-frames-example" src="https://github.com/madibabaiasl/modern-robotics-I-course/assets/118206851/c201ada0-63fc-4d33-aad4-c31297a63ee4">
 </p>
 </figure>
+
+</details>
 
 Note that since we do not have the position information, we can suppose that the origins are the same, and they are illustrated separately for clarification. As we just learned, we can represent the angular velocity in another coordinate frame using the rotation matrix representation of the orientation of one frame relative to the other. For our example, we can write:
 
