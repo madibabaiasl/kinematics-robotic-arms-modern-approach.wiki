@@ -335,7 +335,7 @@ $`v_A = v_B + \omega \times r_{A|B}`$
 
 ---
 
-Therefore, we can conclude that $`v_s`$ is the **instantaneous velocity of the point** on the infinitely large rigid body currently **at the origin of the {s} frame expressed in the {s} frame**. With these definitions, the spatial twist, which is the spatial velocity in the space frame, can be expressed as:
+Therefore, we can conclude that $`v_s`$ is the **instantaneous velocity of the point** on the infinitely large rigid body currently **at the origin of the {s} frame expressed in the {s} frame**. With these definitions, the **spatial twist**, which is the spatial velocity in the space frame, can be expressed as:
 
 $`\mathcal{V}_s = \begin{pmatrix}
 \omega_s\\
