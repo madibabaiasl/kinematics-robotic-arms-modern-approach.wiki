@@ -198,7 +198,12 @@ $`R_{bs} = R_{sb}^T = \begin{pmatrix}
 
 </details>
 
-Thus the representation of the angular velocity in the body frame can be calculated as:
+Thus, the representation of the angular velocity in the body frame can be calculated as:
+
+$`\omega_b = `$
+
+<details>
+<summary>Click to reveal answer</summary>
 
 $`\omega_b = \begin{pmatrix}
 0 & 0 & 1\\
@@ -213,6 +218,8 @@ $`\omega_b = \begin{pmatrix}
 -3\\
 -2
 \end{pmatrix}`$
+
+</details>
 
 Now, let’s see what the concept of twists means in Robotics.
 
