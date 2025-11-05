@@ -64,6 +64,13 @@ $`q = \begin{pmatrix}
 
 The screw axes of the joints can be written as (note that screw axes are written in the robot's zero pose):
 
+$`\mathcal{S}_1 = `$
+
+$`\mathcal{S}_2 = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\mathcal{S}_1 = \begin{pmatrix}
 0\\
 0\\
@@ -80,6 +87,7 @@ $`\mathcal{S}_1 = \begin{pmatrix}
 0
 \end{pmatrix}`$
 
+</details>
 And the pose of the end-effector w.r.t the base frame in the robot's zero position is:
 
 $`M = \begin{pmatrix}
