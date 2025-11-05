@@ -105,12 +105,19 @@ $`M = \begin{pmatrix}
 
 Therefore, the forward kinematics of this robot relating the joint positions to the end-effector pose can be found as the following matrix:
 
+$`T(\theta) = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`T(\theta) = e^{[\mathcal{S}_1]\theta_1}e^{[\mathcal{S}_2]\theta_2} M = \begin{pmatrix}
 c(\theta_1 + \theta_2) & -s(\theta_1 + \theta_2) & 0 & L_2c(\theta_1 + \theta_2) + L_1 c(\theta_1)\\
 s(\theta_1 + \theta_2) & c(\theta_1 + \theta_2) & 0 & L_2 s(\theta_1 + \theta_2) + L_1 s(\theta_1)\\
 0 & 0 & 1 & 0\\
 0 & 0 & 0 & 1\\
 \end{pmatrix}`$
+
+</details>
 
 Therefore, the position of the end-effector frame w.r.t the base frame can be written as:
 
