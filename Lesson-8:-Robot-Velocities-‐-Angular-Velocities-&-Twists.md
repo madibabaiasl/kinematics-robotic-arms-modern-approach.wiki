@@ -37,7 +37,7 @@ In order to understand the angular velocity concept, suppose a rotating body wit
 </p>
 </figure>
 
-The above figure shows a slight change in the orientation of the frame instantaneously attached to a rotating body that is rotating about an arbitrary axis in space. For a visualization of the rotation of the coordinate frame instantaneously attached to a rotating body about an arbitrary axis in space, you can refer to the lesson about [exponential coordinates](https://github.com/madibabaiasl/modern-robotics-course/wiki/Lesson-4:-Orientation-in-Robotics-%E2%80%90-Exponential-Coordinates,-and-Euler-Angles). 
+The above figure shows a slight change in the orientation of the frame instantaneously attached to a rotating body that is rotating about an arbitrary axis in space. For a visualization of the rotation of the coordinate frame instantaneously attached to a rotating body about an arbitrary axis in space, you can refer to the lesson about [exponential coordinates](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-4:-Orientation-in-Robotics-%E2%80%90-Exponential-Coordinates,-and-Euler-Angles). 
 
 The rate of rotation of the moving body about the arbitrary axis can be defined as:
 
