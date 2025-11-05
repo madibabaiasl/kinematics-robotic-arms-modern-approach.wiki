@@ -471,6 +471,11 @@ Based on the coordinates of the {b} frame relative to the space frame, we can dr
 
 We learned that the adjoint representation of the transformation matrix could be used to relate the spatial twist and the body twist. So, the body twist can be written as the following equation in terms of the spatial twist:
 
+$`{\mathcal{V}_b} = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
 $`\begin{aligned}
 {\mathcal{V}_b}  
 &= \begin{pmatrix}
@@ -501,6 +506,8 @@ R_{sb}^T & o\\
 -1
 \end{pmatrix}
 \end{aligned}`$
+
+</details>
 
 ## Screws: a Geometric Description of Twists in Robotics 
 
