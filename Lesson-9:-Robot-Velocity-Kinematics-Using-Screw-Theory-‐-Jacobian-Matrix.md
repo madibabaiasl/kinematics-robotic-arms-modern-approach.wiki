@@ -301,6 +301,8 @@ The initial column of the space Jacobian corresponds to the screw axis $`\mathca
 
 In summary, for the space Jacobian, we take the joint screw axes $`\mathcal{S}_1`$ to $`\mathcal{S}_n`$, defined in the space frame {s} when the robot is at the zero configuration, and transform them to the n columns of the space Jacobian at **any arbitrary joint configuration**. 
 
+---
+
 **Class Activity**
 
 Write a MATLAB code and calculate the twist of the end-effector for the 2-dof planar robot arm at the start of this lesson using both the step-by-step method for the space Jacobian (outlined above) and using the equation:
@@ -315,6 +317,8 @@ Show that they are the same.
 **Question 1:** Why is this Jacobian different than the **Coordinate Jacobian** that we calculated at the start of this lecture? Using the concepts that we learned in this lesson and the velocities in the robotics lesson, write a Matlab code that can convert the linear part of the spatial twist to the velocity of the end-effector frame in the space frame. 
 
 **Question 2:** Does the 2R robot arm have singularities when considering the “output” to be the full 6-dof twist (as opposed to just the 2-dof linear velocity ($`\dot{x}`$, $`\dot{y}`$))?
+
+--- 
 
 **Body Jacobian**
 
