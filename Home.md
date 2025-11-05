@@ -24,4 +24,5 @@ Welcome to the Kinematics of Robotic Manipulators: a Modern Approach wiki. Click
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/HW5:-Pose-in-Robotics-%E2%80%90-Exponential-Coordinates-of-Robot-Motions">HW5: Pose in Robotics ‐ Exponential Coordinates of Robot Motions</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory">Lesson 7: Forward Kinematics of Robot Arms Using Screw Theory</a>
 ### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/HW6:-PincherX-100-and-Kinova's-Gen-3-6DOF-Robot-Arms'-Forward-Kinematics-Using-Screw-Theory">HW6: PincherX 100 and Kinova's Gen 3 6DOF Robot Arms' Forward Kinematics Using Screw Theory</a>
+### <a href="https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-8:-Robot-Velocities-%E2%80%90-Angular-Velocities-&-Twists">Lesson 8: Robot Velocities ‐ Angular Velocities & Twists</a>
 
