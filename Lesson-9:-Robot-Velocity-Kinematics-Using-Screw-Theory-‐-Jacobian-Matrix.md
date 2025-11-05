@@ -50,10 +50,17 @@ Consider a two-do planar open-chain robot arm modeled using STEM building blocks
 
 Let's first find the forward kinematics of this simple planar robot using screw theory. It should be a piece of cake for you now, if not, review [the forward kinematics lesson](https://github.com/madibabaiasl/kinematics-robotic-arms-modern-approach/wiki/Lesson-7:-Forward-Kinematics-of-Robot-Arms-Using-Screw-Theory). The vector of joint angles can be written as:
 
-$`\begin{pmatrix}
+$`q = `$
+
+<details>
+<summary>Click to reveal answer</summary>
+
+$`q = \begin{pmatrix}
 \theta_1\\
 \theta_2
 \end{pmatrix}`$
+
+</details>
 
 The screw axes of the joints can be written as (note that screw axes are written in the robot's zero pose):
 
