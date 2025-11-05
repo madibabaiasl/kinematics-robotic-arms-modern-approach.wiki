@@ -452,6 +452,8 @@ For any $`\mathcal{V} \in \mathbb{R}^6`$, the adjoint map associated with T is $
 
 $`[\mathcal{V}'] = T[\mathcal{V}]T^{-1}`$.
 
+---
+
 **Example.** Suppose that the body frame’s x-axis and y-axis are in the direction (0,0,1) and (-1,0,0) relative to the {s} frame and the origin of the {b} frame relative to the {s} frame is (3,0,0). The twist $`\mathcal{V}`$ is represented in the space frame {s} as $`\mathcal{V}_s = (3,2,1,-1,-2,-3)`$. What is the representation of the same twist in body frame {b}?
 
 Based on the coordinates of the {b} frame relative to the space frame, we can draw the two frames as the following figure:
