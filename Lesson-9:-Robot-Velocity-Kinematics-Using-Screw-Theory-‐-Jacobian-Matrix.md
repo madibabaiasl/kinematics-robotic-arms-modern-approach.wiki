@@ -265,7 +265,7 @@ J_{s1} & J_{s2} & ... & J_{sn}
 \dot{q}_n
 \end{bmatrix} = J_s(q)\dot{q}`$
 
-The matrix $`J_s(q)`$ is called the **Space Jacobian**. Note that by viewing the Jacobian expression and recalling that $`\mathcal{S}_i`$ is an expression for the screw axis describing the ith joint axis in terms of the fixed frame with the robot in its **zero position**, one can see that $`[Ad_{T_{i-1}}]\mathcal{S}_i`$ is the screw axis describing the ith joint axis, but after it undergoes the rigid body displacement $`T_i`$ instead of being at zero position. 
+The matrix $`J_s(q)`$ is called the **Space Jacobian**. Note that by viewing the Jacobian expression and recalling that $`\mathcal{S}_i`$ is an expression for the screw axis describing the ith joint axis in terms of the fixed frame with the robot in its **zero position**, one can see that $`[Ad_{T_{i-1}}]\mathcal{S}_i`$ is the screw axis describing the ith joint axis, but after it undergoes the rigid body displacement $`T_{i-1}`$ instead of being at zero position. 
 
 In summary, in order to find the **space Jacobian**, we should follow these steps:
 
