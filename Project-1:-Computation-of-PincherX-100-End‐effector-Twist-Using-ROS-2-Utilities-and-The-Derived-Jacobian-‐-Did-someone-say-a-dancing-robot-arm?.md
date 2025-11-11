@@ -41,7 +41,7 @@ https://www.linkedin.com/posts/mahdiehbabaiasl_modernrobotics-saintlouisuniversi
 
 ## Part 1: Yaml file manipulation and package creation
 
-**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from **position to velocity** in order to send velocity commands to the robot joints. Navigate to the control directory, then search for the modes.yaml file. You will need to remove the original content and replace it with the following code.
+**Step 1.** Before writing down your code, we need to alter the yaml file that includes the control package settings, as we need to modify the joint operation modes from **position to velocity** in order to send velocity commands to the robot joints. Navigate to the control directory, then search for the modes.yaml file. You will need to remove the original content and replace it with the following code (**Note: Save the previous contents somewhere as you will need them when you want to do position control again**).
 
 ```yaml
 groups:
