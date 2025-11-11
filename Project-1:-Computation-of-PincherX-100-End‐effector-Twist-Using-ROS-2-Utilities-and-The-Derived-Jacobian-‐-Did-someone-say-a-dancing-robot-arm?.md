@@ -175,7 +175,7 @@ The constructor is supposed to give the node this name _map_base_link_frame_list
 ```python
 class FrameListener(Node):
   """
-  Subclass of the Node class.
+  Subclass of the Node class from rclpy.node and is part of the ROS 2 Python API.
   The class listens to coordinate transformations and 
   publishes the end-effector velocity at a specific time interval.
   """
