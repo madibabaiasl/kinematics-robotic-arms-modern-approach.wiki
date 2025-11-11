@@ -668,6 +668,10 @@ def on_timer(self):
 
 ## Guidelines for Project Report and Presentation
 
+- Each group submits **one** written report and gives a capstone-style presentation in class. Make sure to include your group member names.  
+- Report Outline:
+-- d
+
 - Submit one report, code, and video per group. **Make sure to include your math calculations in the report**. Also, explain the parts of the code that I asked to explain within the code guides.
 - The video should show the robot doing something like dancing (or maybe painting based on your imagination), and the end-effector twist and the error between the two methods should be published in the command line interface.  
 - Prepare a presentation for the class as well (you can present it like you present your senior design projects). 
