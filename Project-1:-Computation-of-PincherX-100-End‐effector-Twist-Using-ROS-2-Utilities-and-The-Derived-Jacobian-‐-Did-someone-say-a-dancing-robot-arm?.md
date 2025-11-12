@@ -694,7 +694,7 @@ i. References, including AI usage and to what extent. **5 points**
 
 ---
 
-**- Presentation Outline: Capstone format (5 minutes per team):**
+**-Presentation Outline: Capstone format (5 minutes per team):**
 
 a. Project goal & overview
 
