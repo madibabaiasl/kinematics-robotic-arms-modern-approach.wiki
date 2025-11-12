@@ -668,12 +668,26 @@ def on_timer(self):
 
 ## Guidelines for Project Report and Presentation
 
-- Each group submits **one** written report and gives a capstone-style presentation in class. Make sure to include your group member names.  
+- Each group submits **one** written report, code, and video, and gives a capstone-style presentation in class. Make sure to include your group member names.  
 - Report Outline:
 
-- Submit one report, code, and video per group. **Make sure to include your math calculations in the report**. Also, explain the parts of the code that I asked to explain within the code guides.
-- The video should show the robot doing something like dancing (or maybe painting based on your imagination), and the end-effector twist and the error between the two methods should be published in the command line interface.  
-- Prepare a presentation for the class as well (you can present it like you present your senior design projects). 
+a. Title Page (Project title, team names, course, date).
+
+b. Abstract (3–5 sentences summarizing what you built and found).
+
+c. Introduction (include the purpose of the activity)
+
+d. Methodology (system setup, high-level code review, include your math calculations, including those asked in the code instructions, including quaternion to rotation matrix conversion, homogeneous transform derivative, Jacobian derivation, and Twist and velocity equations)
+
+e. Results (include the simulation and robot video of your project showing that the Twist and error are being published on the command line interface CLI, a short discussion of the velocity and error outputs, and what they mean, and comment on small vs. large differences between ground truth and Jacobian.)
+
+f. Reflection 
+
+g. Entrepreneurial Mindset (EM): Briefly describe how this idea could create value.
+
+h. Conclusion (Key outcomes and possible improvements).
+
+i. References including AI usage and to what extent
 
 **Note: This project is eligible for "best project" points in our reward system (see the reward system sheet for the criteria).**
 
