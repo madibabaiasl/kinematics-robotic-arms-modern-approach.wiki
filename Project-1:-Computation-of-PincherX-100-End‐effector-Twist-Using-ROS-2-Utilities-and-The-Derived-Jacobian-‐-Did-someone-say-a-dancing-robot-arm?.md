@@ -694,15 +694,15 @@ i. References, including AI usage and to what extent. **5 points**
 
 ---
 
-- **Presentation Outline: Capstone format (5 minutes per team):**
+- **Presentation Outline: Capstone format (5 minutes per team; please do not go over time):**
 
-a. Project goal & overview
+a. Project goal & overview **(20 points)**
 
-b. Method and main equations
+b. Method and main equations **(30 points)**
 
-c. Results + video clip(s)
+c. Results + video clip(s) **(30 points)**
 
-d. Reflection + EM idea
+d. Reflection + EM idea **(20 points)**
 
 **Note: You can record your video and play a recorded video or present live (your choice); all members should speak.**
 
