@@ -671,23 +671,23 @@ def on_timer(self):
 - Each group submits **one** written report, code, and video, and gives a capstone-style presentation in class. Make sure to include your group member names.  
 - Report Outline:
 
-a. Title Page (Project title, team names, course, date).
+a. Title Page (Project title, team names, course, date). **5 points**
 
-b. Abstract (3–5 sentences summarizing what you built and found).
+b. Abstract (3–5 sentences summarizing what you built and found). **5 points**
 
-c. Introduction (include the purpose of the activity)
+c. Introduction (include the purpose of the activity). **6 points**
 
-d. Methodology (system setup, high-level code review, include your math calculations, including those asked in the code instructions, including quaternion to rotation matrix conversion, homogeneous transform derivative, Jacobian derivation, and Twist and velocity equations)
+d. Methodology (system setup, high-level code review, include your math calculations, including those asked in the code instructions, including quaternion to rotation matrix conversion, homogeneous transform derivative, Jacobian derivation, and Twist and velocity equations). **27 points** 
 
-e. Results (include the simulation and robot video of your project showing that the Twist and error are being published on the command line interface CLI, a short discussion of the velocity and error outputs, and what they mean, and comment on small vs. large differences between ground truth and Jacobian.)
+e. Results (include the simulation and robot video of your project showing that the Twist and error are being published on the command line interface CLI, a short discussion of the velocity and error outputs, and what they mean, and comment on small vs. large differences between ground truth and Jacobian.) **27 points** 
 
-f. Reflection 
+f. Reflection **10 points**
 
-g. Entrepreneurial Mindset (EM): Briefly describe how this idea could create value.
+g. Entrepreneurial Mindset (EM): Briefly describe how this idea could create value. **10 points**
 
-h. Conclusion (Key outcomes and possible improvements).
+h. Conclusion (Key outcomes and possible improvements). **5 points**
 
-i. References including AI usage and to what extent
+i. References, including AI usage and to what extent. **5 points**
 
 **Note: This project is eligible for "best project" points in our reward system (see the reward system sheet for the criteria).**
 
