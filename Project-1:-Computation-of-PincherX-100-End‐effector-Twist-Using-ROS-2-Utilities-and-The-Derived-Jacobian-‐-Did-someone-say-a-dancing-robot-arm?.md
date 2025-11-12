@@ -669,7 +669,7 @@ def on_timer(self):
 ## Guidelines for Project Report and Presentation
 
 - Each group submits **one** written report, code, and video, and gives a capstone-style presentation in class. Make sure to include your group member names.  
-- Report Outline:
+- **Report Outline:**
 
 a. **Title Page** (Project title, team names, course, date). **5 points**
 
@@ -688,6 +688,18 @@ g. **Entrepreneurial Mindset (EM)**: Briefly describe how this idea could create
 h. **Conclusion** (Key outcomes and possible improvements). **5 points**
 
 i. **References**, including AI usage and to what extent. **5 points**
+
+- **Presentation Outline:** Capstone format (5 minutes per team):
+
+a. Project goal & overview
+
+b. Method and main equations
+
+c. Results + video clip(s)
+
+d. Reflection + EM idea
+
+**Note: You can record your video and play a recorded video or present live (your choice); all members should speak.**
 
 **Note: This project is eligible for "best project" points in our reward system (see the reward system sheet for the criteria).**
 
