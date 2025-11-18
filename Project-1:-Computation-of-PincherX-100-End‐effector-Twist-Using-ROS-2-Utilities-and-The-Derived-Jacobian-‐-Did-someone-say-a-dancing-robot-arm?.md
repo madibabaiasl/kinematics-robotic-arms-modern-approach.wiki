@@ -674,6 +674,8 @@ def on_timer(self):
 
 - **Report Outline:**
 
+**Note: You can submit the report one week after the presentation day. **
+
 a. Title Page (Project title, team names, course, date). **5 points**
 
 b. Abstract (3–5 sentences summarizing what you built and found). **5 points**
